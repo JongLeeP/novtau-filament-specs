@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset",
+  "description": "Machine-readable CC BY 4.0 specification dataset covering 61 published NOVTAU FDM 3D printing filament SKUs, 477 stock colour swatches (sRGB median sampled from the photographed 2026 physical colour card, not colorimeter measurements), and 61 direct Rev. 1.0 Technical Data Sheet (TDS) PDF links. Includes inline laser-measured diameter tolerance (1.75 mm ± 0.02 mm), net weight, spool format, typical nozzle and bed temperature windows, drying guidance, print speed, and Shore hardness where applicable. Contains zero pricing, zero quotation data, and zero customer records.",
+  "creators": [
+    {
+      "name": "NOVTAU Filament Programme",
+      "affiliation": "Novtau Technology Co., Ltd."
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "3D printing filament",
+    "FDM material specifications",
+    "PLA",
+    "PETG",
+    "TPU",
+    "engineering polymers",
+    "open dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://novtau.com/technical-documents#open-dataset",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/JongLeeP/novtau-filament-specs",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
