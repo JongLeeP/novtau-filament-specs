@@ -1,5 +1,7 @@
 # NOVTAU open filament specification dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24856433.svg)](https://doi.org/10.5281/zenodo.24856433)
+
 Machine-readable specification data for the **61 published NOVTAU FDM filament SKUs**, covering
 **477 colour swatches** and linking **61 technical data sheet (TDS) PDFs**. The dataset is published
 under **CC BY 4.0** so that material databases, slicer preset projects, procurement spreadsheets and
@@ -173,27 +175,27 @@ named in this repository.
 
 ## Citation
 
-If you use this dataset, cite it as:
+If you use this dataset, cite it using the permanent Zenodo Concept DOI (always resolves to the latest version):
 
 > NOVTAU filament programme (2026). *NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset*
-> (version 4.0-wave2) [Data set]. NOVTAU. https://novtau.com — licensed CC BY 4.0.
+> (version 4.0-wave2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856433 — licensed CC BY 4.0.
 
 ```bibtex
 @dataset{novtau_filament_specs_2026,
   author    = {{NOVTAU filament programme}},
   title     = {NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset},
   year      = {2026},
-  version   = {4.0-wave2},
-  publisher = {NOVTAU},
-  url       = {https://novtau.com},
+  version   = {4.0-wave2.1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24856433},
+  url       = {https://doi.org/10.5281/zenodo.24856433},
   license   = {CC-BY-4.0}
 }
 ```
 
 `CITATION.cff` in the repository root follows the Citation File Format so GitHub renders a
-"Cite this repository" button. Once this repository is connected to the Zenodo GitHub integration and a
-release is tagged, Zenodo mints a permanent DataCite DOI; cite that DOI instead of the repository URL
-as soon as it exists.
+"Cite this repository" button. The version-specific DOI for `v4.0-wave2.1` is
+`10.5281/zenodo.24856434` (<https://zenodo.org/records/24856434>).
 
 ## Licence
 

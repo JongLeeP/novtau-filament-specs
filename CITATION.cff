@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this dataset, cite it as below (CC-BY-4.0)."
 title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
-version: "4.0-wave2"
+version: "4.0-wave2.1"
 date-released: "2026-12-05"
+doi: "10.5281/zenodo.24856433"
 license: CC-BY-4.0
 type: dataset
 url: "https://novtau.com/technical-documents#open-dataset"
@@ -28,8 +29,9 @@ abstract: >
 preferred-citation:
   type: dataset
   title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
-  version: "4.0-wave2"
+  version: "4.0-wave2.1"
   date-released: "2026-12-05"
+  doi: "10.5281/zenodo.24856433"
   license: CC-BY-4.0
   url: "https://novtau.com/technical-documents#open-dataset"
   year: 2026
