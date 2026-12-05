@@ -1,0 +1,182 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://novtau.com/schema/novtau-specs.schema.json",
+  "title": "NOVTAU public filament specification dataset",
+  "description": "Machine-readable specification of the 61 published NOVTAU filament SKUs. Every record is transcribed from public technical data sheets and the published product pages. The dataset carries no pricing, no quotation data, no customer data and no confidential supplier information.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "datasetVersion",
+    "generatedAt",
+    "publisher",
+    "homepage",
+    "licence",
+    "citation",
+    "skuCount",
+    "methodology",
+    "commercialBasis",
+    "typicalValuesNotice",
+    "skus"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Version of this JSON Schema contract."
+    },
+    "datasetVersion": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Version of the dataset payload."
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of the export that produced this file."
+    },
+    "publisher": { "type": "string", "minLength": 1 },
+    "homepage": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "licence": {
+      "type": "string",
+      "enum": ["CC-BY-4.0"]
+    },
+    "citation": { "type": "string", "minLength": 1 },
+    "skuCount": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Must equal the length of the skus array."
+    },
+    "methodology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["colour", "mechanical", "diameter", "boundary", "sources"],
+      "properties": {
+        "colour": { "type": "string", "minLength": 20 },
+        "mechanical": { "type": "string", "minLength": 20 },
+        "diameter": { "type": "string", "minLength": 20 },
+        "boundary": { "type": "string", "minLength": 20 },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "commercialBasis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["note", "stockWholesale", "privateLabel"],
+      "properties": {
+        "note": { "type": "string", "minLength": 20 },
+        "stockWholesale": { "type": "string" },
+        "privateLabel": { "type": "string" }
+      }
+    },
+    "typicalValuesNotice": { "type": "string", "minLength": 10 },
+    "skus": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/sku" }
+    }
+  },
+  "definitions": {
+    "hex": {
+      "type": ["string", "null"],
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "description": "sRGB median sampled from the photographed physical colour swatch. Not a measured colorant value; null when no swatch exists."
+    },
+    "sku": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skuId",
+        "skuName",
+        "category",
+        "gradeId",
+        "hardness",
+        "specifications",
+        "colorCount",
+        "colors",
+        "tds"
+      ],
+      "properties": {
+        "skuId": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "skuName": { "type": "string", "minLength": 1 },
+        "category": {
+          "type": "string",
+          "enum": ["PLA", "PETG", "ABS / ASA", "TPU", "PA / PET", "PC"]
+        },
+        "gradeId": { "type": "string", "minLength": 1 },
+        "hardness": {
+          "type": "string",
+          "description": "Shore hardness wording for elastomer grades; empty string when not applicable."
+        },
+        "specifications": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "diameter",
+            "diameterMm",
+            "toleranceMm",
+            "netWeight",
+            "spool",
+            "nozzleTempC",
+            "bedTempC",
+            "drying",
+            "printSpeed"
+          ],
+          "properties": {
+            "diameter": { "type": "string", "minLength": 1 },
+            "diameterMm": { "type": "string", "minLength": 1 },
+            "toleranceMm": { "type": "string", "minLength": 1 },
+            "netWeight": { "type": "string", "minLength": 1 },
+            "spool": { "type": "string", "minLength": 1 },
+            "nozzleTempC": { "type": "string", "minLength": 1 },
+            "bedTempC": { "type": "string", "minLength": 1 },
+            "drying": { "type": "string", "minLength": 1 },
+            "printSpeed": { "type": "string", "minLength": 1 }
+          }
+        },
+        "colorCount": { "type": "integer", "minimum": 0 },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "code", "hex"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "code": { "type": "string", "minLength": 1 },
+              "hex": { "$ref": "#/definitions/hex" }
+            }
+          }
+        },
+        "tds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["docId", "filename", "url"],
+          "properties": {
+            "docId": { "type": "string", "minLength": 1 },
+            "filename": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*\\.pdf$"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://novtau\\.com/downloads/[a-z0-9][a-z0-9-]*\\.pdf$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

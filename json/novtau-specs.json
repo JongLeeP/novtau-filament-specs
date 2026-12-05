@@ -1,0 +1,4000 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "4.0-wave2",
+  "generatedAt": "2026-12-05T01:46:05+00:00",
+  "publisher": "NOVTAU",
+  "homepage": "https://novtau.com",
+  "licence": "CC-BY-4.0",
+  "citation": "CITATION.cff",
+  "skuCount": 61,
+  "methodology": {
+    "colour": "Physical 2026 colour-card swatch photographed in studio lighting; the hex value is the sRGB median sampled from the centre of each printed swatch image.",
+    "mechanical": "Typical values transcribed from the released Rev. 1.0 TDS set. Print windows are the published starting windows, benchmarked on a Bambu Lab P1S with the Generic material profile.",
+    "diameter": "1.75 mm nominal with +/-0.02 mm verified in-line by laser diameter gauge during extrusion.",
+    "boundary": "Typical values for reference only; batch test data is available on request. Colour hex values describe a photographed physical swatch, not a measured colorant specification, and screen rendering varies by display. Confirm every grade, colour and tolerance in the written quotation before production use.",
+    "sources": [
+      "Published Rev. 1.0 TDS PDF set (typical values)",
+      "Physical 2026 colour-card swatch photography (sRGB median)",
+      "In-line laser diameter gauge, +/-0.02 mm"
+    ]
+  },
+  "commercialBasis": {
+    "note": "Published order starting points only. This dataset carries no pricing and no quotation data; every commercial term is confirmed in the written quotation.",
+    "stockWholesale": "Stock wholesale from 100 spools (mixed colors and materials allowed)",
+    "privateLabel": "Private label from 500 spools (colors can be combined)"
+  },
+  "typicalValuesNotice": "Typical values for reference; batch test data available on request.",
+  "skus": [
+    {
+      "skuId": "abs",
+      "skuName": "ABS",
+      "category": "ABS / ASA",
+      "gradeId": "abs",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "245–265 °C",
+        "bedTempC": "90–100 °C",
+        "drying": "70 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 7,
+      "colors": [
+        {
+          "name": "ABS Black",
+          "code": "ABS-01",
+          "hex": "#464645"
+        },
+        {
+          "name": "ABS White",
+          "code": "ABS-02",
+          "hex": "#edece4"
+        },
+        {
+          "name": "Green",
+          "code": "ABS-03",
+          "hex": "#198e54"
+        },
+        {
+          "name": "ABS Tangerine Yellow",
+          "code": "ABS-04",
+          "hex": "#f0be1e"
+        },
+        {
+          "name": "ABS Red",
+          "code": "ABS-05",
+          "hex": "#e6404d"
+        },
+        {
+          "name": "ABS Blue",
+          "code": "ABS-06",
+          "hex": "#3a4da7"
+        },
+        {
+          "name": "Gray",
+          "code": "ABS-07",
+          "hex": "#b9bdbb"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ABS-V1",
+        "filename": "novtau-abs-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-abs-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "abs-cf",
+      "skuName": "ABS-CF",
+      "category": "ABS / ASA",
+      "gradeId": "abs-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "250 - 275 °C",
+        "bedTempC": "90 - 110 °C",
+        "drying": "70 - 80 °C, 4 - 6 h",
+        "printSpeed": "40 - 180 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "ABS-CF-01",
+          "hex": "#393939"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ABS-CF-V1",
+        "filename": "novtau-abs-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-abs-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "abs-gf",
+      "skuName": "ABS-GF",
+      "category": "ABS / ASA",
+      "gradeId": "abs-gf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "240–280 °C",
+        "bedTempC": "80–100 °C",
+        "drying": "80 °C for 8 h",
+        "printSpeed": "Up to 180 mm/s"
+      },
+      "colorCount": 2,
+      "colors": [
+        {
+          "name": "White",
+          "code": "ABS-GF-01",
+          "hex": "#eaeae7"
+        },
+        {
+          "name": "Black",
+          "code": "ABS-GF-02",
+          "hex": "#414242"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ABS-GF-V1",
+        "filename": "novtau-abs-gf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-abs-gf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "asa",
+      "skuName": "ASA",
+      "category": "ABS / ASA",
+      "gradeId": "asa",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "230–260 °C",
+        "bedTempC": "75–95 °C",
+        "drying": "70 °C for 7 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "ASA-01",
+          "hex": "#434343"
+        },
+        {
+          "name": "Red",
+          "code": "ASA-02",
+          "hex": "#f3707b"
+        },
+        {
+          "name": "Blue",
+          "code": "ASA-03",
+          "hex": "#40a1de"
+        },
+        {
+          "name": "Transparent",
+          "code": "ASA-04",
+          "hex": "#dbd9d1"
+        },
+        {
+          "name": "Natural",
+          "code": "ASA-05",
+          "hex": "#ede5cf"
+        },
+        {
+          "name": "Brown",
+          "code": "ASA-06",
+          "hex": "#4e211f"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "ASA-07",
+          "hex": "#e1aa7b"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "ASA-08",
+          "hex": "#cbae8f"
+        },
+        {
+          "name": "Bronze",
+          "code": "ASA-09",
+          "hex": "#928c66"
+        },
+        {
+          "name": "Gold",
+          "code": "ASA-10",
+          "hex": "#d9953a"
+        },
+        {
+          "name": "Pale Blue",
+          "code": "ASA-11",
+          "hex": "#8ad9ce"
+        },
+        {
+          "name": "Sky Blue",
+          "code": "ASA-12",
+          "hex": "#28b8e2"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ASA-V1",
+        "filename": "novtau-asa-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-asa-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "asa-cf",
+      "skuName": "ASA-CF",
+      "category": "ABS / ASA",
+      "gradeId": "asa-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "260–280 °C",
+        "bedTempC": "90–100 °C",
+        "drying": "90 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "ASA-CF-01",
+          "hex": "#464646"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ASA-CF-V1",
+        "filename": "novtau-asa-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-asa-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "asa-gf",
+      "skuName": "ASA-GF",
+      "category": "ABS / ASA",
+      "gradeId": "asa-gf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "255 - 280 °C",
+        "bedTempC": "90 - 110 °C",
+        "drying": "70 - 80 °C, 4 - 6 h",
+        "printSpeed": "40 - 160 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "ASA-GF-01",
+          "hex": "#444444"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ASA-GF-V1",
+        "filename": "novtau-asa-gf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-asa-gf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "abs-esd",
+      "skuName": "ABS-ESD",
+      "category": "PA / PET",
+      "gradeId": "abs-esd",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "250 - 275 °C",
+        "bedTempC": "95 - 110 °C",
+        "drying": "70 - 80 °C, 4 - 6 h",
+        "printSpeed": "40 - 150 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "ABS-ESD-01",
+          "hex": "#343434"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ABS-ESD-V1",
+        "filename": "novtau-abs-esd-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-abs-esd-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "abs-fr",
+      "skuName": "ABS-FR",
+      "category": "PA / PET",
+      "gradeId": "abs-fr",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "235 - 255 °C",
+        "bedTempC": "90 - 105 °C",
+        "drying": "70 - 80 °C, 4 - 6 h",
+        "printSpeed": "40 - 150 mm/s"
+      },
+      "colorCount": 2,
+      "colors": [
+        {
+          "name": "White",
+          "code": "ABS-FR-01",
+          "hex": "#f6f3ec"
+        },
+        {
+          "name": "Black",
+          "code": "ABS-FR-02",
+          "hex": "#414241"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-ABS-FR-V1",
+        "filename": "novtau-abs-fr-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-abs-fr-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "hips",
+      "skuName": "HIPS",
+      "category": "PA / PET",
+      "gradeId": "hips",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "220 - 260 °C",
+        "bedTempC": "80 - 100 °C",
+        "drying": "65 °C, 4 h",
+        "printSpeed": "40 - 150 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Transparent",
+          "code": "HIPS-01",
+          "hex": "#f6f5f0"
+        },
+        {
+          "name": "Natural",
+          "code": "HIPS-02",
+          "hex": "#f0e7d4"
+        },
+        {
+          "name": "Black",
+          "code": "HIPS-03",
+          "hex": "#393939"
+        },
+        {
+          "name": "Brown",
+          "code": "HIPS-04",
+          "hex": "#6e4642"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "HIPS-05",
+          "hex": "#ebc69e"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "HIPS-06",
+          "hex": "#c3a582"
+        },
+        {
+          "name": "Bronze",
+          "code": "HIPS-07",
+          "hex": "#968c67"
+        },
+        {
+          "name": "Gold",
+          "code": "HIPS-08",
+          "hex": "#daa04b"
+        },
+        {
+          "name": "Red",
+          "code": "HIPS-09",
+          "hex": "#b23439"
+        },
+        {
+          "name": "Pale Blue",
+          "code": "HIPS-10",
+          "hex": "#80dace"
+        },
+        {
+          "name": "Deep Blue",
+          "code": "HIPS-11",
+          "hex": "#3455b3"
+        },
+        {
+          "name": "Sky Blue",
+          "code": "HIPS-12",
+          "hex": "#34bde3"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-HIPS-V1",
+        "filename": "novtau-hips-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-hips-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pa6",
+      "skuName": "PA6",
+      "category": "PA / PET",
+      "gradeId": "pa6",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "255 - 280 °C",
+        "bedTempC": "80 - 100 °C",
+        "drying": "80 °C, 6 - 8 h",
+        "printSpeed": "30 - 120 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "PA6-01",
+          "hex": "#303030"
+        },
+        {
+          "name": "Natural Clear",
+          "code": "PA6-02",
+          "hex": "#f6f5f0"
+        },
+        {
+          "name": "Natural",
+          "code": "PA6-03",
+          "hex": "#f0e7d4"
+        },
+        {
+          "name": "Brown",
+          "code": "PA6-04",
+          "hex": "#6e4642"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "PA6-05",
+          "hex": "#ebc69e"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "PA6-06",
+          "hex": "#c3a582"
+        },
+        {
+          "name": "Bronze",
+          "code": "PA6-07",
+          "hex": "#968c67"
+        },
+        {
+          "name": "Gold",
+          "code": "PA6-08",
+          "hex": "#daa04b"
+        },
+        {
+          "name": "Red",
+          "code": "PA6-09",
+          "hex": "#b13439"
+        },
+        {
+          "name": "Pale Blue",
+          "code": "PA6-10",
+          "hex": "#80dace"
+        },
+        {
+          "name": "Deep Blue",
+          "code": "PA6-11",
+          "hex": "#3455b3"
+        },
+        {
+          "name": "Sky Blue",
+          "code": "PA6-12",
+          "hex": "#34bde3"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PA6-V1",
+        "filename": "novtau-pa6-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pa6-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pa6-cf",
+      "skuName": "PA6-CF",
+      "category": "PA / PET",
+      "gradeId": "pa6-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "280–300 °C",
+        "bedTempC": "40–50 °C",
+        "drying": "100 °C for 10 h",
+        "printSpeed": "Up to 100 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "PA6-CF-01",
+          "hex": "#4d4e4e"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PA6-CF-V1",
+        "filename": "novtau-pa6-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pet-cf",
+      "skuName": "PET-CF",
+      "category": "PA / PET",
+      "gradeId": "pet-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "270–300 °C",
+        "bedTempC": "70–80 °C",
+        "drying": "100 °C for 10 h",
+        "printSpeed": "Up to 100 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "PET-CF-01",
+          "hex": "#4d4d4d"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PET-CF-V1",
+        "filename": "novtau-pet-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pom",
+      "skuName": "POM",
+      "category": "PA / PET",
+      "gradeId": "pom",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "215 - 240 °C",
+        "bedTempC": "100 - 120 °C",
+        "drying": "70 - 80 °C, 4 - 6 h",
+        "printSpeed": "25 - 60 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "POM-01",
+          "hex": "#393939"
+        },
+        {
+          "name": "Transparent",
+          "code": "POM-02",
+          "hex": "#f6f5f0"
+        },
+        {
+          "name": "Natural",
+          "code": "POM-03",
+          "hex": "#f0e7d4"
+        },
+        {
+          "name": "Brown",
+          "code": "POM-04",
+          "hex": "#6e4642"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "POM-05",
+          "hex": "#ebc69e"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "POM-06",
+          "hex": "#c3a582"
+        },
+        {
+          "name": "Bronze",
+          "code": "POM-07",
+          "hex": "#968c67"
+        },
+        {
+          "name": "Gold",
+          "code": "POM-08",
+          "hex": "#daa04b"
+        },
+        {
+          "name": "Red",
+          "code": "POM-09",
+          "hex": "#b23439"
+        },
+        {
+          "name": "Pale Blue",
+          "code": "POM-10",
+          "hex": "#80dace"
+        },
+        {
+          "name": "Deep Blue",
+          "code": "POM-11",
+          "hex": "#3455b3"
+        },
+        {
+          "name": "Sky Blue",
+          "code": "POM-12",
+          "hex": "#34bde3"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-POM-V1",
+        "filename": "novtau-pom-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pom-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pc",
+      "skuName": "PC",
+      "category": "PC",
+      "gradeId": "pc",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "250–270 °C",
+        "bedTempC": "90–105 °C",
+        "drying": "75 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Transparent",
+          "code": "PC-01",
+          "hex": "#ededed"
+        },
+        {
+          "name": "Black",
+          "code": "PC-02",
+          "hex": "#3f3f40"
+        },
+        {
+          "name": "White",
+          "code": "PC-03",
+          "hex": "#eff0f0"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PC-V1",
+        "filename": "novtau-pc-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pc-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pc-abs",
+      "skuName": "PC/ABS",
+      "category": "PC",
+      "gradeId": "pc-abs",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "255 - 280 °C",
+        "bedTempC": "95 - 110 °C",
+        "drying": "75 - 80 °C, 4 - 6 h",
+        "printSpeed": "40 - 160 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Natural",
+          "code": "PC-ABS-01",
+          "hex": "#f7ecd7"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PC-ABS-V1",
+        "filename": "novtau-pc-abs-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pc-abs-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-basic",
+      "skuName": "PETG Basic",
+      "category": "PETG",
+      "gradeId": "petg-basic",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 47,
+      "colors": [
+        {
+          "name": "Orange",
+          "code": "PETG-BA-01",
+          "hex": "#da5742"
+        },
+        {
+          "name": "Red",
+          "code": "PETG-BA-02",
+          "hex": "#d43640"
+        },
+        {
+          "name": "Yellow",
+          "code": "PETG-BA-03",
+          "hex": "#f6d335"
+        },
+        {
+          "name": "Green",
+          "code": "PETG-BA-04",
+          "hex": "#309868"
+        },
+        {
+          "name": "Navy Blue",
+          "code": "PETG-BA-05",
+          "hex": "#1939b7"
+        },
+        {
+          "name": "Reflex Blue",
+          "code": "PETG-BA-06",
+          "hex": "#3a9cec"
+        },
+        {
+          "name": "Black",
+          "code": "PETG-BA-07",
+          "hex": "#333333"
+        },
+        {
+          "name": "White",
+          "code": "PETG-BA-08",
+          "hex": "#f0f0f2"
+        },
+        {
+          "name": "Dark Beige",
+          "code": "PETG-BA-09",
+          "hex": "#d1a67e"
+        },
+        {
+          "name": "Dark Brown",
+          "code": "PETG-BA-10",
+          "hex": "#87554b"
+        },
+        {
+          "name": "Gray",
+          "code": "PETG-BA-11",
+          "hex": "#94969a"
+        },
+        {
+          "name": "Misty Blue",
+          "code": "PETG-BA-12",
+          "hex": "#51d9f3"
+        },
+        {
+          "name": "Pine Green",
+          "code": "PETG-BA-13",
+          "hex": "#415644"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "PETG-BA-14",
+          "hex": "#b2957a"
+        },
+        {
+          "name": "Sakura Pink",
+          "code": "PETG-BA-15",
+          "hex": "#e8bdca"
+        },
+        {
+          "name": "Pink",
+          "code": "PETG-BA-16",
+          "hex": "#de6a99"
+        },
+        {
+          "name": "Purple",
+          "code": "PETG-BA-17",
+          "hex": "#5d4572"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "PETG-BA-18",
+          "hex": "#eddac8"
+        },
+        {
+          "name": "Carrot Orange",
+          "code": "PETG-BA-19",
+          "hex": "#e99851"
+        },
+        {
+          "name": "Fluorescent Rose",
+          "code": "PETG-BA-20",
+          "hex": "#e85aba"
+        },
+        {
+          "name": "Teal Green",
+          "code": "PETG-BA-21",
+          "hex": "#1fc9b6"
+        },
+        {
+          "name": "Cyan",
+          "code": "PETG-BA-22",
+          "hex": "#19cbe2"
+        },
+        {
+          "name": "Taro Purple",
+          "code": "PETG-BA-23",
+          "hex": "#b793d8"
+        },
+        {
+          "name": "Ice Blue",
+          "code": "PETG-BA-24",
+          "hex": "#8ed8f5"
+        },
+        {
+          "name": "Milk Green",
+          "code": "PETG-BA-25",
+          "hex": "#e0ead7"
+        },
+        {
+          "name": "Cream Yellow",
+          "code": "PETG-BA-26",
+          "hex": "#f1f0c3"
+        },
+        {
+          "name": "Fresh Mint",
+          "code": "PETG-BA-27",
+          "hex": "#8deeeb"
+        },
+        {
+          "name": "Bright Yellow",
+          "code": "PETG-BA-28",
+          "hex": "#e3c62d"
+        },
+        {
+          "name": "Sky Blue",
+          "code": "PETG-BA-29",
+          "hex": "#8fd6f7"
+        },
+        {
+          "name": "Peach Pink",
+          "code": "PETG-BA-30",
+          "hex": "#fbdddf"
+        },
+        {
+          "name": "Aqua Blue",
+          "code": "PETG-BA-31",
+          "hex": "#2c2f2f"
+        },
+        {
+          "name": "Light Lilac",
+          "code": "PETG-BA-32",
+          "hex": "#504c56"
+        },
+        {
+          "name": "Coral Pink",
+          "code": "PETG-BA-33",
+          "hex": "#f6aebb"
+        },
+        {
+          "name": "Blush Pink",
+          "code": "PETG-BA-34",
+          "hex": "#f9d0d9"
+        },
+        {
+          "name": "Soft Lavender",
+          "code": "PETG-BA-35",
+          "hex": "#e2daee"
+        },
+        {
+          "name": "Soft Green",
+          "code": "PETG-BA-36",
+          "hex": "#313a3a"
+        },
+        {
+          "name": "Mint Dream",
+          "code": "PETG-BA-37",
+          "hex": "#cdebd5"
+        },
+        {
+          "name": "Wisteria",
+          "code": "PETG-BA-38",
+          "hex": "#e7d6f2"
+        },
+        {
+          "name": "Peach Nude",
+          "code": "PETG-BA-39",
+          "hex": "#f7d5c4"
+        },
+        {
+          "name": "Green Grape Ice",
+          "code": "PETG-BA-40",
+          "hex": "#d0e1c0"
+        },
+        {
+          "name": "Pale Yellow",
+          "code": "PETG-BA-41",
+          "hex": "#f9e59c"
+        },
+        {
+          "name": "Warm White",
+          "code": "PETG-BA-42",
+          "hex": "#f0eae1"
+        },
+        {
+          "name": "Peanut Brown",
+          "code": "PETG-BA-43",
+          "hex": "#cd793c"
+        },
+        {
+          "name": "Lime Green",
+          "code": "PETG-BA-44",
+          "hex": "#61e174"
+        },
+        {
+          "name": "Dark Gray",
+          "code": "PETG-BA-45",
+          "hex": "#79787c"
+        },
+        {
+          "name": "Olive Green",
+          "code": "PETG-BA-46",
+          "hex": "#979d33"
+        },
+        {
+          "name": "Khaki",
+          "code": "PETG-BA-47",
+          "hex": "#cc9c7c"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-BASIC-V1",
+        "filename": "novtau-petg-basic-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-basic-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-cf",
+      "skuName": "PETG-CF",
+      "category": "PETG",
+      "gradeId": "petg-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "PETG-CF-01",
+          "hex": "#484848"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-CF-V1",
+        "filename": "novtau-petg-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-chameleon",
+      "skuName": "PETG Chameleon",
+      "category": "PETG",
+      "gradeId": "petg-chameleon",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "230 - 255 °C",
+        "bedTempC": "60 - 80 °C",
+        "drying": "65 °C, 6 h",
+        "printSpeed": "40 - 200 mm/s"
+      },
+      "colorCount": 10,
+      "colors": [
+        {
+          "name": "Black Chameleon",
+          "code": "PETG-CM-01",
+          "hex": "#5a767c"
+        },
+        {
+          "name": "Klein Blue",
+          "code": "PETG-CM-02",
+          "hex": "#74c2dd"
+        },
+        {
+          "name": "Polaris",
+          "code": "PETG-CM-03",
+          "hex": "#52cab8"
+        },
+        {
+          "name": "Red Rose",
+          "code": "PETG-CM-04",
+          "hex": "#f69ca9"
+        },
+        {
+          "name": "Violet",
+          "code": "PETG-CM-05",
+          "hex": "#c5d4ef"
+        },
+        {
+          "name": "Four-Leaf Clover",
+          "code": "PETG-CM-06",
+          "hex": "#9ee39a"
+        },
+        {
+          "name": "Fantasy Blue",
+          "code": "PETG-CM-07",
+          "hex": "#43758c"
+        },
+        {
+          "name": "Fantasy Gold",
+          "code": "PETG-CM-08",
+          "hex": "#8d937b"
+        },
+        {
+          "name": "Fantasy Purple",
+          "code": "PETG-CM-09",
+          "hex": "#5e5871"
+        },
+        {
+          "name": "Fantasy Green",
+          "code": "PETG-CM-10",
+          "hex": "#557b69"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-CHAMELEON-V1",
+        "filename": "novtau-petg-chameleon-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-chameleon-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-glow",
+      "skuName": "PETG Glow",
+      "category": "PETG",
+      "gradeId": "petg-glow",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "230 - 255 °C",
+        "bedTempC": "70 - 85 °C",
+        "drying": "60 - 65 °C, 4 - 6 h",
+        "printSpeed": "40 - 180 mm/s"
+      },
+      "colorCount": 11,
+      "colors": [
+        {
+          "name": "Glow Purple",
+          "code": "PETG-GL-01",
+          "hex": "#bb84d3"
+        },
+        {
+          "name": "Glow Blue",
+          "code": "PETG-GL-02",
+          "hex": "#33b5ea"
+        },
+        {
+          "name": "Glow Orange",
+          "code": "PETG-GL-03",
+          "hex": "#f9ad5a"
+        },
+        {
+          "name": "Glow Natural",
+          "code": "PETG-GL-04",
+          "hex": "#ece7d2"
+        },
+        {
+          "name": "Firefly Green",
+          "code": "PETG-GL-05",
+          "hex": "#e6e6e6"
+        },
+        {
+          "name": "Firefly Blue",
+          "code": "PETG-GL-06",
+          "hex": "#f1efed"
+        },
+        {
+          "name": "Glow Rainbow Earth",
+          "code": "PETG-GL-07",
+          "hex": "#b8a87b"
+        },
+        {
+          "name": "Glow Rainbow Spectrum",
+          "code": "PETG-GL-08",
+          "hex": "#b5f4b5"
+        },
+        {
+          "name": "White Glow Blue",
+          "code": "PETG-GL-09",
+          "hex": "#e7e7e7"
+        },
+        {
+          "name": "White Glow Red",
+          "code": "PETG-GL-10",
+          "hex": "#eeede7"
+        },
+        {
+          "name": "White Glow Rainbow",
+          "code": "PETG-GL-11",
+          "hex": "#e6e3d2"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-GLOW-V1",
+        "filename": "novtau-petg-glow-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-glow-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-ht",
+      "skuName": "PETG HT",
+      "category": "PETG",
+      "gradeId": "petg-ht",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "250 - 275 °C",
+        "bedTempC": "80 - 95 °C",
+        "drying": "65 - 70 °C, 4 - 6 h",
+        "printSpeed": "40 - 180 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "White",
+          "code": "PETG-HT-01",
+          "hex": "#f0f0ef"
+        },
+        {
+          "name": "Black",
+          "code": "PETG-HT-02",
+          "hex": "#2d2d2d"
+        },
+        {
+          "name": "Clear",
+          "code": "PETG-HT-03",
+          "hex": "#ddddde"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-HT-V1",
+        "filename": "novtau-petg-ht-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-marble",
+      "skuName": "PETG Marble",
+      "category": "PETG",
+      "gradeId": "petg-marble",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Marble",
+          "code": "PETG-MB-01",
+          "hex": "#d5d5d7"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-MARBLE-V1",
+        "filename": "novtau-petg-marble-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-marble-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-matte",
+      "skuName": "PETG Matte",
+      "category": "PETG",
+      "gradeId": "petg-matte",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "230 - 255 °C",
+        "bedTempC": "70 - 85 °C",
+        "drying": "60 - 65 °C, 4 - 6 h",
+        "printSpeed": "40 - 220 mm/s"
+      },
+      "colorCount": 16,
+      "colors": [
+        {
+          "name": "Matte White",
+          "code": "PETG-MT-01",
+          "hex": "#eaeaea"
+        },
+        {
+          "name": "Matte Pale Yellow",
+          "code": "PETG-MT-02",
+          "hex": "#ead492"
+        },
+        {
+          "name": "Matte Apricot",
+          "code": "PETG-MT-03",
+          "hex": "#eccf98"
+        },
+        {
+          "name": "Matte Pink",
+          "code": "PETG-MT-04",
+          "hex": "#f3b6bf"
+        },
+        {
+          "name": "Matte Red",
+          "code": "PETG-MT-05",
+          "hex": "#e1372f"
+        },
+        {
+          "name": "Matte Violet",
+          "code": "PETG-MT-06",
+          "hex": "#ada0ce"
+        },
+        {
+          "name": "Matte Light Blue",
+          "code": "PETG-MT-07",
+          "hex": "#9cc1d8"
+        },
+        {
+          "name": "Matte Glacier Blue",
+          "code": "PETG-MT-08",
+          "hex": "#77cecc"
+        },
+        {
+          "name": "Matte Avocado Green",
+          "code": "PETG-MT-09",
+          "hex": "#a2d384"
+        },
+        {
+          "name": "Matte Lime Green",
+          "code": "PETG-MT-10",
+          "hex": "#afdc19"
+        },
+        {
+          "name": "Matte Skin Tone",
+          "code": "PETG-MT-11",
+          "hex": "#e9d4bd"
+        },
+        {
+          "name": "Matte Light Wood",
+          "code": "PETG-MT-12",
+          "hex": "#e0bf8c"
+        },
+        {
+          "name": "Matte Khaki",
+          "code": "PETG-MT-13",
+          "hex": "#cfa684"
+        },
+        {
+          "name": "Matte Light Coffee",
+          "code": "PETG-MT-14",
+          "hex": "#c28656"
+        },
+        {
+          "name": "Matte Gray",
+          "code": "PETG-MT-15",
+          "hex": "#7c7c7c"
+        },
+        {
+          "name": "Matte Black",
+          "code": "PETG-MT-16",
+          "hex": "#343434"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-MATTE-V1",
+        "filename": "novtau-petg-matte-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-matte-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-metal",
+      "skuName": "PETG Metallic",
+      "category": "PETG",
+      "gradeId": "petg-metal",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Coffee Gold",
+          "code": "PETG-ME-01",
+          "hex": "#a38365"
+        },
+        {
+          "name": "Gold",
+          "code": "PETG-ME-02",
+          "hex": "#c59b5b"
+        },
+        {
+          "name": "Silver",
+          "code": "PETG-ME-03",
+          "hex": "#b0b0b0"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-METAL-V1",
+        "filename": "novtau-petg-metal-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-metal-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-multi-color",
+      "skuName": "PETG Multi-Color",
+      "category": "PETG",
+      "gradeId": "petg-multi-color",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 6,
+      "colors": [
+        {
+          "name": "Winter Glow",
+          "code": "PETG-MC-01",
+          "hex": "#b9c1f1"
+        },
+        {
+          "name": "Summer Breeze",
+          "code": "PETG-MC-02",
+          "hex": "#a2e1ea"
+        },
+        {
+          "name": "Spring Bloom",
+          "code": "PETG-MC-03",
+          "hex": "#49de8c"
+        },
+        {
+          "name": "Autumn Blaze",
+          "code": "PETG-MC-04",
+          "hex": "#f7b46c"
+        },
+        {
+          "name": "Candy Rainbow",
+          "code": "PETG-MC-05",
+          "hex": "#f6ec8a"
+        },
+        {
+          "name": "Macaron",
+          "code": "PETG-MC-06",
+          "hex": "#a4e6d2"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-MULTI-COLOR-V1",
+        "filename": "novtau-petg-multi-color-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-multi-color-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-sparkle",
+      "skuName": "PETG Sparkle",
+      "category": "PETG",
+      "gradeId": "petg-sparkle",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Sparkle Red",
+          "code": "PETG-SP-01",
+          "hex": "#d58ea5"
+        },
+        {
+          "name": "Sparkle Green",
+          "code": "PETG-SP-02",
+          "hex": "#b4cb24"
+        },
+        {
+          "name": "Sparkle Blue",
+          "code": "PETG-SP-03",
+          "hex": "#2774b7"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-SPARKLE-V1",
+        "filename": "novtau-petg-sparkle-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-sparkle-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "petg-translucent",
+      "skuName": "PETG Translucent",
+      "category": "PETG",
+      "gradeId": "petg-translucent",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "240–270 °C",
+        "bedTempC": "65–75 °C",
+        "drying": "65 °C for 8 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 17,
+      "colors": [
+        {
+          "name": "Translucent Teal",
+          "code": "PETG-TL-01",
+          "hex": "#5bd5c3"
+        },
+        {
+          "name": "Clear",
+          "code": "PETG-TL-02",
+          "hex": "#eae9e7"
+        },
+        {
+          "name": "Translucent Brown",
+          "code": "PETG-TL-03",
+          "hex": "#c07f3a"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "PETG-TL-04",
+          "hex": "#e7d666"
+        },
+        {
+          "name": "Translucent Orange",
+          "code": "PETG-TL-05",
+          "hex": "#f68d1e"
+        },
+        {
+          "name": "Translucent Pink",
+          "code": "PETG-TL-06",
+          "hex": "#d05883"
+        },
+        {
+          "name": "Translucent Purple",
+          "code": "PETG-TL-07",
+          "hex": "#897db3"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "PETG-TL-08",
+          "hex": "#6dd2e1"
+        },
+        {
+          "name": "Translucent Green",
+          "code": "PETG-TL-09",
+          "hex": "#49c4a7"
+        },
+        {
+          "name": "Translucent Blue-White",
+          "code": "PETG-TL-10",
+          "hex": "#9eecf3"
+        },
+        {
+          "name": "Translucent Pink-White",
+          "code": "PETG-TL-11",
+          "hex": "#f3c6da"
+        },
+        {
+          "name": "Translucent Purple-White",
+          "code": "PETG-TL-12",
+          "hex": "#caa7e6"
+        },
+        {
+          "name": "Translucent Green-White",
+          "code": "PETG-TL-13",
+          "hex": "#8ae4b4"
+        },
+        {
+          "name": "Translucent Blue-White-Orange",
+          "code": "PETG-TL-14",
+          "hex": "#f4e9cf"
+        },
+        {
+          "name": "Translucent Blue-Green",
+          "code": "PETG-TL-15",
+          "hex": "#43d1d9"
+        },
+        {
+          "name": "Dream Crystal",
+          "code": "PETG-TL-16",
+          "hex": "#f5d194"
+        },
+        {
+          "name": "Iridescent Glaze",
+          "code": "PETG-TL-17",
+          "hex": "#f4d383"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PETG-TRANSLUCENT-V1",
+        "filename": "novtau-petg-translucent-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-petg-translucent-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-basic",
+      "skuName": "PLA Basic",
+      "category": "PLA",
+      "gradeId": "pla-basic",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "210–230 °C",
+        "bedTempC": "45–60 °C",
+        "drying": "50 °C for 8–12 h",
+        "printSpeed": "Up to 300 mm/s"
+      },
+      "colorCount": 26,
+      "colors": [
+        {
+          "name": "Jade White",
+          "code": "PLA-BA-01",
+          "hex": "#ebe7de"
+        },
+        {
+          "name": "Light Gray",
+          "code": "PLA-BA-02",
+          "hex": "#bdbec2"
+        },
+        {
+          "name": "Yellow",
+          "code": "PLA-BA-03",
+          "hex": "#f0d926"
+        },
+        {
+          "name": "Orange",
+          "code": "PLA-BA-04",
+          "hex": "#f97142"
+        },
+        {
+          "name": "Bright Green",
+          "code": "PLA-BA-05",
+          "hex": "#6ede85"
+        },
+        {
+          "name": "Classic Green",
+          "code": "PLA-BA-06",
+          "hex": "#23be75"
+        },
+        {
+          "name": "Mistletoe Green",
+          "code": "PLA-BA-07",
+          "hex": "#4c6e55"
+        },
+        {
+          "name": "Pink",
+          "code": "PLA-BA-08",
+          "hex": "#ed7ba1"
+        },
+        {
+          "name": "Red",
+          "code": "PLA-BA-09",
+          "hex": "#e33335"
+        },
+        {
+          "name": "Purple",
+          "code": "PLA-BA-10",
+          "hex": "#986bc8"
+        },
+        {
+          "name": "Indigo Purple",
+          "code": "PLA-BA-11",
+          "hex": "#b893de"
+        },
+        {
+          "name": "Turquoise",
+          "code": "PLA-BA-12",
+          "hex": "#22d6c3"
+        },
+        {
+          "name": "Cyan",
+          "code": "PLA-BA-13",
+          "hex": "#2ecce3"
+        },
+        {
+          "name": "Cobalt Blue",
+          "code": "PLA-BA-14",
+          "hex": "#1f58d3"
+        },
+        {
+          "name": "Blue",
+          "code": "PLA-BA-15",
+          "hex": "#23b0f4"
+        },
+        {
+          "name": "Brown",
+          "code": "PLA-BA-16",
+          "hex": "#9f6555"
+        },
+        {
+          "name": "Cocoa Brown",
+          "code": "PLA-BA-17",
+          "hex": "#bc7c4f"
+        },
+        {
+          "name": "Dark Gray",
+          "code": "PLA-BA-18",
+          "hex": "#69696c"
+        },
+        {
+          "name": "Black",
+          "code": "PLA-BA-19",
+          "hex": "#2c2c2c"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "PLA-BA-20",
+          "hex": "#cdb197"
+        },
+        {
+          "name": "Misty Blue",
+          "code": "PLA-BA-21",
+          "hex": "#3cc0ee"
+        },
+        {
+          "name": "Sakura Pink",
+          "code": "PLA-BA-22",
+          "hex": "#eba9b9"
+        },
+        {
+          "name": "White",
+          "code": "PLA-BA-23",
+          "hex": "#e7e9ed"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "PLA-BA-24",
+          "hex": "#e6d4c2"
+        },
+        {
+          "name": "Olive Green",
+          "code": "PLA-BA-25",
+          "hex": "#9fa83e"
+        },
+        {
+          "name": "Khaki",
+          "code": "PLA-BA-26",
+          "hex": "#c88d67"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-BASIC-V1",
+        "filename": "novtau-pla-basic-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-basic-gradient",
+      "skuName": "PLA Basic Gradient",
+      "category": "PLA",
+      "gradeId": "pla-basic-gradient",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 250 mm/s"
+      },
+      "colorCount": 6,
+      "colors": [
+        {
+          "name": "Pink Citrus",
+          "code": "PLA-GR-01",
+          "hex": "#58dc92"
+        },
+        {
+          "name": "Dusk Glare",
+          "code": "PLA-GR-02",
+          "hex": "#f3ae85"
+        },
+        {
+          "name": "Arctic Whisper",
+          "code": "PLA-GR-03",
+          "hex": "#bfb9e2"
+        },
+        {
+          "name": "Solar Breeze",
+          "code": "PLA-GR-04",
+          "hex": "#d9dbe5"
+        },
+        {
+          "name": "Blueberry Bubblegum",
+          "code": "PLA-GR-05",
+          "hex": "#edc69a"
+        },
+        {
+          "name": "Mint Lime",
+          "code": "PLA-GR-06",
+          "hex": "#addfbe"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-BASIC-GRADIENT-V1",
+        "filename": "novtau-pla-basic-gradient-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-basic-gradient-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-cf",
+      "skuName": "PLA-CF",
+      "category": "PLA",
+      "gradeId": "pla-cf",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 6,
+      "colors": [
+        {
+          "name": "Brick Red",
+          "code": "PLA-CF-01",
+          "hex": "#c75546"
+        },
+        {
+          "name": "Matcha Green",
+          "code": "PLA-CF-02",
+          "hex": "#318067"
+        },
+        {
+          "name": "Lava Gray",
+          "code": "PLA-CF-03",
+          "hex": "#9fa4ab"
+        },
+        {
+          "name": "Jeans Blue",
+          "code": "PLA-CF-04",
+          "hex": "#33589b"
+        },
+        {
+          "name": "Black",
+          "code": "PLA-CF-05",
+          "hex": "#55565d"
+        },
+        {
+          "name": "Iris Purple",
+          "code": "PLA-CF-06",
+          "hex": "#9d67c3"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-CF-V1",
+        "filename": "novtau-pla-cf-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-cf-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-chameleon",
+      "skuName": "PLA Chameleon",
+      "category": "PLA",
+      "gradeId": "pla-chameleon",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "195 - 230 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "50 - 55 °C, 4 - 6 h",
+        "printSpeed": "40 - 200 mm/s"
+      },
+      "colorCount": 10,
+      "colors": [
+        {
+          "name": "Black Chameleon",
+          "code": "PLA-CM-01",
+          "hex": "#5b767c"
+        },
+        {
+          "name": "Klein Blue",
+          "code": "PLA-CM-02",
+          "hex": "#74c2de"
+        },
+        {
+          "name": "Polaris",
+          "code": "PLA-CM-03",
+          "hex": "#52cab8"
+        },
+        {
+          "name": "Red Rose",
+          "code": "PLA-CM-04",
+          "hex": "#f79ca8"
+        },
+        {
+          "name": "Violet",
+          "code": "PLA-CM-05",
+          "hex": "#c6d5f0"
+        },
+        {
+          "name": "Four-Leaf Clover",
+          "code": "PLA-CM-06",
+          "hex": "#9ee39a"
+        },
+        {
+          "name": "Fantasy Blue",
+          "code": "PLA-CM-07",
+          "hex": "#42758c"
+        },
+        {
+          "name": "Fantasy Gold",
+          "code": "PLA-CM-08",
+          "hex": "#8d937b"
+        },
+        {
+          "name": "Fantasy Purple",
+          "code": "PLA-CM-09",
+          "hex": "#5e5871"
+        },
+        {
+          "name": "Fantasy Green",
+          "code": "PLA-CM-10",
+          "hex": "#567b69"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-CHAMELEON-V1",
+        "filename": "novtau-pla-chameleon-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-chameleon-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-glow",
+      "skuName": "PLA Glow",
+      "category": "PLA",
+      "gradeId": "pla-glow",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 2,
+      "colors": [
+        {
+          "name": "Glow Green",
+          "code": "PLA-GL-01",
+          "hex": "#70eca6"
+        },
+        {
+          "name": "Glow Natural",
+          "code": "PLA-GL-02",
+          "hex": "#e3e6dc"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-GLOW-V1",
+        "filename": "novtau-pla-glow-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-glow-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-high-speed",
+      "skuName": "PLA High-Speed",
+      "category": "PLA",
+      "gradeId": "pla-high-speed",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "200 - 240 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "50 - 55 °C, 4 - 6 h",
+        "printSpeed": "60 - 500 mm/s"
+      },
+      "colorCount": 6,
+      "colors": [
+        {
+          "name": "Yellow",
+          "code": "PLA-HS-01",
+          "hex": "#faeb31"
+        },
+        {
+          "name": "Blue",
+          "code": "PLA-HS-02",
+          "hex": "#1e9feb"
+        },
+        {
+          "name": "Pink",
+          "code": "PLA-HS-03",
+          "hex": "#f71aa3"
+        },
+        {
+          "name": "Ivory White",
+          "code": "PLA-HS-04",
+          "hex": "#f1ede6"
+        },
+        {
+          "name": "Gray",
+          "code": "PLA-HS-05",
+          "hex": "#959595"
+        },
+        {
+          "name": "Black",
+          "code": "PLA-HS-06",
+          "hex": "#3b3b3b"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-HIGH-SPEED-V1",
+        "filename": "novtau-pla-high-speed-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-high-speed-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-lite",
+      "skuName": "PLA Lite",
+      "category": "PLA",
+      "gradeId": "pla-lite",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190 - 230 °C",
+        "bedTempC": "25 - 60 °C",
+        "drying": "50 - 55 °C, 4 - 6 h",
+        "printSpeed": "40 - 250 mm/s"
+      },
+      "colorCount": 16,
+      "colors": [
+        {
+          "name": "Yellow",
+          "code": "PLA-LT-01",
+          "hex": "#f9d53f"
+        },
+        {
+          "name": "White",
+          "code": "PLA-LT-02",
+          "hex": "#ebebeb"
+        },
+        {
+          "name": "Apricot Blossom",
+          "code": "PLA-LT-03",
+          "hex": "#f4bcc1"
+        },
+        {
+          "name": "Cream Pink",
+          "code": "PLA-LT-04",
+          "hex": "#f5c6d5"
+        },
+        {
+          "name": "Blue",
+          "code": "PLA-LT-05",
+          "hex": "#346fc7"
+        },
+        {
+          "name": "White Blue",
+          "code": "PLA-LT-06",
+          "hex": "#b9e3e7"
+        },
+        {
+          "name": "Emerald Blue",
+          "code": "PLA-LT-07",
+          "hex": "#7ddbc8"
+        },
+        {
+          "name": "White Green",
+          "code": "PLA-LT-08",
+          "hex": "#8edea3"
+        },
+        {
+          "name": "Red",
+          "code": "PLA-LT-09",
+          "hex": "#d43c47"
+        },
+        {
+          "name": "Black",
+          "code": "PLA-LT-10",
+          "hex": "#353535"
+        },
+        {
+          "name": "Green",
+          "code": "PLA-LT-11",
+          "hex": "#63bd51"
+        },
+        {
+          "name": "Orange",
+          "code": "PLA-LT-12",
+          "hex": "#f76329"
+        },
+        {
+          "name": "Macaron Yellow",
+          "code": "PLA-LT-13",
+          "hex": "#fbe08a"
+        },
+        {
+          "name": "Macaron Pink",
+          "code": "PLA-LT-14",
+          "hex": "#f8c6c5"
+        },
+        {
+          "name": "Macaron Purple",
+          "code": "PLA-LT-15",
+          "hex": "#d8cae3"
+        },
+        {
+          "name": "Macaron Green",
+          "code": "PLA-LT-16",
+          "hex": "#bde3b8"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-LITE-V1",
+        "filename": "novtau-pla-lite-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-lite-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-marble",
+      "skuName": "PLA Marble",
+      "category": "PLA",
+      "gradeId": "pla-marble",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Red Granite",
+          "code": "PLA-MB-01",
+          "hex": "#ba4f3e"
+        },
+        {
+          "name": "White Marble",
+          "code": "PLA-MB-02",
+          "hex": "#cdcdcd"
+        },
+        {
+          "name": "Granite Marble",
+          "code": "PLA-MB-03",
+          "hex": "#d8c8bd"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-MARBLE-V1",
+        "filename": "novtau-pla-marble-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-marble-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-matte",
+      "skuName": "PLA Matte",
+      "category": "PLA",
+      "gradeId": "pla-matte",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 300 mm/s"
+      },
+      "colorCount": 30,
+      "colors": [
+        {
+          "name": "Matte Ivory White",
+          "code": "PLA-MT-01",
+          "hex": "#e2e4ea"
+        },
+        {
+          "name": "Matte Lemon Yellow",
+          "code": "PLA-MT-02",
+          "hex": "#efce1c"
+        },
+        {
+          "name": "Matte Mandarin Orange",
+          "code": "PLA-MT-03",
+          "hex": "#f65e22"
+        },
+        {
+          "name": "Matte Sakura Pink",
+          "code": "PLA-MT-04",
+          "hex": "#ec96a8"
+        },
+        {
+          "name": "Matte Lilac Purple",
+          "code": "PLA-MT-05",
+          "hex": "#8b53b7"
+        },
+        {
+          "name": "Matte Scarlet Red",
+          "code": "PLA-MT-06",
+          "hex": "#e52929"
+        },
+        {
+          "name": "Matte Forest Green",
+          "code": "PLA-MT-07",
+          "hex": "#1b9c5f"
+        },
+        {
+          "name": "Matte Blue",
+          "code": "PLA-MT-08",
+          "hex": "#43b3f1"
+        },
+        {
+          "name": "Matte Desert Tan",
+          "code": "PLA-MT-09",
+          "hex": "#e0bca3"
+        },
+        {
+          "name": "Matte Latte Brown",
+          "code": "PLA-MT-10",
+          "hex": "#d4b8a1"
+        },
+        {
+          "name": "Matte Caramel",
+          "code": "PLA-MT-11",
+          "hex": "#ae613c"
+        },
+        {
+          "name": "Matte Ash Gray",
+          "code": "PLA-MT-12",
+          "hex": "#82848b"
+        },
+        {
+          "name": "Matte Nardo Gray",
+          "code": "PLA-MT-13",
+          "hex": "#727276"
+        },
+        {
+          "name": "Matte Charcoal",
+          "code": "PLA-MT-14",
+          "hex": "#303032"
+        },
+        {
+          "name": "Matte Peach Pink",
+          "code": "PLA-MT-15",
+          "hex": "#ebbab1"
+        },
+        {
+          "name": "Matte Ice Blue",
+          "code": "PLA-MT-16",
+          "hex": "#8dd3de"
+        },
+        {
+          "name": "Matte Milk Green",
+          "code": "PLA-MT-17",
+          "hex": "#d2d7ba"
+        },
+        {
+          "name": "Matte Cream Yellow",
+          "code": "PLA-MT-18",
+          "hex": "#d4e4ab"
+        },
+        {
+          "name": "Matte Fresh Mint",
+          "code": "PLA-MT-19",
+          "hex": "#acd9d6"
+        },
+        {
+          "name": "Matte Bright Yellow",
+          "code": "PLA-MT-20",
+          "hex": "#f4d879"
+        },
+        {
+          "name": "Matte Sky Blue",
+          "code": "PLA-MT-21",
+          "hex": "#9cc0dc"
+        },
+        {
+          "name": "Matte Powder Blue",
+          "code": "PLA-MT-22",
+          "hex": "#bbcbe1"
+        },
+        {
+          "name": "Matte Light Lilac",
+          "code": "PLA-MT-23",
+          "hex": "#d7c5e2"
+        },
+        {
+          "name": "Matte Coral Pink",
+          "code": "PLA-MT-24",
+          "hex": "#eda096"
+        },
+        {
+          "name": "Matte Apricot",
+          "code": "PLA-MT-25",
+          "hex": "#f7da9a"
+        },
+        {
+          "name": "Matte Apple Green",
+          "code": "PLA-MT-26",
+          "hex": "#b4e372"
+        },
+        {
+          "name": "Matte Blush Pink",
+          "code": "PLA-MT-27",
+          "hex": "#f2c8cc"
+        },
+        {
+          "name": "Matte Soft Lavender",
+          "code": "PLA-MT-28",
+          "hex": "#cdb3d4"
+        },
+        {
+          "name": "Matte Wisteria",
+          "code": "PLA-MT-29",
+          "hex": "#c1a0d8"
+        },
+        {
+          "name": "Matte Pale Yellow",
+          "code": "PLA-MT-30",
+          "hex": "#f4db96"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-MATTE-V1",
+        "filename": "novtau-pla-matte-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-matte-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-matte-multi-color",
+      "skuName": "PLA Matte Multi-Color",
+      "category": "PLA",
+      "gradeId": "pla-matte-multi-color",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 5,
+      "colors": [
+        {
+          "name": "Matte Dopamine",
+          "code": "PLA-MM-01",
+          "hex": "#e3dcea"
+        },
+        {
+          "name": "Matte Macaron",
+          "code": "PLA-MM-02",
+          "hex": "#efd6ab"
+        },
+        {
+          "name": "Starlit Dream",
+          "code": "PLA-MM-03",
+          "hex": "#c7dde8"
+        },
+        {
+          "name": "Spring Bloom",
+          "code": "PLA-MM-04",
+          "hex": "#d4e5a3"
+        },
+        {
+          "name": "Peach Cream",
+          "code": "PLA-MM-05",
+          "hex": "#f8d8cf"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-MATTE-MULTI-COLOR-V1",
+        "filename": "novtau-pla-matte-multi-color-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-matte-multi-color-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-metal",
+      "skuName": "PLA Metal",
+      "category": "PLA",
+      "gradeId": "pla-metal",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Copper Brown Metallic",
+          "code": "PLA-ME-01",
+          "hex": "#9d7864"
+        },
+        {
+          "name": "Iron Gray Metallic",
+          "code": "PLA-ME-02",
+          "hex": "#767470"
+        },
+        {
+          "name": "Steel Gray Metallic",
+          "code": "PLA-ME-03",
+          "hex": "#b3b3b4"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-METAL-V1",
+        "filename": "novtau-pla-metal-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-metal-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-pearl",
+      "skuName": "PLA Pearl",
+      "category": "PLA",
+      "gradeId": "pla-pearl",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 5,
+      "colors": [
+        {
+          "name": "Pearl Pink",
+          "code": "PLA-PL-01",
+          "hex": "#eea0ba"
+        },
+        {
+          "name": "Pearl Purple",
+          "code": "PLA-PL-02",
+          "hex": "#a77ccf"
+        },
+        {
+          "name": "Pearl Green",
+          "code": "PLA-PL-03",
+          "hex": "#a8dbc9"
+        },
+        {
+          "name": "Pearl Blue",
+          "code": "PLA-PL-04",
+          "hex": "#91e1f0"
+        },
+        {
+          "name": "Pearl Yellow",
+          "code": "PLA-PL-05",
+          "hex": "#f2db61"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-PEARL-V1",
+        "filename": "novtau-pla-pearl-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-pearl-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-photochromic",
+      "skuName": "PLA Photochromic",
+      "category": "PLA",
+      "gradeId": "pla-photochromic",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "UV Purple-Red",
+          "code": "PLA-UV-01",
+          "hex": "#ec8cc4"
+        },
+        {
+          "name": "UV Red",
+          "code": "PLA-UV-02",
+          "hex": "#f68ea3"
+        },
+        {
+          "name": "UV Blue",
+          "code": "PLA-UV-03",
+          "hex": "#dbe6ef"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-PHOTOCHROMIC-V1",
+        "filename": "novtau-pla-photochromic-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-photochromic-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-silk-multi-color",
+      "skuName": "PLA Silk Multi-Color",
+      "category": "PLA",
+      "gradeId": "pla-silk-multi-color",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 250 mm/s"
+      },
+      "colorCount": 7,
+      "colors": [
+        {
+          "name": "Dawn Radiance",
+          "code": "PLA-SM-01",
+          "hex": "#f6adae"
+        },
+        {
+          "name": "Aurora Purple",
+          "code": "PLA-SM-02",
+          "hex": "#c4eac3"
+        },
+        {
+          "name": "South Beach",
+          "code": "PLA-SM-03",
+          "hex": "#afd1d8"
+        },
+        {
+          "name": "Midnight Blaze",
+          "code": "PLA-SM-04",
+          "hex": "#d26bb8"
+        },
+        {
+          "name": "Blue Hawaii",
+          "code": "PLA-SM-05",
+          "hex": "#50aed6"
+        },
+        {
+          "name": "Red-Gold Dual",
+          "code": "PLA-SM-06",
+          "hex": "#eb846b"
+        },
+        {
+          "name": "Yellow-Green Dual",
+          "code": "PLA-SM-07",
+          "hex": "#a8db75"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-SILK-MULTI-COLOR-V1",
+        "filename": "novtau-pla-silk-multi-color-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-silk-multi-color-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-silk-plus",
+      "skuName": "PLA Silk+",
+      "category": "PLA",
+      "gradeId": "pla-silk-plus",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 250 mm/s"
+      },
+      "colorCount": 23,
+      "colors": [
+        {
+          "name": "Gold",
+          "code": "PLA-SK-01",
+          "hex": "#f5ce31"
+        },
+        {
+          "name": "Silver",
+          "code": "PLA-SK-02",
+          "hex": "#c6c7c9"
+        },
+        {
+          "name": "White",
+          "code": "PLA-SK-03",
+          "hex": "#f8f7f2"
+        },
+        {
+          "name": "Candy Red",
+          "code": "PLA-SK-04",
+          "hex": "#df6165"
+        },
+        {
+          "name": "Candy Green",
+          "code": "PLA-SK-05",
+          "hex": "#1aba7a"
+        },
+        {
+          "name": "Blue",
+          "code": "PLA-SK-06",
+          "hex": "#095de2"
+        },
+        {
+          "name": "Baby Blue",
+          "code": "PLA-SK-07",
+          "hex": "#0eaef3"
+        },
+        {
+          "name": "Purple",
+          "code": "PLA-SK-08",
+          "hex": "#bb5cca"
+        },
+        {
+          "name": "Rose Gold",
+          "code": "PLA-SK-09",
+          "hex": "#a55135"
+        },
+        {
+          "name": "Pink",
+          "code": "PLA-SK-10",
+          "hex": "#efa0b5"
+        },
+        {
+          "name": "Champagne",
+          "code": "PLA-SK-11",
+          "hex": "#e2ab4a"
+        },
+        {
+          "name": "Silk Rose Red",
+          "code": "PLA-SK-12",
+          "hex": "#da2867"
+        },
+        {
+          "name": "Silk Bronze",
+          "code": "PLA-SK-13",
+          "hex": "#b1af88"
+        },
+        {
+          "name": "Silk Yellow",
+          "code": "PLA-SK-14",
+          "hex": "#f5d740"
+        },
+        {
+          "name": "Silk Black",
+          "code": "PLA-SK-15",
+          "hex": "#373738"
+        },
+        {
+          "name": "Sea Salt Blue",
+          "code": "PLA-SK-16",
+          "hex": "#bbe7f3"
+        },
+        {
+          "name": "Hot Pink",
+          "code": "PLA-SK-17",
+          "hex": "#efb8d8"
+        },
+        {
+          "name": "Spring Tea Green",
+          "code": "PLA-SK-18",
+          "hex": "#9ae7d7"
+        },
+        {
+          "name": "Peach Milk Pink",
+          "code": "PLA-SK-19",
+          "hex": "#f5d8d2"
+        },
+        {
+          "name": "Taro Purple",
+          "code": "PLA-SK-20",
+          "hex": "#d2c6e9"
+        },
+        {
+          "name": "Cloud Yellow",
+          "code": "PLA-SK-21",
+          "hex": "#f0dd41"
+        },
+        {
+          "name": "Robin Teal",
+          "code": "PLA-SK-22",
+          "hex": "#abe5db"
+        },
+        {
+          "name": "Pomelo Orange",
+          "code": "PLA-SK-23",
+          "hex": "#f2e1ce"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-SILK-PLUS-V1",
+        "filename": "novtau-pla-silk-plus-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-sparkle",
+      "skuName": "PLA Sparkle",
+      "category": "PLA",
+      "gradeId": "pla-sparkle",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 6,
+      "colors": [
+        {
+          "name": "Slate Gray Sparkle",
+          "code": "PLA-SP-01",
+          "hex": "#c7ceca"
+        },
+        {
+          "name": "Onyx Black Sparkle",
+          "code": "PLA-SP-02",
+          "hex": "#333333"
+        },
+        {
+          "name": "Classic Gold Sparkle",
+          "code": "PLA-SP-03",
+          "hex": "#e2a936"
+        },
+        {
+          "name": "White Gold Sparkle",
+          "code": "PLA-SP-04",
+          "hex": "#ebd3b6"
+        },
+        {
+          "name": "Blue Gold Sparkle",
+          "code": "PLA-SP-05",
+          "hex": "#6893b3"
+        },
+        {
+          "name": "Black Green Sparkle",
+          "code": "PLA-SP-06",
+          "hex": "#3c4c3f"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-SPARKLE-V1",
+        "filename": "novtau-pla-sparkle-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-sparkle-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-thermochromic",
+      "skuName": "PLA Thermochromic",
+      "category": "PLA",
+      "gradeId": "pla-thermochromic",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 3,
+      "colors": [
+        {
+          "name": "Orange to Yellow",
+          "code": "PLA-TC-01",
+          "hex": "#f5bc6e"
+        },
+        {
+          "name": "Purple to Pink",
+          "code": "PLA-TC-02",
+          "hex": "#e497d7"
+        },
+        {
+          "name": "Green to Yellow",
+          "code": "PLA-TC-03",
+          "hex": "#b8dd7d"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-THERMOCHROMIC-V1",
+        "filename": "novtau-pla-thermochromic-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-tough-plus",
+      "skuName": "PLA Tough+",
+      "category": "PLA",
+      "gradeId": "pla-tough-plus",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "30–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 10,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "PLAP-01",
+          "hex": "#363637"
+        },
+        {
+          "name": "White",
+          "code": "PLAP-02",
+          "hex": "#e8e2d8"
+        },
+        {
+          "name": "Yellow",
+          "code": "PLAP-03",
+          "hex": "#f4c733"
+        },
+        {
+          "name": "Orange",
+          "code": "PLAP-04",
+          "hex": "#f0712f"
+        },
+        {
+          "name": "Gray",
+          "code": "PLAP-05",
+          "hex": "#909193"
+        },
+        {
+          "name": "Pink",
+          "code": "PLAP-06",
+          "hex": "#f07ba6"
+        },
+        {
+          "name": "Red",
+          "code": "PLAP-07",
+          "hex": "#e6363b"
+        },
+        {
+          "name": "Green",
+          "code": "PLAP-08",
+          "hex": "#21bc75"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "PLAP-09",
+          "hex": "#e7d1be"
+        },
+        {
+          "name": "Blue",
+          "code": "PLAP-10",
+          "hex": "#3667d9"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-TOUGH-PLUS-V1",
+        "filename": "novtau-pla-tough-plus-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-translucent",
+      "skuName": "PLA Translucent",
+      "category": "PLA",
+      "gradeId": "pla-translucent",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "190–230 °C",
+        "bedTempC": "25–60 °C",
+        "drying": "55 °C for 6 h",
+        "printSpeed": "Up to 200 mm/s"
+      },
+      "colorCount": 14,
+      "colors": [
+        {
+          "name": "Teal",
+          "code": "PLA-TL-01",
+          "hex": "#5cdcc7"
+        },
+        {
+          "name": "Blue",
+          "code": "PLA-TL-02",
+          "hex": "#40b1f6"
+        },
+        {
+          "name": "Purple",
+          "code": "PLA-TL-03",
+          "hex": "#ad82da"
+        },
+        {
+          "name": "Light Jade",
+          "code": "PLA-TL-04",
+          "hex": "#a4e3c4"
+        },
+        {
+          "name": "Mellow Yellow",
+          "code": "PLA-TL-05",
+          "hex": "#f3d75c"
+        },
+        {
+          "name": "Cherry Pink",
+          "code": "PLA-TL-06",
+          "hex": "#fa95a2"
+        },
+        {
+          "name": "Ice Blue",
+          "code": "PLA-TL-07",
+          "hex": "#b9dce3"
+        },
+        {
+          "name": "Translucent Pink-White",
+          "code": "PLA-TL-08",
+          "hex": "#e7b9cb"
+        },
+        {
+          "name": "Translucent Blue-White-Orange",
+          "code": "PLA-TL-09",
+          "hex": "#eadaab"
+        },
+        {
+          "name": "Crystal Rainbow (Pink-Yellow)",
+          "code": "PLA-TL-10",
+          "hex": "#f8c497"
+        },
+        {
+          "name": "Crystal Rainbow (Red-Yellow-Blue)",
+          "code": "PLA-TL-11",
+          "hex": "#f8e5b3"
+        },
+        {
+          "name": "Crystal Rainbow (Blue-Purple)",
+          "code": "PLA-TL-12",
+          "hex": "#b8bfed"
+        },
+        {
+          "name": "Crystal Rainbow (Blue-Green)",
+          "code": "PLA-TL-13",
+          "hex": "#8fe8df"
+        },
+        {
+          "name": "Translucent Green",
+          "code": "PLA-TL-14",
+          "hex": "#34d9cf"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-TRANSLUCENT-V1",
+        "filename": "novtau-pla-translucent-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-translucent-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "pla-wood",
+      "skuName": "PLA Wood",
+      "category": "PLA",
+      "gradeId": "pla-wood",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "210–235 °C",
+        "bedTempC": "55–65 °C",
+        "drying": "55 °C for 8 h",
+        "printSpeed": "Up to 150 mm/s"
+      },
+      "colorCount": 5,
+      "colors": [
+        {
+          "name": "Black Walnut",
+          "code": "PLA-WD-01",
+          "hex": "#62483f"
+        },
+        {
+          "name": "Cherry Wood",
+          "code": "PLA-WD-02",
+          "hex": "#834f41"
+        },
+        {
+          "name": "Classic Birch",
+          "code": "PLA-WD-03",
+          "hex": "#ccab8e"
+        },
+        {
+          "name": "Rust Brown",
+          "code": "PLA-WD-04",
+          "hex": "#c97142"
+        },
+        {
+          "name": "Wood Tone",
+          "code": "PLA-WD-05",
+          "hex": "#c4a184"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PLA-WOOD-V1",
+        "filename": "novtau-pla-wood-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-pla-wood-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "sign-letter",
+      "skuName": "Sign Letter Blackout",
+      "category": "PLA",
+      "gradeId": "sign-letter",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "Standard 200 mm spool",
+        "nozzleTempC": "195 - 230 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "50 - 55 °C, 4 - 6 h",
+        "printSpeed": "40 - 250 mm/s"
+      },
+      "colorCount": 13,
+      "colors": [
+        {
+          "name": "Silver",
+          "code": "SIGN-01",
+          "hex": "#cfcfd1"
+        },
+        {
+          "name": "Light Gray",
+          "code": "SIGN-02",
+          "hex": "#ccccce"
+        },
+        {
+          "name": "White",
+          "code": "SIGN-03",
+          "hex": "#f0f0f0"
+        },
+        {
+          "name": "Black",
+          "code": "SIGN-04",
+          "hex": "#4e4e4d"
+        },
+        {
+          "name": "Red",
+          "code": "SIGN-05",
+          "hex": "#f06c7c"
+        },
+        {
+          "name": "Blue",
+          "code": "SIGN-06",
+          "hex": "#4dc8f4"
+        },
+        {
+          "name": "Yellow",
+          "code": "SIGN-07",
+          "hex": "#faf122"
+        },
+        {
+          "name": "Green",
+          "code": "SIGN-08",
+          "hex": "#7ce147"
+        },
+        {
+          "name": "Blackout Black",
+          "code": "SIGN-09",
+          "hex": "#3f3f3f"
+        },
+        {
+          "name": "Blackout Silver",
+          "code": "SIGN-10",
+          "hex": "#c5c7c9"
+        },
+        {
+          "name": "Blackout Gray",
+          "code": "SIGN-11",
+          "hex": "#c3c3c4"
+        },
+        {
+          "name": "Blackout Pure White",
+          "code": "SIGN-12",
+          "hex": "#f4f4f7"
+        },
+        {
+          "name": "Blackout Gold",
+          "code": "SIGN-13",
+          "hex": "#dac08d"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-SIGN-LETTER-V1",
+        "filename": "novtau-sign-letter-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-sign-letter-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "peba",
+      "skuName": "PEBA",
+      "category": "TPU",
+      "gradeId": "peba",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "225 - 250 °C",
+        "bedTempC": "40 - 65 °C",
+        "drying": "65 - 70 °C, 4 - 6 h",
+        "printSpeed": "30 - 100 mm/s"
+      },
+      "colorCount": 7,
+      "colors": [
+        {
+          "name": "White",
+          "code": "PEBA-01",
+          "hex": "#efeeea"
+        },
+        {
+          "name": "Black",
+          "code": "PEBA-02",
+          "hex": "#323232"
+        },
+        {
+          "name": "Red",
+          "code": "PEBA-03",
+          "hex": "#f25663"
+        },
+        {
+          "name": "Orange",
+          "code": "PEBA-04",
+          "hex": "#f99d41"
+        },
+        {
+          "name": "Blue",
+          "code": "PEBA-05",
+          "hex": "#3ab5f6"
+        },
+        {
+          "name": "Rainbow Blue-Purple",
+          "code": "PEBA-06",
+          "hex": "#c0b1f2"
+        },
+        {
+          "name": "Summer Rainbow",
+          "code": "PEBA-07",
+          "hex": "#f7d754"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-PEBA-V1",
+        "filename": "novtau-peba-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-peba-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-72d",
+      "skuName": "TPU 72D",
+      "category": "TPU",
+      "gradeId": "tpu-72d",
+      "hardness": "Shore 72D",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "225 - 250 °C",
+        "bedTempC": "45 - 65 °C",
+        "drying": "60 - 65 °C, 4 - 6 h",
+        "printSpeed": "40 - 120 mm/s"
+      },
+      "colorCount": 7,
+      "colors": [
+        {
+          "name": "Natural",
+          "code": "TPU-72D-01",
+          "hex": "#efeee9"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-72D-02",
+          "hex": "#4a4a4b"
+        },
+        {
+          "name": "Gray",
+          "code": "TPU-72D-03",
+          "hex": "#7c7e80"
+        },
+        {
+          "name": "Light Blue",
+          "code": "TPU-72D-04",
+          "hex": "#96dce9"
+        },
+        {
+          "name": "Light Pink",
+          "code": "TPU-72D-05",
+          "hex": "#f8c6d5"
+        },
+        {
+          "name": "Light Yellow",
+          "code": "TPU-72D-06",
+          "hex": "#fae3b6"
+        },
+        {
+          "name": "Cyan Blue",
+          "code": "TPU-72D-07",
+          "hex": "#29e2ed"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-72D-V1",
+        "filename": "novtau-tpu-72d-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-72d-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-75a",
+      "skuName": "TPU 75A",
+      "category": "TPU",
+      "gradeId": "tpu-75a",
+      "hardness": "Shore 75A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "205 - 230 °C",
+        "bedTempC": "30 - 50 °C",
+        "drying": "55 - 60 °C, 4 - 6 h",
+        "printSpeed": "15 - 40 mm/s"
+      },
+      "colorCount": 5,
+      "colors": [
+        {
+          "name": "Clear",
+          "code": "TPU-75A-01",
+          "hex": "#e5e6e2"
+        },
+        {
+          "name": "White",
+          "code": "TPU-75A-02",
+          "hex": "#f2f2f0"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "TPU-75A-03",
+          "hex": "#faf422"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-75A-04",
+          "hex": "#2e2e2e"
+        },
+        {
+          "name": "Gray",
+          "code": "TPU-75A-05",
+          "hex": "#959698"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-75A-V1",
+        "filename": "novtau-tpu-75a-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-75a-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-75d",
+      "skuName": "TPU 75D",
+      "category": "TPU",
+      "gradeId": "tpu-75d",
+      "hardness": "Shore 75D",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "225 - 250 °C",
+        "bedTempC": "45 - 65 °C",
+        "drying": "60 - 65 °C, 4 - 6 h",
+        "printSpeed": "40 - 120 mm/s"
+      },
+      "colorCount": 2,
+      "colors": [
+        {
+          "name": "Clear",
+          "code": "TPU-75D-01",
+          "hex": "#eae7db"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-75D-02",
+          "hex": "#303030"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-75D-V1",
+        "filename": "novtau-tpu-75d-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-75d-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-80a",
+      "skuName": "TPU 80A",
+      "category": "TPU",
+      "gradeId": "tpu-80a",
+      "hardness": "Shore 80A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "210 - 235 °C",
+        "bedTempC": "30 - 55 °C",
+        "drying": "55 - 60 °C, 4 - 6 h",
+        "printSpeed": "20 - 50 mm/s"
+      },
+      "colorCount": 4,
+      "colors": [
+        {
+          "name": "White",
+          "code": "TPU-80A-01",
+          "hex": "#f0efec"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-80A-02",
+          "hex": "#2c2c2c"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-80A-03",
+          "hex": "#0f5be8"
+        },
+        {
+          "name": "Orange Red",
+          "code": "TPU-80A-04",
+          "hex": "#f67d3e"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-80A-V1",
+        "filename": "novtau-tpu-80a-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-80a-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-85a",
+      "skuName": "TPU 85A",
+      "category": "TPU",
+      "gradeId": "tpu-85a-series",
+      "hardness": "Shore 85A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "210 - 235 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "25 - 60 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Clear",
+          "code": "TPU-85A-01",
+          "hex": "#e4e3df"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-85A-02",
+          "hex": "#1d1e1d"
+        },
+        {
+          "name": "Red",
+          "code": "TPU-85A-03",
+          "hex": "#f23f46"
+        },
+        {
+          "name": "Blue",
+          "code": "TPU-85A-04",
+          "hex": "#b0baea"
+        },
+        {
+          "name": "Gray",
+          "code": "TPU-85A-05",
+          "hex": "#999b9d"
+        },
+        {
+          "name": "Translucent Pink",
+          "code": "TPU-85A-06",
+          "hex": "#ee75b8"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "TPU-85A-07",
+          "hex": "#ebf53b"
+        },
+        {
+          "name": "Translucent Orange",
+          "code": "TPU-85A-08",
+          "hex": "#e06932"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-85A-09",
+          "hex": "#2ba9d2"
+        },
+        {
+          "name": "Yellow",
+          "code": "TPU-85A-10",
+          "hex": "#f4de41"
+        },
+        {
+          "name": "Orange",
+          "code": "TPU-85A-11",
+          "hex": "#ea4e31"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "TPU-85A-12",
+          "hex": "#d0ad7d"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-85A-V1",
+        "filename": "novtau-tpu-85a-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-85a-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-90a",
+      "skuName": "TPU 90A",
+      "category": "TPU",
+      "gradeId": "tpu-90a-series",
+      "hardness": "Shore 90A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "215 - 240 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "30 - 80 mm/s"
+      },
+      "colorCount": 11,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "TPU-90A-01",
+          "hex": "#353535"
+        },
+        {
+          "name": "Gray",
+          "code": "TPU-90A-02",
+          "hex": "#919395"
+        },
+        {
+          "name": "White",
+          "code": "TPU-90A-03",
+          "hex": "#f2f1ef"
+        },
+        {
+          "name": "Orange Red",
+          "code": "TPU-90A-04",
+          "hex": "#f48848"
+        },
+        {
+          "name": "Translucent Red",
+          "code": "TPU-90A-05",
+          "hex": "#df142e"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-90A-06",
+          "hex": "#2375d9"
+        },
+        {
+          "name": "Clear",
+          "code": "TPU-90A-07",
+          "hex": "#e8e7e5"
+        },
+        {
+          "name": "Matte Navy Blue",
+          "code": "TPU-90A-08",
+          "hex": "#2c3c66"
+        },
+        {
+          "name": "Matte Skin Tone",
+          "code": "TPU-90A-09",
+          "hex": "#edcfb6"
+        },
+        {
+          "name": "Matte Black",
+          "code": "TPU-90A-10",
+          "hex": "#3c3c3b"
+        },
+        {
+          "name": "Matte White",
+          "code": "TPU-90A-11",
+          "hex": "#f6f4ef"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-90A-V1",
+        "filename": "novtau-tpu-90a-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-90a-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-95a-high-flow",
+      "skuName": "TPU 95A High-Flow",
+      "category": "TPU",
+      "gradeId": "tpu-95a-high-flow",
+      "hardness": "Shore 95A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "200–230 °C",
+        "bedTempC": "25–50 °C",
+        "drying": "70 °C for 8 h",
+        "printSpeed": "Up to 100 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Gray",
+          "code": "TPU-95HF-01",
+          "hex": "#9c9d9f"
+        },
+        {
+          "name": "Yellow",
+          "code": "TPU-95HF-02",
+          "hex": "#f2f31f"
+        },
+        {
+          "name": "Red",
+          "code": "TPU-95HF-03",
+          "hex": "#f57277"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-95HF-04",
+          "hex": "#444544"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "TPU-95HF-05",
+          "hex": "#f8ceae"
+        },
+        {
+          "name": "Clear",
+          "code": "TPU-95HF-06",
+          "hex": "#ecece6"
+        },
+        {
+          "name": "Translucent Pink",
+          "code": "TPU-95HF-07",
+          "hex": "#f456a9"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-95HF-08",
+          "hex": "#0d69da"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "TPU-95HF-09",
+          "hex": "#fcf91e"
+        },
+        {
+          "name": "Translucent Orange",
+          "code": "TPU-95HF-10",
+          "hex": "#f9a30a"
+        },
+        {
+          "name": "Blue",
+          "code": "TPU-95HF-11",
+          "hex": "#2e58a6"
+        },
+        {
+          "name": "Orange",
+          "code": "TPU-95HF-12",
+          "hex": "#fa653a"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-95A-HF-V1",
+        "filename": "novtau-tpu-95a-high-flow-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-98a",
+      "skuName": "TPU 98A",
+      "category": "TPU",
+      "gradeId": "tpu-98a",
+      "hardness": "Shore 98A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "220 - 245 °C",
+        "bedTempC": "40 - 65 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "40 - 120 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "TPU-98A-01",
+          "hex": "#2a2a2a"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-98A-V1",
+        "filename": "novtau-tpu-98a-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-98a-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-antibacterial",
+      "skuName": "TPU Antibacterial",
+      "category": "TPU",
+      "gradeId": "tpu-antibacterial",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "210 - 235 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "25 - 60 mm/s"
+      },
+      "colorCount": 1,
+      "colors": [
+        {
+          "name": "Clear",
+          "code": "TPU-AB-01",
+          "hex": "#edebe8"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-ANTIBACTERIAL-V1",
+        "filename": "novtau-tpu-antibacterial-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-antibacterial-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-flexible",
+      "skuName": "TPU Flexible",
+      "category": "TPU",
+      "gradeId": "tpu-85a",
+      "hardness": "Shore 85A",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "220–240 °C",
+        "bedTempC": "30–60 °C",
+        "drying": "70 °C for 8 h",
+        "printSpeed": "Up to 40 mm/s"
+      },
+      "colorCount": 12,
+      "colors": [
+        {
+          "name": "Black",
+          "code": "TPU-FX-01",
+          "hex": "#454544"
+        },
+        {
+          "name": "Quicksilver",
+          "code": "TPU-FX-02",
+          "hex": "#a7acb3"
+        },
+        {
+          "name": "Neon Orange",
+          "code": "TPU-FX-03",
+          "hex": "#ec4e32"
+        },
+        {
+          "name": "Flesh",
+          "code": "TPU-FX-04",
+          "hex": "#d1ad7e"
+        },
+        {
+          "name": "Translucent Pink",
+          "code": "TPU-FX-05",
+          "hex": "#ef74b7"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "TPU-FX-06",
+          "hex": "#ebf53a"
+        },
+        {
+          "name": "Translucent Orange",
+          "code": "TPU-FX-07",
+          "hex": "#e16832"
+        },
+        {
+          "name": "Red",
+          "code": "TPU-FX-08",
+          "hex": "#ba444a"
+        },
+        {
+          "name": "Blue",
+          "code": "TPU-FX-09",
+          "hex": "#13459b"
+        },
+        {
+          "name": "Yellow",
+          "code": "TPU-FX-10",
+          "hex": "#f5dd40"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-FX-11",
+          "hex": "#2aaad2"
+        },
+        {
+          "name": "Clear",
+          "code": "TPU-FX-12",
+          "hex": "#c3c6c9"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-FLEXIBLE-V1",
+        "filename": "novtau-tpu-flexible-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-flexible-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-glow",
+      "skuName": "TPU Glow",
+      "category": "TPU",
+      "gradeId": "tpu-glow",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "215 - 240 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "25 - 70 mm/s"
+      },
+      "colorCount": 7,
+      "colors": [
+        {
+          "name": "Glow Purple",
+          "code": "TPU-GL-01",
+          "hex": "#d87aec"
+        },
+        {
+          "name": "Glow Light Green",
+          "code": "TPU-GL-02",
+          "hex": "#98f55f"
+        },
+        {
+          "name": "Glow Deep Blue",
+          "code": "TPU-GL-03",
+          "hex": "#22b7f3"
+        },
+        {
+          "name": "Glow Pink",
+          "code": "TPU-GL-04",
+          "hex": "#fae2d8"
+        },
+        {
+          "name": "Glow Green",
+          "code": "TPU-GL-05",
+          "hex": "#f6f2e4"
+        },
+        {
+          "name": "Glow Yellow",
+          "code": "TPU-GL-06",
+          "hex": "#efe9a7"
+        },
+        {
+          "name": "Glow Blue",
+          "code": "TPU-GL-07",
+          "hex": "#f5f5f1"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-GLOW-V1",
+        "filename": "novtau-tpu-glow-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-glow-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-multi-color",
+      "skuName": "TPU Multi-Color",
+      "category": "TPU",
+      "gradeId": "tpu-multi-color",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "215 - 235 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 60 °C, 4 - 6 h",
+        "printSpeed": "30 - 80 mm/s"
+      },
+      "colorCount": 5,
+      "colors": [
+        {
+          "name": "Aurora",
+          "code": "TPU-MC-01",
+          "hex": "#e3f161"
+        },
+        {
+          "name": "Sea Glass",
+          "code": "TPU-MC-02",
+          "hex": "#40ad7d"
+        },
+        {
+          "name": "Candy",
+          "code": "TPU-MC-03",
+          "hex": "#f5b05c"
+        },
+        {
+          "name": "Rainbow Blue-Purple 85A",
+          "code": "TPU-MC-04",
+          "hex": "#bfcdf5"
+        },
+        {
+          "name": "Rainbow Blue-Purple 90A",
+          "code": "TPU-MC-05",
+          "hex": "#c2baf4"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-MULTI-COLOR-V1",
+        "filename": "novtau-tpu-multi-color-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-multi-color-tds-v1.pdf"
+      }
+    },
+    {
+      "skuId": "tpu-silk",
+      "skuName": "TPU Silk",
+      "category": "TPU",
+      "gradeId": "tpu-silk",
+      "hardness": "",
+      "specifications": {
+        "diameter": "1.75 mm ± 0.02 mm",
+        "diameterMm": "1.75",
+        "toleranceMm": "0.02",
+        "netWeight": "1 kg",
+        "spool": "High-temperature reusable spool",
+        "nozzleTempC": "215 - 235 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 60 °C, 4 - 6 h",
+        "printSpeed": "30 - 70 mm/s"
+      },
+      "colorCount": 2,
+      "colors": [
+        {
+          "name": "Silk Light Silver",
+          "code": "TPU-SK-01",
+          "hex": "#bebdc1"
+        },
+        {
+          "name": "Silk Cyan Blue",
+          "code": "TPU-SK-02",
+          "hex": "#44dfe7"
+        }
+      ],
+      "tds": {
+        "docId": "TDS-TPU-SILK-V1",
+        "filename": "novtau-tpu-silk-tds-v1.pdf",
+        "url": "https://novtau.com/downloads/novtau-tpu-silk-tds-v1.pdf"
+      }
+    }
+  ]
+}

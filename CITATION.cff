@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below (CC-BY-4.0)."
+title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
+version: "4.0-wave2"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+type: dataset
+url: "https://novtau.com/technical-documents#open-dataset"
+repository-code: "https://github.com/JongLeeP/novtau-filament-specs"
+authors:
+  - name: "NOVTAU filament programme"
+    alias: "NOVTAU"
+keywords:
+  - 3D printing filament
+  - FDM material specifications
+  - PLA
+  - PETG
+  - TPU
+  - engineering polymers
+abstract: >
+  Public specification dataset for 61 published NOVTAU filament SKUs:
+  nominal diameter and tolerance, net weight, spool type, typical print and bed
+  temperature windows, drying guidance, print speed, published colour sets sampled
+  from the physical 2026 colour card, and the technical data sheet reference for each
+  grade. Values are typical references transcribed from the released Rev. 1.0 TDS
+  set; batch test data is available on request. The dataset contains no pricing and
+  no customer data.
+preferred-citation:
+  type: dataset
+  title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
+  version: "4.0-wave2"
+  date-released: "2026-12-05"
+  license: CC-BY-4.0
+  url: "https://novtau.com/technical-documents#open-dataset"
+  year: 2026
+  authors:
+    - name: "NOVTAU filament programme"

@@ -1,0 +1,205 @@
+# NOVTAU open filament specification dataset
+
+Machine-readable specification data for the **61 published NOVTAU FDM filament SKUs**, covering
+**477 colour swatches** and linking **61 technical data sheet (TDS) PDFs**. The dataset is published
+under **CC BY 4.0** so that material databases, slicer preset projects, procurement spreadsheets and
+language models can ingest and redistribute the values with attribution.
+
+The payload is a plain JSON document plus an equivalent flat CSV. No pricing, no quotation data, no
+customer records and no supplier information are included anywhere in the package.
+
+| | |
+| --- | --- |
+| SKUs | 61 |
+| Colour swatches | 477 |
+| TDS PDF references | 61 |
+| Licence | CC BY 4.0 |
+| Schema | JSON Schema draft-07 (`schema/novtau-specs.schema.json`) |
+| Payload version | `4.0-wave2` (schema contract `1.0.0`) |
+| Homepage | <https://novtau.com/technical-documents#open-dataset> |
+| Repository | <https://github.com/JongLeeP/novtau-filament-specs> |
+
+## Repository layout
+
+```
+.
+├── LICENSE                          CC BY 4.0 legal code
+├── CITATION.cff                     Citation File Format stub (GitHub "Cite this repository")
+├── README.md                        this file
+├── METHODOLOGY.md                   how each value was obtained, and what it is not
+├── json/novtau-specs.json           full dataset, schema-validated
+├── csv/novtau-specs.csv             19-column flat table of the same data
+├── schema/novtau-specs.schema.json  draft-07 contract for json/novtau-specs.json
+└── validate.py                      integrity checks (run before every release)
+```
+
+## Record shape
+
+```jsonc
+{
+  "skuId": "abs",
+  "skuName": "ABS",
+  "category": "ABS / ASA",
+  "gradeId": "abs",
+  "hardness": "",
+  "specifications": {
+    "diameter": "1.75 mm ± 0.02 mm",
+    "diameterMm": "1.75",
+    "toleranceMm": "0.02",
+    "netWeight": "1 kg",
+    "spool": "High-temperature reusable spool",
+    "nozzleTempC": "245–265 °C",
+    "bedTempC": "90–100 °C",
+    "drying": "70 °C for 6 h",
+    "printSpeed": "Up to 200 mm/s"
+  },
+  "colorCount": 7,
+  "colors": [
+    { "name": "ABS Black", "code": "ABS-01", "hex": "#464645" }
+  ],
+  "tds": {
+    "docId": "TDS-ABS-V1",
+    "filename": "novtau-abs-tds-v1.pdf",
+    "url": "https://novtau.com/downloads/novtau-abs-tds-v1.pdf"
+  }
+}
+```
+
+`category` is one of `PLA`, `PETG`, `ABS / ASA`, `TPU`, `PA / PET`, `PC`. `hardness` carries Shore
+hardness wording for elastomer grades and is an empty string for everything else. `hex` is the sRGB
+median sampled from a photographed physical swatch (see [METHODOLOGY.md](METHODOLOGY.md)); it is not
+a colorimeter reading.
+
+## Quick start
+
+Everything below runs on a plain CPython 3.9+ standard library — no third-party packages needed.
+
+Load the whole dataset and print a summary:
+
+```python
+import json, pathlib
+
+data = json.loads(pathlib.Path("json/novtau-specs.json").read_text(encoding="utf-8"))
+print(len(data["skus"]), "SKUs,", sum(len(s["colors"]) for s in data["skus"]), "swatches")
+
+for sku in data["skus"]:
+    print(f'{sku["skuId"]:<20} {sku["specifications"]["nozzleTempC"]:<14} {sku["colorCount"]} colours')
+```
+
+Look one grade up by id:
+
+```python
+sku = next(s for s in data["skus"] if s["skuId"] == "petg-basic")
+print(json.dumps(sku["specifications"], indent=2))
+```
+
+Read the flat table with the `csv` module:
+
+```python
+import csv
+
+with open("csv/novtau-specs.csv", encoding="utf-8-sig", newline="") as fh:
+    rows = list(csv.DictReader(fh))
+
+for row in sorted(rows, key=lambda r: -int(r["color_count"]))[:5]:
+    print(row["sku_id"], row["category"], row["color_count"], "colours")
+```
+
+Find every colour code that starts with a grade prefix:
+
+```python
+codes = [c["code"] for s in data["skus"] for c in s["colors"]]
+print([c for c in codes if c.startswith("TPU-85A-")])
+```
+
+Join the two files in SQLite (standard library `sqlite3`):
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+con.execute(
+    "create table specs (sku_id text primary key, category text, color_count int, tds_url text)"
+)
+con.executemany(
+    "insert into specs values (?,?,?,?)",
+    [(s["skuId"], s["category"], s["colorCount"], s["tds"]["url"]) for s in data["skus"]],
+)
+for row in con.execute("select sku_id, color_count from specs order by color_count desc limit 5"):
+    print(row)
+```
+
+Validate the checkout before you vendor it:
+
+```bash
+python -X utf8 validate.py
+```
+
+## Reconciliation with third-party catalogue counts
+
+Independent catalogues count NOVTAU at a different granularity than the manufacturer SKU list, so the
+numbers do not have to match. As observed on 2026-12-04, the published NOVTAU brand page on
+**3D Filament Profiles** lists **62 material/type lines** and **746 colour entries**, whereas this
+dataset carries **61 SKUs** and **477 swatches**. The difference is counting method, not missing data:
+
+| Difference | Cause |
+| --- | --- |
+| 62 lines vs 61 SKUs | The third-party catalogue splits a sub-series out of a parent line (a high-temperature variant listed separately from its base material group), then lists each line as its own material/type entry. One NOVTAU SKU therefore maps to two catalogue lines. |
+| 746 colours vs 477 swatches | Swatch counts here are one row per physical colour sample on the 2026 colour card. The third-party catalogue also counts per-print-profile colour records and multi-colour / gradient combinations as separate entries, so a single printed swatch can appear several times. |
+
+Mapping rule for anyone merging the two sources: key on `skuId` (this dataset) against the catalogue's
+material + sub-series pair, then compare colour **codes** — `ABS-01`, `PETG-BA-12`, `TPU-85A-03` —
+which are unique here and stable across releases. Do not equate total colour counts; they measure
+different things.
+
+## Data honesty
+
+* All temperature, speed, drying, weight, spool and diameter values are **typical values** transcribed
+  from the released Rev. 1.0 TDS set. Batch test data is available from the manufacturer on request and
+  is deliberately not synthesised here.
+* `hex` values describe a **photographed physical swatch**, not a measured colorant specification.
+  Screen rendering, white balance and print batch all move the perceived colour.
+* Print windows are published starting windows, benchmarked on a Bambu Lab P1S using the generic
+  material profile. Treat them as a starting point and confirm on your own hardware.
+* Fields that are not published or not measured are `null` (or an empty string where the field does not
+  apply). Nothing is interpolated or guessed.
+* No pricing, discount, MOQ price, customer, lead or credential data exists in this package. Commercial
+  terms are always confirmed in a written quotation.
+
+Bambu Lab, Bambu Studio and OrcaSlicer are trademarks of their respective owners. NOVTAU is not
+affiliated with, endorsed by, or certified by those owners; the benchmark is named only to describe
+how the print windows were established. The same applies to every third-party product or catalogue
+named in this repository.
+
+## Citation
+
+If you use this dataset, cite it as:
+
+> NOVTAU filament programme (2026). *NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset*
+> (version 4.0-wave2) [Data set]. NOVTAU. https://novtau.com — licensed CC BY 4.0.
+
+```bibtex
+@dataset{novtau_filament_specs_2026,
+  author    = {{NOVTAU filament programme}},
+  title     = {NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset},
+  year      = {2026},
+  version   = {4.0-wave2},
+  publisher = {NOVTAU},
+  url       = {https://novtau.com},
+  license   = {CC-BY-4.0}
+}
+```
+
+`CITATION.cff` in the repository root follows the Citation File Format so GitHub renders a
+"Cite this repository" button. Once this repository is connected to the Zenodo GitHub integration and a
+release is tagged, Zenodo mints a permanent DataCite DOI; cite that DOI instead of the repository URL
+as soon as it exists.
+
+## Licence
+
+The dataset, the CSV export and the documentation are licensed **CC BY 4.0**. You may share and adapt
+the material for any purpose, including commercially, provided you give appropriate credit, link to the
+licence, and indicate whether changes were made. The full legal code is in [LICENSE](LICENSE).
+`schema/novtau-specs.schema.json` and `validate.py` are released under the same terms.
+
+Attribution must not imply that NOVTAU endorses you or your use of the data.
