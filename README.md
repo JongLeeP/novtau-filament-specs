@@ -19,6 +19,8 @@ customer records and no supplier information are included anywhere in the packag
 | Schema | JSON Schema draft-07 (`schema/novtau-specs.schema.json`) |
 | Payload version | `4.0-wave2` (schema contract `1.0.0`) |
 | Homepage | <https://novtau.com/technical-documents#open-dataset> |
+| Live JSON feed | <https://novtau.com/products.json> |
+| Slicer profiles | <https://novtau.com/slicer-profiles> |
 | Repository | <https://github.com/JongLeeP/novtau-filament-specs> |
 
 ## Repository layout
@@ -32,8 +34,23 @@ customer records and no supplier information are included anywhere in the packag
 ├── json/novtau-specs.json           full dataset, schema-validated
 ├── csv/novtau-specs.csv             19-column flat table of the same data
 ├── schema/novtau-specs.schema.json  draft-07 contract for json/novtau-specs.json
+├── calibration-models/              3 watertight binary STL calibration models (CC BY 4.0)
 └── validate.py                      integrity checks (run before every release)
 ```
+
+## Companion 3D-printable calibration models (`CC BY 4.0`)
+
+Three compact, support-free, manifold binary `.stl` test parts (millimeters, resting flat at `Z = 0`) are included in [`calibration-models/`](calibration-models/) so print farms and material qualification engineers can pair tabular TDS specs with physical swatch, clearance, and drying benchmarks:
+
+![NOVTAU Engineering Calibration Model Pack QC Preview](calibration-models/plg-models-qc-preview.png)
+
+| Model file | Dimensions (mm) | Triangles | Purpose |
+| --- | --- | ---: | --- |
+| [`novtau-filament-swatch-card-175mm.stl`](calibration-models/novtau-filament-swatch-card-175mm.stl) | `50.0 × 30.0 × 2.4` | 2,178 | 5-step opacity chip (`0.4 / 0.8 / 1.2 / 1.6 / 2.4 mm`), `5.0 mm` binder hole, recessed label pad |
+| [`novtau-tolerance-clearance-gauge.stl`](calibration-models/novtau-tolerance-clearance-gauge.stl) | `78.0 × 28.0 × 6.0` | 1,600 | 5 stepped slots (`0.15–0.40 mm` nominal clearance) + co-printed `10 × 10 × 6.0 mm` test peg |
+| [`novtau-drying-stringing-bridge-test.stl`](calibration-models/novtau-drying-stringing-bridge-test.stl) | `64.0 × 20.0 × 22.0` | 144 | `15 mm` top bridge (`1.2 mm` beam) + `25 mm` open retraction span for pre-/post-drying QC |
+
+Full mesh verification metadata (bounding boxes, watertight edge checks, signed volumes, and SHA-256 hashes) is recorded in [`calibration-models/models-manifest.json`](calibration-models/models-manifest.json).
 
 ## Record shape
 

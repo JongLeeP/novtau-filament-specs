@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "packName": "NOVTAU PLG Free 3D-Printable Engineering Calibration Model Pack",
+  "license": "CC BY 4.0",
+  "units": "mm",
+  "generator": "generate_plg_models.py",
+  "previewImage": "plg-models-qc-preview.png",
+  "models": [
+    {
+      "filename": "novtau-filament-swatch-card-175mm.stl",
+      "bytes": 108984,
+      "expected_bytes": 108984,
+      "valid_binary_stl": true,
+      "triangles": 2178,
+      "vertices": 1089,
+      "edges": 3267,
+      "connected_components": 1,
+      "euler_characteristic": 0,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "nan_or_inf_count": 0,
+      "zero_area_triangles": 0,
+      "zero_normals": 0,
+      "signed_volume_mm3": 2641.344,
+      "z_min_mm": 0.0,
+      "z_max_mm": 2.4,
+      "resting_flat_z0": true,
+      "bounding_box_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          50.0,
+          30.0,
+          2.4
+        ],
+        "size": [
+          50.0,
+          30.0,
+          2.4
+        ]
+      },
+      "sha256": "56d7753f4fdf7a4be653db142a662a51f0ac1bcb204274345becfa5bbb26a5d6"
+    },
+    {
+      "filename": "novtau-tolerance-clearance-gauge.stl",
+      "bytes": 80084,
+      "expected_bytes": 80084,
+      "valid_binary_stl": true,
+      "triangles": 1600,
+      "vertices": 804,
+      "edges": 2400,
+      "connected_components": 2,
+      "euler_characteristic": 4,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "nan_or_inf_count": 0,
+      "zero_area_triangles": 0,
+      "zero_normals": 0,
+      "signed_volume_mm3": 7767.6,
+      "z_min_mm": 0.0,
+      "z_max_mm": 6.0,
+      "resting_flat_z0": true,
+      "bounding_box_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          78.0,
+          28.0,
+          6.0
+        ],
+        "size": [
+          78.0,
+          28.0,
+          6.0
+        ]
+      },
+      "sha256": "2d954883e5a1a94fd0f6e371ac648962d502f1cedeb0219bcff93305abd3fd40"
+    },
+    {
+      "filename": "novtau-drying-stringing-bridge-test.stl",
+      "bytes": 7284,
+      "expected_bytes": 7284,
+      "valid_binary_stl": true,
+      "triangles": 144,
+      "vertices": 72,
+      "edges": 216,
+      "connected_components": 1,
+      "euler_characteristic": 0,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "nan_or_inf_count": 0,
+      "zero_area_triangles": 0,
+      "zero_normals": 0,
+      "signed_volume_mm3": 6544.0,
+      "z_min_mm": 0.0,
+      "z_max_mm": 22.0,
+      "resting_flat_z0": true,
+      "bounding_box_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          64.0,
+          20.0,
+          22.0
+        ],
+        "size": [
+          64.0,
+          20.0,
+          22.0
+        ]
+      },
+      "sha256": "15d9a9fc34db2c933323fe66864f0721ab727670ee926064c1e1975adb12636b"
+    }
+  ]
+}
