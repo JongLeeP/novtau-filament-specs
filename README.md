@@ -21,6 +21,8 @@ customer records and no supplier information are included anywhere in the packag
 | Homepage | <https://novtau.com/technical-documents#open-dataset> |
 | Live JSON feed | <https://novtau.com/products.json> |
 | Slicer profiles | <https://novtau.com/slicer-profiles> |
+| Slicer profile repo | <https://github.com/JongLeeP/novtau-filament-profiles> |
+| Engineering tools | [Technical Documents](https://novtau.com/technical-documents) · [Filament Selector](https://novtau.com/filament-selector) · [Compare](https://novtau.com/compare) · [Export Carton Calculator](https://novtau.com/export-carton-calculator) |
 | Repository | <https://github.com/JongLeeP/novtau-filament-specs> |
 
 ## Repository layout
@@ -153,6 +155,47 @@ Validate the checkout before you vendor it:
 ```bash
 python -X utf8 validate.py
 ```
+
+## Entity & open-ecosystem matrix
+
+Cross-linked archives, 3D calibration model hubs, major slicer profile libraries, and open filament databases synchronised with this 61-SKU dataset:
+
+### Open data archives & 3D calibration hubs (`CC BY 4.0`)
+
+| Platform | Resource | Direct URL |
+| --- | --- | --- |
+| **Zenodo** | Permanent Concept DOI (archived dataset) | <https://doi.org/10.5281/zenodo.24856433> |
+| **Hugging Face Datasets** | `NOVTAU/novtau-filament-specs` (CSV/JSON + STLs) | <https://huggingface.co/datasets/NOVTAU/novtau-filament-specs> |
+| **Kaggle Datasets** | 61-grade specs & calibration pack | <https://www.kaggle.com/datasets/novtaufilament/3d-printing-filament-material-specs-61-grades> |
+| **MakerWorld** | 3-piece filament calibration pack (`@NOVTAU`) | <https://makerworld.com/en/models/3795163-novtau-1-75mm-filament-calibration-pack-3-piece> |
+| **Printables** | Calibration pack (`@NOVTAU_5663056`) | <https://www.printables.com/model/1952142-novtau-175mm-filament-calibration-pack-stepped-swa> |
+| **Thingiverse** | Calibration swatch & gauge kit (`thing:7449828`) | <https://www.thingiverse.com/thing:7449828> |
+| **Thangs** | Calibration STL pack (`m/1678140`) | <https://thangs.com/m/1678140> |
+
+### Major slicer profile libraries
+
+Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://github.com/JongLeeP/novtau-filament-profiles)
+
+| Slicer | Coverage | Upstream Reference |
+| --- | --- | --- |
+| **OrcaSlicer** | 61-SKU filament profile pack | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **Bambu Studio** | 61-SKU filament profile pack | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
+| **PrusaSlicer** | 7 core grade INI templates | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
+| **UltiMaker Cura** | 7 core `.xml.fdm_material` profiles | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
+
+### Open filament databases & official engineering tools
+
+| Ecosystem / Tool | Scope | Reference |
+| --- | --- | --- |
+| **Open Filament Database (SimplyPrint)** | Brand & material YAML/JSON records (PR `#974` merged) | <https://github.com/SimplyPrint/open-filament-database/tree/main/data/novtau> |
+| **OpenPrintTag Material Database** | Brand & 26 core material records (PR `#384` merged) | <https://github.com/OpenPrintTag/openprinttag-database/blob/main/data/brands/novtau.yaml> |
+| **SpoolmanDB** | Filament index (PRs `#508`, `#530` merged; `#555` open) | <https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json> |
+| **3D Filament Profiles** | Brand assets & catalogue index (PR `#886` merged) | <https://github.com/MarksMakerSpace/filament-profiles/pull/886> |
+| **Technical Documents** | Rev. 1.0 TDS PDF archive (61/61 grades) | <https://novtau.com/technical-documents> |
+| **Slicer Profile Center** | Ready-to-import slicer JSON/INI/XML hub | <https://novtau.com/slicer-profiles> |
+| **Filament Selector** | Interactive 61-grade filter & spec matrix | <https://novtau.com/filament-selector> |
+| **Material Comparisons** | Side-by-side polymer & print-farm matrices | <https://novtau.com/compare> |
+| **Export Carton Calculator** | Carton & pallet volume planner for spool lots | <https://novtau.com/export-carton-calculator> |
 
 ## Reconciliation with third-party catalogue counts
 
