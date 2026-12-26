@@ -203,6 +203,7 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 | **Tolerance & Compliance Checker** | ±0.02 mm volumetric flow error & TDS/COA scope | <https://novtau.com/filament-tolerance-compliance-checker> |
 | **Weight-to-Length Calculator** | 1.75 mm / 2.85 mm meters & partial-spool tare | <https://novtau.com/filament-weight-length-calculator> |
 - **Nozzle Size, Abrasive Wear & Enclosure Guide (61 Grades):** https://novtau.com/filament-nozzle-compatibility-guide — interactive brass vs hardened steel vs ruby/SiC wear checker, 0.2–0.8 mm jam risk, and chamber/extruder rules across all 61 grades.
+- **[Filament Heat Resistance, Hot-Car & Outdoor UV Guide (61 Grades)](https://novtau.com/filament-heat-resistance-guide)**: Interactive 4-tier service temperature ladder (Indoor <= 50 C, Warm 55-75 C, Hot Car 80-100 C, Industrial > 100 C) with outdoor UV stability, enclosure rules, and Rev. 1.0 TDS parameters
 | **Filament Cost Calculator** | Print-farm cost per gram, print & margin | <https://novtau.com/filament-cost-calculator> |
 
 ## Reconciliation with third-party catalogue counts
