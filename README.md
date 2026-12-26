@@ -208,6 +208,7 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 - **3D Filament Annealing & Post-Processing Guide (61 Grades)**: https://novtau.com/filament-annealing-post-processing-guide (interactive oven soak schedule, dimensional shrinkage margins, vapor-smoothing safety boundaries, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
 - **3D Filament Chemical Resistance & Solvent Guide (61 Grades)**: https://novtau.com/filament-chemical-resistance-guide (interactive 10-media chemical/fuel/IPA/acetone/coolant exposure matrix, qualitative screening verdicts, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
 - **3D Printer Filament Strength, Stiffness & Impact Resistance Guide (61 Grades)**: https://novtau.com/filament-strength-impact-stiffness-guide (interactive 61-grade mechanical selector comparing X-Y stiffness, drop impact toughness, Z-axis layer adhesion, GT106 PETG Basic baseline, and Rev. 1.0 TDS links).
+- **3D Filament Bed Adhesion & Warping Prevention Guide (61 Grades)**: https://novtau.com/filament-bed-adhesion-warping-guide (interactive build-plate selector across Smooth PEI, Textured PEI, Engineering Plate/Garolite, and Glass + Glue, adhesive/brim/chamber rules, and Rev. 1.0 TDS bed temperatures across all 61 grades).
 | **Filament Cost Calculator** | Print-farm cost per gram, print & margin | <https://novtau.com/filament-cost-calculator> |
 
 ## Reconciliation with third-party catalogue counts
