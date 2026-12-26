@@ -22,7 +22,8 @@ customer records and no supplier information are included anywhere in the packag
 | Live JSON feed | <https://novtau.com/products.json> |
 | Slicer profiles | <https://novtau.com/slicer-profiles> |
 | Slicer profile repo | <https://github.com/JongLeeP/novtau-filament-profiles> |
-| Engineering tools | [Technical Documents](https://novtau.com/technical-documents) · [Filament Selector](https://novtau.com/filament-selector) · [Compare](https://novtau.com/compare) · [Export Carton Calculator](https://novtau.com/export-carton-calculator) |
+| Factory baseline | 10,000+ m², 100+ staff, 120+ extrusion lines (expanding), 1,000+ metric tons/month, producing since 2020 |
+| Engineering tools | [Technical Documents](https://novtau.com/technical-documents) · [Filament Selector](https://novtau.com/filament-selector) · [Compare](https://novtau.com/compare) · [TPU Selector](https://novtau.com/tpu-selector) · [AMS Fit](https://novtau.com/spool-ams-compatibility) · [Drying](https://novtau.com/filament-drying-calculator) · [Export Carton](https://novtau.com/export-carton-calculator) |
 | Repository | <https://github.com/JongLeeP/novtau-filament-specs> |
 
 ## Repository layout
@@ -93,7 +94,7 @@ a colorimeter reading.
 
 ## Quick start
 
-Everything below runs on a plain CPython 3.9+ standard library — no third-party packages needed.
+Everything below runs on a plain CPython 3.9+ standard library, no third-party packages needed.
 
 Load the whole dataset and print a summary:
 
@@ -178,7 +179,7 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 
 | Slicer | Coverage | Upstream Reference |
 | --- | --- | --- |
-| **OrcaSlicer** | 61-SKU filament profile pack | [OrcaSlicer/OrcaSlicer#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) |
+| **OrcaSlicer** | 61-SKU filament profile pack | Merged [#17509](https://github.com/OrcaSlicer/OrcaSlicer/pull/17509) · Open [#18495](https://github.com/OrcaSlicer/OrcaSlicer/pull/18495) |
 | **Bambu Studio** | 61-SKU filament profile pack | [bambulab/BambuStudio#13121](https://github.com/bambulab/BambuStudio/pull/13121) |
 | **PrusaSlicer** | 7 core grade INI templates | [prusa3d/PrusaSlicer-settings-non-prusa-fff#38](https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff/pull/38) |
 | **UltiMaker Cura** | 7 core `.xml.fdm_material` profiles | [Ultimaker/fdm_materials#384](https://github.com/Ultimaker/fdm_materials/pull/384) |
@@ -196,6 +197,12 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 | **Filament Selector** | Interactive 61-grade filter & spec matrix | <https://novtau.com/filament-selector> |
 | **Material Comparisons** | Side-by-side polymer & print-farm matrices | <https://novtau.com/compare> |
 | **Export Carton Calculator** | Carton & pallet volume planner for spool lots | <https://novtau.com/export-carton-calculator> |
+| **TPU Shore Hardness Selector** | Shore 75A–75D extruder & drying matcher | <https://novtau.com/tpu-selector> |
+| **Spool & AMS Compatibility Checker** | 1 kg (200 × 54 × 66 mm, 145 g tare), 3 kg & 5 kg fit | <https://novtau.com/spool-ams-compatibility> |
+| **Filament Drying Calculator** | 61-grade drying schedule & spool temp limits | <https://novtau.com/filament-drying-calculator> |
+| **Tolerance & Compliance Checker** | ±0.02 mm volumetric flow error & TDS/COA scope | <https://novtau.com/filament-tolerance-compliance-checker> |
+| **Weight-to-Length Calculator** | 1.75 mm / 2.85 mm meters & partial-spool tare | <https://novtau.com/filament-weight-length-calculator> |
+| **Filament Cost Calculator** | Print-farm cost per gram, print & margin | <https://novtau.com/filament-cost-calculator> |
 
 ## Reconciliation with third-party catalogue counts
 
@@ -210,7 +217,7 @@ dataset carries **61 SKUs** and **477 swatches**. The difference is counting met
 | 746 colours vs 477 swatches | Swatch counts here are one row per physical colour sample on the 2026 colour card. The third-party catalogue also counts per-print-profile colour records and multi-colour / gradient combinations as separate entries, so a single printed swatch can appear several times. |
 
 Mapping rule for anyone merging the two sources: key on `skuId` (this dataset) against the catalogue's
-material + sub-series pair, then compare colour **codes** — `ABS-01`, `PETG-BA-12`, `TPU-85A-03` —
+material + sub-series pair, then compare colour **codes**, `ABS-01`, `PETG-BA-12`, `TPU-85A-03`,
 which are unique here and stable across releases. Do not equate total colour counts; they measure
 different things.
 
@@ -229,7 +236,7 @@ different things.
   terms are always confirmed in a written quotation.
 
 Bambu Lab, Bambu Studio and OrcaSlicer are trademarks of their respective owners. NOVTAU is not
-affiliated with, endorsed by, or certified by those owners; the benchmark is named only to describe
+affiliated with, endorsed by, or sponsored by those owners; the benchmark is named only to describe
 how the print windows were established. The same applies to every third-party product or catalogue
 named in this repository.
 
@@ -238,7 +245,7 @@ named in this repository.
 If you use this dataset, cite it using the permanent Zenodo Concept DOI (always resolves to the latest version):
 
 > NOVTAU filament programme (2026). *NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset*
-> (version 4.0-wave2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856433 — licensed CC BY 4.0.
+> (version 4.0-wave2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856433, licensed CC BY 4.0.
 
 ```bibtex
 @dataset{novtau_filament_specs_2026,
