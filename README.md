@@ -192,31 +192,34 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 | **OpenPrintTag Material Database** | Brand & 26 core material records (PR `#384` merged) | <https://github.com/OpenPrintTag/openprinttag-database/blob/main/data/brands/novtau.yaml> |
 | **SpoolmanDB** | Filament index (PRs `#508`, `#530` merged; `#555` open) | <https://github.com/Donkie/SpoolmanDB/blob/master/filaments/novtau.json> |
 | **3D Filament Profiles** | Brand assets & catalogue index (PR `#886` merged) | <https://github.com/MarksMakerSpace/filament-profiles/pull/886> |
+| **Engineering Tools Hub (26 Free Tools)** | Master directory of all 26 browser calculators & 61-grade guides | <https://novtau.com/filament-engineering-tools> |
 | **Technical Documents** | Rev. 1.0 TDS PDF archive (61/61 grades) | <https://novtau.com/technical-documents> |
-| **Slicer Profile Center** | Ready-to-import slicer JSON/INI/XML hub | <https://novtau.com/slicer-profiles> |
+| **Slicer Profile Center** | Ready-to-import OrcaSlicer / Bambu Studio .json hub | <https://novtau.com/slicer-profiles> |
 | **Filament Selector** | Interactive 61-grade filter & spec matrix | <https://novtau.com/filament-selector> |
-| **Material Comparisons** | Side-by-side polymer & print-farm matrices | <https://novtau.com/compare> |
+| **Material Comparisons (67 Matrices)** | Side-by-side polymer, brand & print-farm matrices | <https://novtau.com/compare> |
 | **Export Carton Calculator** | Carton & pallet volume planner for spool lots | <https://novtau.com/export-carton-calculator> |
-| **TPU Shore Hardness Selector** | Shore 75A–75D extruder & drying matcher | <https://novtau.com/tpu-selector> |
-| **Spool & AMS Compatibility Checker** | 1 kg (200 × 54 × 66 mm, 145 g tare), 3 kg & 5 kg fit | <https://novtau.com/spool-ams-compatibility> |
-| **Filament Drying Calculator** | 61-grade drying schedule & spool temp limits | <https://novtau.com/filament-drying-calculator> |
-| **Tolerance & Compliance Checker** | ±0.02 mm volumetric flow error & TDS/COA scope | <https://novtau.com/filament-tolerance-compliance-checker> |
+| **TPU Shore Hardness Selector** | Shore 75A-75D extruder & drying matcher | <https://novtau.com/tpu-selector> |
+| **Spool & AMS Compatibility Checker** | 1 kg (200 x 54 x 66 mm, 145 g tare), 3 kg & 5 kg fit | <https://novtau.com/spool-ams-compatibility> |
+| **Filament Drying Calculator** | 62-grade drying schedule & spool temp limits | <https://novtau.com/filament-drying-calculator> |
+| **Tolerance & Compliance Checker** | +/-0.02 mm volumetric flow error & TDS/COA scope | <https://novtau.com/filament-tolerance-compliance-checker> |
 | **Weight-to-Length Calculator** | 1.75 mm / 2.85 mm meters & partial-spool tare | <https://novtau.com/filament-weight-length-calculator> |
-- **Nozzle Size, Abrasive Wear & Enclosure Guide (61 Grades):** https://novtau.com/filament-nozzle-compatibility-guide — interactive brass vs hardened steel vs ruby/SiC wear checker, 0.2–0.8 mm jam risk, and chamber/extruder rules across all 61 grades.
-- **[Filament Heat Resistance, Hot-Car & Outdoor UV Guide (61 Grades)](https://novtau.com/filament-heat-resistance-guide)**: Interactive 4-tier service temperature ladder (Indoor <= 50 C, Warm 55-75 C, Hot Car 80-100 C, Industrial > 100 C) with outdoor UV stability, enclosure rules, and Rev. 1.0 TDS parameters
-- **Print-Farm Filament Consumption & Spool Reorder Calculator (1 kg vs 3 kg vs 5 kg)**: https://novtau.com/print-farm-spool-reorder-calculator (calculate monthly print-farm burn, 66-80% changeover labor savings across verified spool tare weights 145 g / 376 g / 598 g, safety-stock reorder triggers, and 10-spool export carton CBM).
-- **3D Filament Annealing & Post-Processing Guide (61 Grades)**: https://novtau.com/filament-annealing-post-processing-guide (interactive oven soak schedule, dimensional shrinkage margins, vapor-smoothing safety boundaries, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
-- **3D Filament Chemical Resistance & Solvent Guide (61 Grades)**: https://novtau.com/filament-chemical-resistance-guide (interactive 10-media chemical/fuel/IPA/acetone/coolant exposure matrix, qualitative screening verdicts, and Rev. 1.0 TDS links across all 61 NOVTAU grades).
-- **3D Printer Filament Strength, Stiffness & Impact Resistance Guide (61 Grades)**: https://novtau.com/filament-strength-impact-stiffness-guide (interactive 61-grade mechanical selector comparing X-Y stiffness, drop impact toughness, Z-axis layer adhesion, GT106 PETG Basic baseline, and Rev. 1.0 TDS links).
-- **3D Filament Bed Adhesion & Warping Prevention Guide (61 Grades)**: https://novtau.com/filament-bed-adhesion-warping-guide (interactive build-plate selector across Smooth PEI, Textured PEI, Engineering Plate/Garolite, and Glass + Glue, adhesive/brim/chamber rules, and Rev. 1.0 TDS bed temperatures across all 61 grades).
-- **3D Printer Filament Max Print Speed & Volumetric Flow Rate Guide (61 Grades)**: https://novtau.com/filament-print-speed-volumetric-flow-guide (interactive 61-grade mm/s & mm3/s flow calculator matching 0.4/0.6/0.8 mm nozzles, 0.12-0.32 mm layers, and 12/21/32 mm3/s hotends against Rev. 1.0 TDS speed windows).
-- **3D Filament Enclosure, VOC & Ventilation Safety Guide (61 Grades)**: https://novtau.com/filament-enclosure-ventilation-fume-safety-guide (interactive 61-grade EHS enclosure temperature, styrene/VOC emission, and HEPA + activated carbon vs direct ducted outdoor exhaust matcher including POM 215-240 C thermal safety rules).
-- **3D Filament Support Interface & Overhang Cooling Guide (61 Grades)**: https://novtau.com/filament-support-interface-overhang-guide (interactive 61-grade FDM support workbench covering single-extruder, Bambu AMS 0.00 mm immiscible PLA/PETG interfaces with >= 650-800 mm3 flush warning, IDEX, and overhang fan ceilings).
-- **3D Filament Moisture Absorption, Hygroscopicity & Humidity Storage Guide (61 Grades)**: https://novtau.com/filament-moisture-hygroscopicity-storage-guide (open-air print windows at 50% RH, <= 35% vs 40-55% vs >= 60% RH shop bands, desiccant totes vs active PTFE dry boxes, and Rev. 1.0 TDS drying tables).
-- **3D Filament Extruder Retraction, Stringing & Ooze Troubleshooting Guide (61 Grades)**: https://novtau.com/filament-extruder-retraction-stringing-guide (Direct-Drive vs Enclosed High-Flow vs Bowden PTFE distances, speed, Z-hop, pressure advance K-factors, and wet-spool steam-ooze triage).
-- **3D Filament Layer Height, CAD Clearance & XY Shrinkage Guide (61 Grades)**: https://novtau.com/filament-layer-height-dimensional-tolerance-guide (interactive 0.4/0.6/0.8 mm nozzle layer height and press-fit/snug/PIP clearance matrix across 61 grades).
-- **3D Printing Infill Pattern & Wall-Loop Strength-to-Weight Guide (61 Grades)**: https://novtau.com/filament-infill-wall-loop-strength-weight-guide (interactive wall-loop vs Gyroid/Adaptive Cubic/Grid/Lightning structural selector with Standard PETG Basic GT106 reference).
-- **3D Filament Layer Adhesion, Z-Strength & Delamination Guide (61 Grades)**: https://novtau.com/filament-layer-adhesion-z-strength-delamination-guide (interactive Z-bond tuning workbench covering base-resin cooling fan ceilings, chamber heat-soak, and GT106 41.0 MPa X-Y vs 23.1 MPa Z anisotropy).
+| **Nozzle Size & Enclosure Guide** | 61-grade brass vs hardened steel vs ruby/SiC wear checker | <https://novtau.com/filament-nozzle-compatibility-guide> |
+| **Heat Resistance & UV Guide** | 61-grade indoor, warm, hot-car & > 100 C thermal ladder | <https://novtau.com/filament-heat-resistance-guide> |
+| **Print-Farm Reorder Calculator** | 1 kg vs 3 kg vs 5 kg monthly burn & swap savings | <https://novtau.com/print-farm-spool-reorder-calculator> |
+| **Annealing & Post-Processing Guide** | 61-grade oven soak schedules, shrinkage & vapor-smoothing rules | <https://novtau.com/filament-annealing-post-processing-guide> |
+| **Chemical Resistance Guide** | 61-grade oil, fuel, IPA, acetone & washdown screening | <https://novtau.com/filament-chemical-resistance-guide> |
+| **Strength, Stiffness & Impact Guide** | 61-grade mechanical selector & GT106 PETG Basic baseline | <https://novtau.com/filament-strength-impact-stiffness-guide> |
+| **Bed Adhesion & Warping Guide** | 61-grade PEI, G10/FR4 & glass build-plate selector | <https://novtau.com/filament-bed-adhesion-warping-guide> |
+| **Print Speed & Volumetric Flow Guide** | 61-grade mm/s & mm3/s flow vs hotend ceiling calculator | <https://novtau.com/filament-print-speed-volumetric-flow-guide> |
+| **Enclosure, VOC & Ventilation Guide** | 61-grade EHS filtration & POM 215-240 C thermal ceiling | <https://novtau.com/filament-enclosure-ventilation-fume-safety-guide> |
+| **Support Interface & Overhang Guide** | 61-grade single-extruder, AMS 0.00 mm & IDEX support rules | <https://novtau.com/filament-support-interface-overhang-guide> |
+| **Moisture & Humidity Storage Guide** | 61-grade open-air print windows & <= 15% RH dry-box rules | <https://novtau.com/filament-moisture-hygroscopicity-storage-guide> |
+| **Extruder Retraction & Stringing Guide** | 61-grade direct-drive vs Bowden retraction & PA K-factors | <https://novtau.com/filament-extruder-retraction-stringing-guide> |
+| **Layer Height & CAD Tolerance Guide** | 61-grade nozzle clearances & polymer XY shrinkage matrix | <https://novtau.com/filament-layer-height-dimensional-tolerance-guide> |
+| **Infill Pattern & Wall Loop Guide** | 61-grade structural wall-loop vs Gyroid/Cubic/Grid selector | <https://novtau.com/filament-infill-wall-loop-strength-weight-guide> |
+| **Layer Adhesion & Z-Strength Guide** | 61-grade Z-bonding fan ceilings, chambers & GT106 anisotropy | <https://novtau.com/filament-layer-adhesion-z-strength-delamination-guide> |
+| **Brass Heat-Set Insert & Fastener Guide** | 61-grade M2-M6 pilot holes, boss walls & iron temp matrix | <https://novtau.com/filament-brass-heat-set-insert-fastener-guide> |
+| **Flow Rate & Extrusion Calibration Guide** | 61-grade OrcaSlicer Pass 1-2, 2-wall cube & +/-0.02 mm math | <https://novtau.com/filament-flow-rate-extrusion-multiplier-calibration-guide> |
 | **Filament Cost Calculator** | Print-farm cost per gram, print & margin | <https://novtau.com/filament-cost-calculator> |
 
 ## Reconciliation with third-party catalogue counts
