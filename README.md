@@ -220,6 +220,8 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 | **Layer Adhesion & Z-Strength Guide** | 61-grade Z-bonding fan ceilings, chambers & GT106 anisotropy | <https://novtau.com/filament-layer-adhesion-z-strength-delamination-guide> |
 | **Brass Heat-Set Insert & Fastener Guide** | 61-grade M2-M6 pilot holes, boss walls & iron temp matrix | <https://novtau.com/filament-brass-heat-set-insert-fastener-guide> |
 | **Flow Rate & Extrusion Calibration Guide** | 61-grade OrcaSlicer Pass 1-2, 2-wall cube & +/-0.02 mm math | <https://novtau.com/filament-flow-rate-extrusion-multiplier-calibration-guide> |
+- **3D Printer First Layer, Z-Offset & Bed Leveling Calibration Guide (61 Grades)**: https://novtau.com/filament-first-layer-z-offset-bed-leveling-guide (interactive 61-grade Z-offset & squish workbench covering Textured/Smooth PEI, G10/FR4, Glass+Glue offsets, 0.4/0.6/0.8 mm geometry, PETG/TPU release barriers, and Rev. 1.0 TDS bed temps).
+- **Pressure Advance & Linear Advance K-Factor Calibration Guide (61 Grades)**: https://novtau.com/filament-pressure-advance-linear-advance-guide (interactive 61-grade Klipper PA & Marlin/Bambu Studio M900 K-factor calculator with tower height formula, 0.4/0.6/0.8 mm nozzle scaling, corner diagnostics, and soft TPU 75A-85A PA-off rules).
 | **Filament Cost Calculator** | Print-farm cost per gram, print & margin | <https://novtau.com/filament-cost-calculator> |
 
 ## Reconciliation with third-party catalogue counts
