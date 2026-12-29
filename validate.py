@@ -10,7 +10,7 @@ Checks, in order:
   5. zero-price and zero-confidentiality assertions: no price/cost/quotation keys,
      no currency amounts, no contact/PII/credential keys, no private-directory paths;
   6. every URL is absolute https on novtau.com and every TDS URL ends in .pdf;
-  7. colour codes are unique, hex values match #rrggbb, and the colour total is 477.
+  7. colour codes are unique, hex values match #rrggbb, and the colour total is 488.
 
 Usage:
   python -X utf8 validate.py
@@ -27,7 +27,7 @@ import sys
 from pathlib import Path
 
 SKU_TOTAL = 61
-COLOR_TOTAL = 477
+COLOR_TOTAL = 488
 LICENCE = "CC-BY-4.0"
 
 PRICE_KEYS = re.compile(

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "datasetVersion": "4.0-wave2",
-  "generatedAt": "2026-12-05T01:46:05+00:00",
+  "datasetVersion": "4.1-20261229",
+  "generatedAt": "2026-12-29T02:15:00+00:00",
   "publisher": "NOVTAU",
   "homepage": "https://novtau.com",
   "licence": "CC-BY-4.0",
@@ -45,12 +45,12 @@
       "colorCount": 7,
       "colors": [
         {
-          "name": "ABS Black",
+          "name": "Black",
           "code": "ABS-01",
           "hex": "#464645"
         },
         {
-          "name": "ABS White",
+          "name": "White",
           "code": "ABS-02",
           "hex": "#edece4"
         },
@@ -60,22 +60,22 @@
           "hex": "#198e54"
         },
         {
-          "name": "ABS Tangerine Yellow",
+          "name": "Yellow",
           "code": "ABS-04",
           "hex": "#f0be1e"
         },
         {
-          "name": "ABS Red",
+          "name": "Red",
           "code": "ABS-05",
           "hex": "#e6404d"
         },
         {
-          "name": "ABS Blue",
+          "name": "Blue",
           "code": "ABS-06",
-          "hex": "#3a4da7"
+          "hex": "#37367f"
         },
         {
-          "name": "Gray",
+          "name": "Grey",
           "code": "ABS-07",
           "hex": "#b9bdbb"
         }
@@ -106,7 +106,7 @@
       "colorCount": 1,
       "colors": [
         {
-          "name": "Black",
+          "name": "ABS Carbon Fiber",
           "code": "ABS-CF-01",
           "hex": "#393939"
         }
@@ -139,12 +139,12 @@
         {
           "name": "White",
           "code": "ABS-GF-01",
-          "hex": "#eaeae7"
+          "hex": "#e8e8e3"
         },
         {
           "name": "Black",
           "code": "ABS-GF-02",
-          "hex": "#414242"
+          "hex": "#414141"
         }
       ],
       "tds": {
@@ -180,12 +180,12 @@
         {
           "name": "Red",
           "code": "ASA-02",
-          "hex": "#f3707b"
+          "hex": "#9b3740"
         },
         {
-          "name": "Blue",
+          "name": "Deep Blue",
           "code": "ASA-03",
-          "hex": "#40a1de"
+          "hex": "#44519d"
         },
         {
           "name": "Transparent",
@@ -193,7 +193,7 @@
           "hex": "#dbd9d1"
         },
         {
-          "name": "Natural",
+          "name": "True Colors",
           "code": "ASA-05",
           "hex": "#ede5cf"
         },
@@ -208,7 +208,7 @@
           "hex": "#e1aa7b"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wood-Look",
           "code": "ASA-08",
           "hex": "#cbae8f"
         },
@@ -259,7 +259,7 @@
       "colorCount": 1,
       "colors": [
         {
-          "name": "Black",
+          "name": "ASA Carbon Fiber",
           "code": "ASA-CF-01",
           "hex": "#464646"
         }
@@ -323,7 +323,7 @@
         {
           "name": "Black",
           "code": "ABS-ESD-01",
-          "hex": "#343434"
+          "hex": "#333333"
         }
       ],
       "tds": {
@@ -359,7 +359,7 @@
         {
           "name": "Black",
           "code": "ABS-FR-02",
-          "hex": "#414241"
+          "hex": "#414141"
         }
       ],
       "tds": {
@@ -390,10 +390,10 @@
         {
           "name": "Transparent",
           "code": "HIPS-01",
-          "hex": "#f6f5f0"
+          "hex": "#e7e6e3"
         },
         {
-          "name": "Natural",
+          "name": "True Colors",
           "code": "HIPS-02",
           "hex": "#f0e7d4"
         },
@@ -413,7 +413,7 @@
           "hex": "#ebc69e"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wood-Look",
           "code": "HIPS-06",
           "hex": "#c3a582"
         },
@@ -479,12 +479,12 @@
           "hex": "#303030"
         },
         {
-          "name": "Natural Clear",
+          "name": "Transparent",
           "code": "PA6-02",
-          "hex": "#f6f5f0"
+          "hex": "#ebeae6"
         },
         {
-          "name": "Natural",
+          "name": "True Colors",
           "code": "PA6-03",
           "hex": "#f0e7d4"
         },
@@ -499,7 +499,7 @@
           "hex": "#ebc69e"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wood-Look",
           "code": "PA6-06",
           "hex": "#c3a582"
         },
@@ -560,7 +560,7 @@
       "colorCount": 1,
       "colors": [
         {
-          "name": "Black",
+          "name": "PA Carbon Fiber",
           "code": "PA6-CF-01",
           "hex": "#4d4e4e"
         }
@@ -593,7 +593,7 @@
         {
           "name": "Black",
           "code": "PET-CF-01",
-          "hex": "#4d4d4d"
+          "hex": "#4d4d4c"
         }
       ],
       "tds": {
@@ -629,10 +629,10 @@
         {
           "name": "Transparent",
           "code": "POM-02",
-          "hex": "#f6f5f0"
+          "hex": "#edebe8"
         },
         {
-          "name": "Natural",
+          "name": "True Colors",
           "code": "POM-03",
           "hex": "#f0e7d4"
         },
@@ -647,7 +647,7 @@
           "hex": "#ebc69e"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wood-Look",
           "code": "POM-06",
           "hex": "#c3a582"
         },
@@ -710,17 +710,17 @@
         {
           "name": "Transparent",
           "code": "PC-01",
-          "hex": "#ededed"
+          "hex": "#ececec"
         },
         {
           "name": "Black",
           "code": "PC-02",
-          "hex": "#3f3f40"
+          "hex": "#3a3a3a"
         },
         {
           "name": "White",
           "code": "PC-03",
-          "hex": "#eff0f0"
+          "hex": "#f1f1f1"
         }
       ],
       "tds": {
@@ -751,7 +751,7 @@
         {
           "name": "Natural",
           "code": "PC-ABS-01",
-          "hex": "#f7ecd7"
+          "hex": "#f8ecd6"
         }
       ],
       "tds": {
@@ -800,12 +800,12 @@
           "hex": "#309868"
         },
         {
-          "name": "Navy Blue",
+          "name": "Blue",
           "code": "PETG-BA-05",
           "hex": "#1939b7"
         },
         {
-          "name": "Reflex Blue",
+          "name": "Lake Blue",
           "code": "PETG-BA-06",
           "hex": "#3a9cec"
         },
@@ -820,12 +820,12 @@
           "hex": "#f0f0f2"
         },
         {
-          "name": "Dark Beige",
+          "name": "Dark Skin",
           "code": "PETG-BA-09",
-          "hex": "#d1a67e"
+          "hex": "#f6cba6"
         },
         {
-          "name": "Dark Brown",
+          "name": "Brown",
           "code": "PETG-BA-10",
           "hex": "#87554b"
         },
@@ -835,17 +835,17 @@
           "hex": "#94969a"
         },
         {
-          "name": "Misty Blue",
+          "name": "Sky Blue",
           "code": "PETG-BA-12",
           "hex": "#51d9f3"
         },
         {
-          "name": "Pine Green",
+          "name": "Forest Green",
           "code": "PETG-BA-13",
           "hex": "#415644"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wooden",
           "code": "PETG-BA-14",
           "hex": "#b2957a"
         },
@@ -865,7 +865,7 @@
           "hex": "#5d4572"
         },
         {
-          "name": "Skin Tone",
+          "name": "Skin",
           "code": "PETG-BA-18",
           "hex": "#eddac8"
         },
@@ -875,12 +875,12 @@
           "hex": "#e99851"
         },
         {
-          "name": "Fluorescent Rose",
+          "name": "Fluorescent Rose Red",
           "code": "PETG-BA-20",
           "hex": "#e85aba"
         },
         {
-          "name": "Teal Green",
+          "name": "Cyan Green",
           "code": "PETG-BA-21",
           "hex": "#1fc9b6"
         },
@@ -892,7 +892,7 @@
         {
           "name": "Taro Purple",
           "code": "PETG-BA-23",
-          "hex": "#b793d8"
+          "hex": "#bea0cf"
         },
         {
           "name": "Ice Blue",
@@ -900,17 +900,17 @@
           "hex": "#8ed8f5"
         },
         {
-          "name": "Milk Green",
+          "name": "Milky Green",
           "code": "PETG-BA-25",
           "hex": "#e0ead7"
         },
         {
-          "name": "Cream Yellow",
+          "name": "Milk Yellow",
           "code": "PETG-BA-26",
           "hex": "#f1f0c3"
         },
         {
-          "name": "Fresh Mint",
+          "name": "Tender Green",
           "code": "PETG-BA-27",
           "hex": "#8deeeb"
         },
@@ -920,9 +920,9 @@
           "hex": "#e3c62d"
         },
         {
-          "name": "Sky Blue",
+          "name": "Sunny Blue",
           "code": "PETG-BA-29",
-          "hex": "#8fd6f7"
+          "hex": "#c1daf0"
         },
         {
           "name": "Peach Pink",
@@ -930,12 +930,12 @@
           "hex": "#fbdddf"
         },
         {
-          "name": "Aqua Blue",
+          "name": "Pale Indigo",
           "code": "PETG-BA-31",
           "hex": "#2c2f2f"
         },
         {
-          "name": "Light Lilac",
+          "name": "Light Purple",
           "code": "PETG-BA-32",
           "hex": "#504c56"
         },
@@ -945,17 +945,17 @@
           "hex": "#f6aebb"
         },
         {
-          "name": "Blush Pink",
+          "name": "Pale Pink",
           "code": "PETG-BA-34",
           "hex": "#f9d0d9"
         },
         {
-          "name": "Soft Lavender",
+          "name": "Pale Purple",
           "code": "PETG-BA-35",
           "hex": "#e2daee"
         },
         {
-          "name": "Soft Green",
+          "name": "Pale Green",
           "code": "PETG-BA-36",
           "hex": "#313a3a"
         },
@@ -965,7 +965,7 @@
           "hex": "#cdebd5"
         },
         {
-          "name": "Wisteria",
+          "name": "Wisteria Purple",
           "code": "PETG-BA-38",
           "hex": "#e7d6f2"
         },
@@ -975,12 +975,12 @@
           "hex": "#f7d5c4"
         },
         {
-          "name": "Green Grape Ice",
+          "name": "Grape Sorbet",
           "code": "PETG-BA-40",
           "hex": "#d0e1c0"
         },
         {
-          "name": "Pale Yellow",
+          "name": "Light Yellow",
           "code": "PETG-BA-41",
           "hex": "#f9e59c"
         },
@@ -995,12 +995,12 @@
           "hex": "#cd793c"
         },
         {
-          "name": "Lime Green",
+          "name": "Lemon",
           "code": "PETG-BA-44",
           "hex": "#61e174"
         },
         {
-          "name": "Dark Gray",
+          "name": "Dark Grey",
           "code": "PETG-BA-45",
           "hex": "#79787c"
         },
@@ -1041,7 +1041,7 @@
       "colorCount": 1,
       "colors": [
         {
-          "name": "Black",
+          "name": "PETG-CF",
           "code": "PETG-CF-01",
           "hex": "#484848"
         }
@@ -1079,7 +1079,7 @@
         {
           "name": "Klein Blue",
           "code": "PETG-CM-02",
-          "hex": "#74c2dd"
+          "hex": "#7ea3c6"
         },
         {
           "name": "Polaris",
@@ -1099,25 +1099,25 @@
         {
           "name": "Four-Leaf Clover",
           "code": "PETG-CM-06",
-          "hex": "#9ee39a"
+          "hex": "#baeac8"
         },
         {
-          "name": "Fantasy Blue",
+          "name": "Fantasy - Blue",
           "code": "PETG-CM-07",
           "hex": "#43758c"
         },
         {
-          "name": "Fantasy Gold",
+          "name": "Fantasy - Gold",
           "code": "PETG-CM-08",
           "hex": "#8d937b"
         },
         {
-          "name": "Fantasy Purple",
+          "name": "Fantasy - Purple",
           "code": "PETG-CM-09",
           "hex": "#5e5871"
         },
         {
-          "name": "Fantasy Green",
+          "name": "Fantasy - Green",
           "code": "PETG-CM-10",
           "hex": "#557b69"
         }
@@ -1148,57 +1148,57 @@
       "colorCount": 11,
       "colors": [
         {
-          "name": "Glow Purple",
+          "name": "Colorful Glow-in-the-Dark Purple",
           "code": "PETG-GL-01",
-          "hex": "#bb84d3"
+          "hex": "#b9a0da"
         },
         {
-          "name": "Glow Blue",
+          "name": "Colorful Glow-in-the-Dark Blue",
           "code": "PETG-GL-02",
-          "hex": "#33b5ea"
+          "hex": "#65c0e6"
         },
         {
-          "name": "Glow Orange",
+          "name": "Bright Yellow",
           "code": "PETG-GL-03",
-          "hex": "#f9ad5a"
+          "hex": "#fbb562"
         },
         {
-          "name": "Glow Natural",
+          "name": "White, Luminous Green",
           "code": "PETG-GL-04",
           "hex": "#ece7d2"
         },
         {
-          "name": "Firefly Green",
+          "name": "White, Glow-in-the-Dark, Firefly Green",
           "code": "PETG-GL-05",
           "hex": "#e6e6e6"
         },
         {
-          "name": "Firefly Blue",
+          "name": "White, Glow-in-the-Dark, Firefly Blue",
           "code": "PETG-GL-06",
           "hex": "#f1efed"
         },
         {
-          "name": "Glow Rainbow Earth",
+          "name": "Colorful Glow-in-the-Dark Rainbow 1",
           "code": "PETG-GL-07",
-          "hex": "#b8a87b"
+          "hex": "#bdb379"
         },
         {
-          "name": "Glow Rainbow Spectrum",
+          "name": "Colorful Glow-in-the-Dark Rainbow 2",
           "code": "PETG-GL-08",
-          "hex": "#b5f4b5"
+          "hex": "#8bf3d9"
         },
         {
-          "name": "White Glow Blue",
+          "name": "White, Night Glow Blue",
           "code": "PETG-GL-09",
           "hex": "#e7e7e7"
         },
         {
-          "name": "White Glow Red",
+          "name": "White, Glow-in-the-Dark Red",
           "code": "PETG-GL-10",
           "hex": "#eeede7"
         },
         {
-          "name": "White Glow Rainbow",
+          "name": "White Glow-in-the-Dark Rainbow",
           "code": "PETG-GL-11",
           "hex": "#e6e3d2"
         }
@@ -1236,12 +1236,12 @@
         {
           "name": "Black",
           "code": "PETG-HT-02",
-          "hex": "#2d2d2d"
+          "hex": "#323232"
         },
         {
           "name": "Clear",
           "code": "PETG-HT-03",
-          "hex": "#ddddde"
+          "hex": "#e2e1e0"
         }
       ],
       "tds": {
@@ -1272,7 +1272,7 @@
         {
           "name": "Marble",
           "code": "PETG-MB-01",
-          "hex": "#d5d5d7"
+          "hex": "#e2e2e3"
         }
       ],
       "tds": {
@@ -1412,12 +1412,12 @@
           "hex": "#a38365"
         },
         {
-          "name": "Gold",
+          "name": "Golden",
           "code": "PETG-ME-02",
           "hex": "#c59b5b"
         },
         {
-          "name": "Silver",
+          "name": "Silvery",
           "code": "PETG-ME-03",
           "hex": "#b0b0b0"
         }
@@ -1448,22 +1448,22 @@
       "colorCount": 6,
       "colors": [
         {
-          "name": "Winter Glow",
+          "name": "Winter's Gentle",
           "code": "PETG-MC-01",
           "hex": "#b9c1f1"
         },
         {
-          "name": "Summer Breeze",
+          "name": "Summer Coolness",
           "code": "PETG-MC-02",
           "hex": "#a2e1ea"
         },
         {
-          "name": "Spring Bloom",
+          "name": "Colorful Spring",
           "code": "PETG-MC-03",
           "hex": "#49de8c"
         },
         {
-          "name": "Autumn Blaze",
+          "name": "Colorful Autumn",
           "code": "PETG-MC-04",
           "hex": "#f7b46c"
         },
@@ -1504,17 +1504,17 @@
       "colorCount": 3,
       "colors": [
         {
-          "name": "Sparkle Red",
+          "name": "Flashpoint Red",
           "code": "PETG-SP-01",
           "hex": "#d58ea5"
         },
         {
-          "name": "Sparkle Green",
+          "name": "Flashpoint Green",
           "code": "PETG-SP-02",
           "hex": "#b4cb24"
         },
         {
-          "name": "Sparkle Blue",
+          "name": "Flashpoint Blue",
           "code": "PETG-SP-03",
           "hex": "#2774b7"
         }
@@ -1545,12 +1545,12 @@
       "colorCount": 17,
       "colors": [
         {
-          "name": "Translucent Teal",
+          "name": "Emerald Green",
           "code": "PETG-TL-01",
           "hex": "#5bd5c3"
         },
         {
-          "name": "Clear",
+          "name": "Transparent Color",
           "code": "PETG-TL-02",
           "hex": "#eae9e7"
         },
@@ -1590,42 +1590,42 @@
           "hex": "#49c4a7"
         },
         {
-          "name": "Translucent Blue-White",
+          "name": "Blue White",
           "code": "PETG-TL-10",
           "hex": "#9eecf3"
         },
         {
-          "name": "Translucent Pink-White",
+          "name": "Pink White",
           "code": "PETG-TL-11",
           "hex": "#f3c6da"
         },
         {
-          "name": "Translucent Purple-White",
+          "name": "Purple White",
           "code": "PETG-TL-12",
           "hex": "#caa7e6"
         },
         {
-          "name": "Translucent Green-White",
+          "name": "Green White",
           "code": "PETG-TL-13",
           "hex": "#8ae4b4"
         },
         {
-          "name": "Translucent Blue-White-Orange",
+          "name": "Blue White Orange",
           "code": "PETG-TL-14",
           "hex": "#f4e9cf"
         },
         {
-          "name": "Translucent Blue-Green",
+          "name": "Blue Green",
           "code": "PETG-TL-15",
           "hex": "#43d1d9"
         },
         {
-          "name": "Dream Crystal",
+          "name": "Dreamy Crystal",
           "code": "PETG-TL-16",
           "hex": "#f5d194"
         },
         {
-          "name": "Iridescent Glaze",
+          "name": "Rainbow Glaze",
           "code": "PETG-TL-17",
           "hex": "#f4d383"
         }
@@ -1656,12 +1656,12 @@
       "colorCount": 26,
       "colors": [
         {
-          "name": "Jade White",
+          "name": "Warm White",
           "code": "PLA-BA-01",
           "hex": "#ebe7de"
         },
         {
-          "name": "Light Gray",
+          "name": "Gray",
           "code": "PLA-BA-02",
           "hex": "#bdbec2"
         },
@@ -1676,17 +1676,17 @@
           "hex": "#f97142"
         },
         {
-          "name": "Bright Green",
+          "name": "Lemon",
           "code": "PLA-BA-05",
           "hex": "#6ede85"
         },
         {
-          "name": "Classic Green",
+          "name": "Green",
           "code": "PLA-BA-06",
           "hex": "#23be75"
         },
         {
-          "name": "Mistletoe Green",
+          "name": "Forest Green",
           "code": "PLA-BA-07",
           "hex": "#4c6e55"
         },
@@ -1706,12 +1706,12 @@
           "hex": "#986bc8"
         },
         {
-          "name": "Indigo Purple",
+          "name": "Taro Purple",
           "code": "PLA-BA-11",
-          "hex": "#b893de"
+          "hex": "#b493c8"
         },
         {
-          "name": "Turquoise",
+          "name": "Cyan Green",
           "code": "PLA-BA-12",
           "hex": "#22d6c3"
         },
@@ -1721,12 +1721,12 @@
           "hex": "#2ecce3"
         },
         {
-          "name": "Cobalt Blue",
+          "name": "Blue",
           "code": "PLA-BA-14",
           "hex": "#1f58d3"
         },
         {
-          "name": "Blue",
+          "name": "Lake Blue",
           "code": "PLA-BA-15",
           "hex": "#23b0f4"
         },
@@ -1736,12 +1736,12 @@
           "hex": "#9f6555"
         },
         {
-          "name": "Cocoa Brown",
+          "name": "Peanut Brown",
           "code": "PLA-BA-17",
-          "hex": "#bc7c4f"
+          "hex": "#d36721"
         },
         {
-          "name": "Dark Gray",
+          "name": "Dark Grey",
           "code": "PLA-BA-18",
           "hex": "#69696c"
         },
@@ -1751,12 +1751,12 @@
           "hex": "#2c2c2c"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wooden",
           "code": "PLA-BA-20",
           "hex": "#cdb197"
         },
         {
-          "name": "Misty Blue",
+          "name": "Sky Blue",
           "code": "PLA-BA-21",
           "hex": "#3cc0ee"
         },
@@ -1771,7 +1771,7 @@
           "hex": "#e7e9ed"
         },
         {
-          "name": "Skin Tone",
+          "name": "Skin",
           "code": "PLA-BA-24",
           "hex": "#e6d4c2"
         },
@@ -1812,32 +1812,32 @@
       "colorCount": 6,
       "colors": [
         {
-          "name": "Pink Citrus",
+          "name": "Colorful Spring",
           "code": "PLA-GR-01",
           "hex": "#58dc92"
         },
         {
-          "name": "Dusk Glare",
+          "name": "Colorful Autumn",
           "code": "PLA-GR-02",
           "hex": "#f3ae85"
         },
         {
-          "name": "Arctic Whisper",
+          "name": "Winter's Gentle",
           "code": "PLA-GR-03",
           "hex": "#bfb9e2"
         },
         {
-          "name": "Solar Breeze",
+          "name": "Summer Coolness",
           "code": "PLA-GR-04",
           "hex": "#d9dbe5"
         },
         {
-          "name": "Blueberry Bubblegum",
+          "name": "Candy Rainbow",
           "code": "PLA-GR-05",
           "hex": "#edc69a"
         },
         {
-          "name": "Mint Lime",
+          "name": "Macaron",
           "code": "PLA-GR-06",
           "hex": "#addfbe"
         }
@@ -1868,32 +1868,32 @@
       "colorCount": 6,
       "colors": [
         {
-          "name": "Brick Red",
+          "name": "Titanium Fiber Brick Red",
           "code": "PLA-CF-01",
           "hex": "#c75546"
         },
         {
-          "name": "Matcha Green",
+          "name": "Titanium Fiber Green",
           "code": "PLA-CF-02",
           "hex": "#318067"
         },
         {
-          "name": "Lava Gray",
+          "name": "Titanium Fiber Gray",
           "code": "PLA-CF-03",
           "hex": "#9fa4ab"
         },
         {
-          "name": "Jeans Blue",
+          "name": "Titanium Fiber Blue",
           "code": "PLA-CF-04",
           "hex": "#33589b"
         },
         {
-          "name": "Black",
+          "name": "Titanium Fiber Black",
           "code": "PLA-CF-05",
           "hex": "#55565d"
         },
         {
-          "name": "Iris Purple",
+          "name": "Titanium Fiber Purple",
           "code": "PLA-CF-06",
           "hex": "#9d67c3"
         }
@@ -1931,7 +1931,7 @@
         {
           "name": "Klein Blue",
           "code": "PLA-CM-02",
-          "hex": "#74c2de"
+          "hex": "#729ccd"
         },
         {
           "name": "Polaris",
@@ -1951,25 +1951,25 @@
         {
           "name": "Four-Leaf Clover",
           "code": "PLA-CM-06",
-          "hex": "#9ee39a"
+          "hex": "#aae0bf"
         },
         {
-          "name": "Fantasy Blue",
+          "name": "Fantasy - Blue",
           "code": "PLA-CM-07",
           "hex": "#42758c"
         },
         {
-          "name": "Fantasy Gold",
+          "name": "Fantasy - Gold",
           "code": "PLA-CM-08",
           "hex": "#8d937b"
         },
         {
-          "name": "Fantasy Purple",
+          "name": "Fantasy - Purple",
           "code": "PLA-CM-09",
           "hex": "#5e5871"
         },
         {
-          "name": "Fantasy Green",
+          "name": "Fantasy - Green",
           "code": "PLA-CM-10",
           "hex": "#567b69"
         }
@@ -2000,14 +2000,14 @@
       "colorCount": 2,
       "colors": [
         {
-          "name": "Glow Green",
+          "name": "Glowing Green",
           "code": "PLA-GL-01",
-          "hex": "#70eca6"
+          "hex": "#beeed3"
         },
         {
-          "name": "Glow Natural",
+          "name": "Glowing Essence",
           "code": "PLA-GL-02",
-          "hex": "#e3e6dc"
+          "hex": "#eff0e3"
         }
       ],
       "tds": {
@@ -2038,32 +2038,32 @@
         {
           "name": "Yellow",
           "code": "PLA-HS-01",
-          "hex": "#faeb31"
+          "hex": "#f7df2b"
         },
         {
           "name": "Blue",
           "code": "PLA-HS-02",
-          "hex": "#1e9feb"
+          "hex": "#1f9ee8"
         },
         {
           "name": "Pink",
           "code": "PLA-HS-03",
-          "hex": "#f71aa3"
+          "hex": "#f618a5"
         },
         {
           "name": "Ivory White",
           "code": "PLA-HS-04",
-          "hex": "#f1ede6"
+          "hex": "#efe9de"
         },
         {
           "name": "Gray",
           "code": "PLA-HS-05",
-          "hex": "#959595"
+          "hex": "#949494"
         },
         {
           "name": "Black",
           "code": "PLA-HS-06",
-          "hex": "#3b3b3b"
+          "hex": "#3d3d3d"
         }
       ],
       "tds": {
@@ -2102,14 +2102,14 @@
           "hex": "#ebebeb"
         },
         {
-          "name": "Apricot Blossom",
+          "name": "Apricot Blossom Powder",
           "code": "PLA-LT-03",
-          "hex": "#f4bcc1"
+          "hex": "#f3b9bd"
         },
         {
-          "name": "Cream Pink",
+          "name": "Cream Powder",
           "code": "PLA-LT-04",
-          "hex": "#f5c6d5"
+          "hex": "#dfb2c7"
         },
         {
           "name": "Blue",
@@ -2117,9 +2117,9 @@
           "hex": "#346fc7"
         },
         {
-          "name": "White Blue",
+          "name": "White and Blue",
           "code": "PLA-LT-06",
-          "hex": "#b9e3e7"
+          "hex": "#b6d5d7"
         },
         {
           "name": "Emerald Blue",
@@ -2127,7 +2127,7 @@
           "hex": "#7ddbc8"
         },
         {
-          "name": "White Green",
+          "name": "White and Green",
           "code": "PLA-LT-08",
           "hex": "#8edea3"
         },
@@ -2144,7 +2144,7 @@
         {
           "name": "Green",
           "code": "PLA-LT-11",
-          "hex": "#63bd51"
+          "hex": "#55b24d"
         },
         {
           "name": "Orange",
@@ -2157,7 +2157,7 @@
           "hex": "#fbe08a"
         },
         {
-          "name": "Macaron Pink",
+          "name": "Macaron Powder",
           "code": "PLA-LT-14",
           "hex": "#f8c6c5"
         },
@@ -2198,17 +2198,17 @@
       "colorCount": 3,
       "colors": [
         {
-          "name": "Red Granite",
+          "name": "Marble Brick Red",
           "code": "PLA-MB-01",
           "hex": "#ba4f3e"
         },
         {
-          "name": "White Marble",
+          "name": "Marble",
           "code": "PLA-MB-02",
           "hex": "#cdcdcd"
         },
         {
-          "name": "Granite Marble",
+          "name": "Marble Granite",
           "code": "PLA-MB-03",
           "hex": "#d8c8bd"
         }
@@ -2239,37 +2239,37 @@
       "colorCount": 30,
       "colors": [
         {
-          "name": "Matte Ivory White",
+          "name": "Matte White",
           "code": "PLA-MT-01",
           "hex": "#e2e4ea"
         },
         {
-          "name": "Matte Lemon Yellow",
+          "name": "Matte Yellow",
           "code": "PLA-MT-02",
           "hex": "#efce1c"
         },
         {
-          "name": "Matte Mandarin Orange",
+          "name": "Matte Orange",
           "code": "PLA-MT-03",
           "hex": "#f65e22"
         },
         {
-          "name": "Matte Sakura Pink",
+          "name": "Matte Pink",
           "code": "PLA-MT-04",
           "hex": "#ec96a8"
         },
         {
-          "name": "Matte Lilac Purple",
+          "name": "Matte Purple",
           "code": "PLA-MT-05",
           "hex": "#8b53b7"
         },
         {
-          "name": "Matte Scarlet Red",
+          "name": "Matte Red",
           "code": "PLA-MT-06",
           "hex": "#e52929"
         },
         {
-          "name": "Matte Forest Green",
+          "name": "Matte Green",
           "code": "PLA-MT-07",
           "hex": "#1b9c5f"
         },
@@ -2279,112 +2279,112 @@
           "hex": "#43b3f1"
         },
         {
-          "name": "Matte Desert Tan",
+          "name": "Matte Skin",
           "code": "PLA-MT-09",
           "hex": "#e0bca3"
         },
         {
-          "name": "Matte Latte Brown",
+          "name": "Matte Light Wood",
           "code": "PLA-MT-10",
           "hex": "#d4b8a1"
         },
         {
-          "name": "Matte Caramel",
+          "name": "Matte Brown",
           "code": "PLA-MT-11",
           "hex": "#ae613c"
         },
         {
-          "name": "Matte Ash Gray",
+          "name": "Matte Gray",
           "code": "PLA-MT-12",
           "hex": "#82848b"
         },
         {
-          "name": "Matte Nardo Gray",
+          "name": "Matte Dark Gray",
           "code": "PLA-MT-13",
           "hex": "#727276"
         },
         {
-          "name": "Matte Charcoal",
+          "name": "Matte Black",
           "code": "PLA-MT-14",
           "hex": "#303032"
         },
         {
-          "name": "Matte Peach Pink",
+          "name": "Peach Pink",
           "code": "PLA-MT-15",
           "hex": "#ebbab1"
         },
         {
-          "name": "Matte Ice Blue",
+          "name": "Ice Blue",
           "code": "PLA-MT-16",
-          "hex": "#8dd3de"
+          "hex": "#b5d5e2"
         },
         {
-          "name": "Matte Milk Green",
+          "name": "Milk Green",
           "code": "PLA-MT-17",
           "hex": "#d2d7ba"
         },
         {
-          "name": "Matte Cream Yellow",
+          "name": "Milk Yellow",
           "code": "PLA-MT-18",
-          "hex": "#d4e4ab"
+          "hex": "#f4e9be"
         },
         {
-          "name": "Matte Fresh Mint",
+          "name": "Tender Green",
           "code": "PLA-MT-19",
           "hex": "#acd9d6"
         },
         {
-          "name": "Matte Bright Yellow",
+          "name": "Bright Yellow",
           "code": "PLA-MT-20",
-          "hex": "#f4d879"
+          "hex": "#edde21"
         },
         {
-          "name": "Matte Sky Blue",
+          "name": "Sunny River Blue",
           "code": "PLA-MT-21",
           "hex": "#9cc0dc"
         },
         {
-          "name": "Matte Powder Blue",
+          "name": "Pale Indigo",
           "code": "PLA-MT-22",
-          "hex": "#bbcbe1"
+          "hex": "#cdd0db"
         },
         {
-          "name": "Matte Light Lilac",
+          "name": "Light Purple",
           "code": "PLA-MT-23",
           "hex": "#d7c5e2"
         },
         {
-          "name": "Matte Coral Pink",
+          "name": "Coral Pink",
           "code": "PLA-MT-24",
           "hex": "#eda096"
         },
         {
-          "name": "Matte Apricot",
+          "name": "Apricot Orange",
           "code": "PLA-MT-25",
-          "hex": "#f7da9a"
+          "hex": "#fce5a8"
         },
         {
-          "name": "Matte Apple Green",
+          "name": "Apple Green",
           "code": "PLA-MT-26",
           "hex": "#b4e372"
         },
         {
-          "name": "Matte Blush Pink",
+          "name": "Pale Pink",
           "code": "PLA-MT-27",
           "hex": "#f2c8cc"
         },
         {
-          "name": "Matte Soft Lavender",
+          "name": "Pale Purple",
           "code": "PLA-MT-28",
           "hex": "#cdb3d4"
         },
         {
-          "name": "Matte Wisteria",
+          "name": "Wisteria Purple",
           "code": "PLA-MT-29",
-          "hex": "#c1a0d8"
+          "hex": "#c69cb7"
         },
         {
-          "name": "Matte Pale Yellow",
+          "name": "Light Yellow",
           "code": "PLA-MT-30",
           "hex": "#f4db96"
         }
@@ -2425,17 +2425,17 @@
           "hex": "#efd6ab"
         },
         {
-          "name": "Starlit Dream",
+          "name": "Stellar Dream",
           "code": "PLA-MM-03",
           "hex": "#c7dde8"
         },
         {
-          "name": "Spring Bloom",
+          "name": "Colorful Spring",
           "code": "PLA-MM-04",
           "hex": "#d4e5a3"
         },
         {
-          "name": "Peach Cream",
+          "name": "Peach Custard",
           "code": "PLA-MM-05",
           "hex": "#f8d8cf"
         }
@@ -2468,7 +2468,7 @@
         {
           "name": "Copper Brown Metallic",
           "code": "PLA-ME-01",
-          "hex": "#9d7864"
+          "hex": "#9d7764"
         },
         {
           "name": "Iron Gray Metallic",
@@ -2478,7 +2478,7 @@
         {
           "name": "Steel Gray Metallic",
           "code": "PLA-ME-03",
-          "hex": "#b3b3b4"
+          "hex": "#959698"
         }
       ],
       "tds": {
@@ -2507,27 +2507,27 @@
       "colorCount": 5,
       "colors": [
         {
-          "name": "Pearl Pink",
+          "name": "Pearl Light Pink",
           "code": "PLA-PL-01",
           "hex": "#eea0ba"
         },
         {
-          "name": "Pearl Purple",
+          "name": "Pearl Light Purple",
           "code": "PLA-PL-02",
           "hex": "#a77ccf"
         },
         {
-          "name": "Pearl Green",
+          "name": "Pearl Light Green",
           "code": "PLA-PL-03",
           "hex": "#a8dbc9"
         },
         {
-          "name": "Pearl Blue",
+          "name": "Pearl Light Blue",
           "code": "PLA-PL-04",
           "hex": "#91e1f0"
         },
         {
-          "name": "Pearl Yellow",
+          "name": "Pearl Light Yellow",
           "code": "PLA-PL-05",
           "hex": "#f2db61"
         }
@@ -2558,17 +2558,17 @@
       "colorCount": 3,
       "colors": [
         {
-          "name": "UV Purple-Red",
+          "name": "Photochromic Magenta",
           "code": "PLA-UV-01",
           "hex": "#ec8cc4"
         },
         {
-          "name": "UV Red",
+          "name": "Photochromic Red",
           "code": "PLA-UV-02",
-          "hex": "#f68ea3"
+          "hex": "#f3b1db"
         },
         {
-          "name": "UV Blue",
+          "name": "Photochromic Blue",
           "code": "PLA-UV-03",
           "hex": "#dbe6ef"
         }
@@ -2599,37 +2599,37 @@
       "colorCount": 7,
       "colors": [
         {
-          "name": "Dawn Radiance",
+          "name": "Silk Candy",
           "code": "PLA-SM-01",
           "hex": "#f6adae"
         },
         {
-          "name": "Aurora Purple",
+          "name": "Iridescent Stars",
           "code": "PLA-SM-02",
           "hex": "#c4eac3"
         },
         {
-          "name": "South Beach",
+          "name": "Silk Macaron",
           "code": "PLA-SM-03",
           "hex": "#afd1d8"
         },
         {
-          "name": "Midnight Blaze",
+          "name": "Silk Red Blue",
           "code": "PLA-SM-04",
           "hex": "#d26bb8"
         },
         {
-          "name": "Blue Hawaii",
+          "name": "Silk Blue Green",
           "code": "PLA-SM-05",
           "hex": "#50aed6"
         },
         {
-          "name": "Red-Gold Dual",
+          "name": "Silk Red Gold",
           "code": "PLA-SM-06",
           "hex": "#eb846b"
         },
         {
-          "name": "Yellow-Green Dual",
+          "name": "Silk Yellow Green",
           "code": "PLA-SM-07",
           "hex": "#a8db75"
         }
@@ -2660,59 +2660,59 @@
       "colorCount": 23,
       "colors": [
         {
-          "name": "Gold",
+          "name": "Silk Bright Gold",
           "code": "PLA-SK-01",
           "hex": "#f5ce31"
         },
         {
-          "name": "Silver",
+          "name": "Silk Silver",
           "code": "PLA-SK-02",
           "hex": "#c6c7c9"
         },
         {
-          "name": "White",
+          "name": "Silk White",
           "code": "PLA-SK-03",
-          "hex": "#f8f7f2"
+          "hex": "#f9f8f4"
         },
         {
-          "name": "Candy Red",
+          "name": "Silk Red",
           "code": "PLA-SK-04",
           "hex": "#df6165"
         },
         {
-          "name": "Candy Green",
+          "name": "Silk Green",
           "code": "PLA-SK-05",
           "hex": "#1aba7a"
         },
         {
-          "name": "Blue",
+          "name": "Silk Blue",
           "code": "PLA-SK-06",
           "hex": "#095de2"
         },
         {
-          "name": "Baby Blue",
+          "name": "Silk Sky Blue",
           "code": "PLA-SK-07",
           "hex": "#0eaef3"
         },
         {
-          "name": "Purple",
+          "name": "Silk Purple",
           "code": "PLA-SK-08",
           "hex": "#bb5cca"
         },
         {
-          "name": "Rose Gold",
+          "name": "Silk Red Copper",
           "code": "PLA-SK-09",
           "hex": "#a55135"
         },
         {
-          "name": "Pink",
+          "name": "Silk Pink",
           "code": "PLA-SK-10",
           "hex": "#efa0b5"
         },
         {
-          "name": "Champagne",
+          "name": "Silk Dark Gold",
           "code": "PLA-SK-11",
-          "hex": "#e2ab4a"
+          "hex": "#dfb663"
         },
         {
           "name": "Silk Rose Red",
@@ -2727,7 +2727,7 @@
         {
           "name": "Silk Yellow",
           "code": "PLA-SK-14",
-          "hex": "#f5d740"
+          "hex": "#e9d936"
         },
         {
           "name": "Silk Black",
@@ -2765,14 +2765,14 @@
           "hex": "#f0dd41"
         },
         {
-          "name": "Robin Teal",
+          "name": "Robin Green",
           "code": "PLA-SK-22",
           "hex": "#abe5db"
         },
         {
           "name": "Pomelo Orange",
           "code": "PLA-SK-23",
-          "hex": "#f2e1ce"
+          "hex": "#f3e7db"
         }
       ],
       "tds": {
@@ -2801,32 +2801,32 @@
       "colorCount": 6,
       "colors": [
         {
-          "name": "Slate Gray Sparkle",
+          "name": "Flash Point Silver",
           "code": "PLA-SP-01",
           "hex": "#c7ceca"
         },
         {
-          "name": "Onyx Black Sparkle",
+          "name": "Black with Silver Accents",
           "code": "PLA-SP-02",
           "hex": "#333333"
         },
         {
-          "name": "Classic Gold Sparkle",
+          "name": "Flash Point Gold",
           "code": "PLA-SP-03",
-          "hex": "#e2a936"
+          "hex": "#e6b863"
         },
         {
-          "name": "White Gold Sparkle",
+          "name": "White with Gold Accents",
           "code": "PLA-SP-04",
           "hex": "#ebd3b6"
         },
         {
-          "name": "Blue Gold Sparkle",
+          "name": "Blue with Gold Accents",
           "code": "PLA-SP-05",
           "hex": "#6893b3"
         },
         {
-          "name": "Black Green Sparkle",
+          "name": "Black, Flash Point, Green",
           "code": "PLA-SP-06",
           "hex": "#3c4c3f"
         }
@@ -2857,17 +2857,17 @@
       "colorCount": 3,
       "colors": [
         {
-          "name": "Orange to Yellow",
+          "name": "Thermo Orange to Yellow",
           "code": "PLA-TC-01",
           "hex": "#f5bc6e"
         },
         {
-          "name": "Purple to Pink",
+          "name": "Thermo Purple to Pink",
           "code": "PLA-TC-02",
           "hex": "#e497d7"
         },
         {
-          "name": "Green to Yellow",
+          "name": "Thermo Green to Yellow",
           "code": "PLA-TC-03",
           "hex": "#b8dd7d"
         }
@@ -2905,12 +2905,12 @@
         {
           "name": "White",
           "code": "PLAP-02",
-          "hex": "#e8e2d8"
+          "hex": "#f0f0f0"
         },
         {
           "name": "Yellow",
           "code": "PLAP-03",
-          "hex": "#f4c733"
+          "hex": "#f0e12b"
         },
         {
           "name": "Orange",
@@ -2938,7 +2938,7 @@
           "hex": "#21bc75"
         },
         {
-          "name": "Skin Tone",
+          "name": "Skin",
           "code": "PLAP-09",
           "hex": "#e7d1be"
         },
@@ -2974,72 +2974,72 @@
       "colorCount": 14,
       "colors": [
         {
-          "name": "Teal",
+          "name": "Blue-Green",
           "code": "PLA-TL-01",
           "hex": "#5cdcc7"
         },
         {
-          "name": "Blue",
+          "name": "Crystal Blue",
           "code": "PLA-TL-02",
           "hex": "#40b1f6"
         },
         {
-          "name": "Purple",
+          "name": "Crystal Purple",
           "code": "PLA-TL-03",
           "hex": "#ad82da"
         },
         {
-          "name": "Light Jade",
+          "name": "Green White",
           "code": "PLA-TL-04",
           "hex": "#a4e3c4"
         },
         {
-          "name": "Mellow Yellow",
+          "name": "Crystal Yellow",
           "code": "PLA-TL-05",
           "hex": "#f3d75c"
         },
         {
-          "name": "Cherry Pink",
+          "name": "Crystal Pink",
           "code": "PLA-TL-06",
           "hex": "#fa95a2"
         },
         {
-          "name": "Ice Blue",
+          "name": "Blue White",
           "code": "PLA-TL-07",
           "hex": "#b9dce3"
         },
         {
-          "name": "Translucent Pink-White",
+          "name": "Light Pink",
           "code": "PLA-TL-08",
           "hex": "#e7b9cb"
         },
         {
-          "name": "Translucent Blue-White-Orange",
+          "name": "Blue White Orange",
           "code": "PLA-TL-09",
           "hex": "#eadaab"
         },
         {
-          "name": "Crystal Rainbow (Pink-Yellow)",
+          "name": "Crystal Rainbow Pink Yellow",
           "code": "PLA-TL-10",
           "hex": "#f8c497"
         },
         {
-          "name": "Crystal Rainbow (Red-Yellow-Blue)",
+          "name": "Crystal Rainbow Red Yellow Blue",
           "code": "PLA-TL-11",
           "hex": "#f8e5b3"
         },
         {
-          "name": "Crystal Rainbow (Blue-Purple)",
+          "name": "Crystal Rainbow Blue Purple",
           "code": "PLA-TL-12",
           "hex": "#b8bfed"
         },
         {
-          "name": "Crystal Rainbow (Blue-Green)",
+          "name": "Crystal Rainbow Blue Green",
           "code": "PLA-TL-13",
           "hex": "#8fe8df"
         },
         {
-          "name": "Translucent Green",
+          "name": "Crystal Green",
           "code": "PLA-TL-14",
           "hex": "#34d9cf"
         }
@@ -3070,7 +3070,7 @@
       "colorCount": 5,
       "colors": [
         {
-          "name": "Black Walnut",
+          "name": "Walnut Wood",
           "code": "PLA-WD-01",
           "hex": "#62483f"
         },
@@ -3080,17 +3080,17 @@
           "hex": "#834f41"
         },
         {
-          "name": "Classic Birch",
+          "name": "White Oak Wood",
           "code": "PLA-WD-03",
           "hex": "#ccab8e"
         },
         {
-          "name": "Rust Brown",
+          "name": "Teak Wood",
           "code": "PLA-WD-04",
           "hex": "#c97142"
         },
         {
-          "name": "Wood Tone",
+          "name": "Wood-Filled",
           "code": "PLA-WD-05",
           "hex": "#c4a184"
         }
@@ -3128,7 +3128,7 @@
         {
           "name": "Light Gray",
           "code": "SIGN-02",
-          "hex": "#ccccce"
+          "hex": "#c0c0c0"
         },
         {
           "name": "White",
@@ -3138,52 +3138,52 @@
         {
           "name": "Black",
           "code": "SIGN-04",
-          "hex": "#4e4e4d"
+          "hex": "#4c4c4c"
         },
         {
           "name": "Red",
           "code": "SIGN-05",
-          "hex": "#f06c7c"
+          "hex": "#ef697d"
         },
         {
           "name": "Blue",
           "code": "SIGN-06",
-          "hex": "#4dc8f4"
+          "hex": "#4cc4f0"
         },
         {
           "name": "Yellow",
           "code": "SIGN-07",
-          "hex": "#faf122"
+          "hex": "#f7e024"
         },
         {
           "name": "Green",
           "code": "SIGN-08",
-          "hex": "#7ce147"
+          "hex": "#7fe049"
         },
         {
           "name": "Blackout Black",
           "code": "SIGN-09",
-          "hex": "#3f3f3f"
+          "hex": "#3e3e3e"
         },
         {
           "name": "Blackout Silver",
           "code": "SIGN-10",
-          "hex": "#c5c7c9"
+          "hex": "#c4c4c6"
         },
         {
           "name": "Blackout Gray",
           "code": "SIGN-11",
-          "hex": "#c3c3c4"
+          "hex": "#c2c2c4"
         },
         {
           "name": "Blackout Pure White",
           "code": "SIGN-12",
-          "hex": "#f4f4f7"
+          "hex": "#f5f4f7"
         },
         {
           "name": "Blackout Gold",
           "code": "SIGN-13",
-          "hex": "#dac08d"
+          "hex": "#d9c08e"
         }
       ],
       "tds": {
@@ -3219,32 +3219,32 @@
         {
           "name": "Black",
           "code": "PEBA-02",
-          "hex": "#323232"
+          "hex": "#313131"
         },
         {
           "name": "Red",
           "code": "PEBA-03",
-          "hex": "#f25663"
+          "hex": "#f1505f"
         },
         {
           "name": "Orange",
           "code": "PEBA-04",
-          "hex": "#f99d41"
+          "hex": "#f89b3e"
         },
         {
           "name": "Blue",
           "code": "PEBA-05",
-          "hex": "#3ab5f6"
+          "hex": "#379fe8"
         },
         {
           "name": "Rainbow Blue-Purple",
           "code": "PEBA-06",
-          "hex": "#c0b1f2"
+          "hex": "#c2b0f0"
         },
         {
           "name": "Summer Rainbow",
           "code": "PEBA-07",
-          "hex": "#f7d754"
+          "hex": "#f5d751"
         }
       ],
       "tds": {
@@ -3275,37 +3275,37 @@
         {
           "name": "Natural",
           "code": "TPU-72D-01",
-          "hex": "#efeee9"
+          "hex": "#efeeea"
         },
         {
           "name": "Black",
           "code": "TPU-72D-02",
-          "hex": "#4a4a4b"
+          "hex": "#484848"
         },
         {
           "name": "Gray",
           "code": "TPU-72D-03",
-          "hex": "#7c7e80"
+          "hex": "#7d7e7f"
         },
         {
           "name": "Light Blue",
           "code": "TPU-72D-04",
-          "hex": "#96dce9"
+          "hex": "#87d2e3"
         },
         {
           "name": "Light Pink",
           "code": "TPU-72D-05",
-          "hex": "#f8c6d5"
+          "hex": "#f7c3d5"
         },
         {
           "name": "Light Yellow",
           "code": "TPU-72D-06",
-          "hex": "#fae3b6"
+          "hex": "#fbe4b5"
         },
         {
           "name": "Cyan Blue",
           "code": "TPU-72D-07",
-          "hex": "#29e2ed"
+          "hex": "#22d4e4"
         }
       ],
       "tds": {
@@ -3336,27 +3336,27 @@
         {
           "name": "Clear",
           "code": "TPU-75A-01",
-          "hex": "#e5e6e2"
+          "hex": "#e6e6e2"
         },
         {
           "name": "White",
           "code": "TPU-75A-02",
-          "hex": "#f2f2f0"
+          "hex": "#f3f3f1"
         },
         {
           "name": "Translucent Yellow",
           "code": "TPU-75A-03",
-          "hex": "#faf422"
+          "hex": "#faf11e"
         },
         {
           "name": "Black",
           "code": "TPU-75A-04",
-          "hex": "#2e2e2e"
+          "hex": "#2c2c2c"
         },
         {
           "name": "Gray",
           "code": "TPU-75A-05",
-          "hex": "#959698"
+          "hex": "#8f8f91"
         }
       ],
       "tds": {
@@ -3387,12 +3387,12 @@
         {
           "name": "Clear",
           "code": "TPU-75D-01",
-          "hex": "#eae7db"
+          "hex": "#eae8db"
         },
         {
           "name": "Black",
           "code": "TPU-75D-02",
-          "hex": "#303030"
+          "hex": "#2f2f2f"
         }
       ],
       "tds": {
@@ -3423,22 +3423,22 @@
         {
           "name": "White",
           "code": "TPU-80A-01",
-          "hex": "#f0efec"
+          "hex": "#f0f0ed"
         },
         {
           "name": "Black",
           "code": "TPU-80A-02",
-          "hex": "#2c2c2c"
+          "hex": "#2b2b2b"
         },
         {
           "name": "Translucent Blue",
           "code": "TPU-80A-03",
-          "hex": "#0f5be8"
+          "hex": "#105ae6"
         },
         {
           "name": "Orange Red",
           "code": "TPU-80A-04",
-          "hex": "#f67d3e"
+          "hex": "#f47639"
         }
       ],
       "tds": {
@@ -3464,67 +3464,57 @@
         "drying": "55 - 65 °C, 4 - 6 h",
         "printSpeed": "25 - 60 mm/s"
       },
-      "colorCount": 12,
+      "colorCount": 10,
       "colors": [
         {
-          "name": "Clear",
+          "name": "Translucent Purple",
           "code": "TPU-85A-01",
-          "hex": "#e4e3df"
+          "hex": "#b625a3"
+        },
+        {
+          "name": "Translucent Red",
+          "code": "TPU-85A-02",
+          "hex": "#dd2a40"
+        },
+        {
+          "name": "Clear",
+          "code": "TPU-85A-03",
+          "hex": "#e5e4e0"
+        },
+        {
+          "name": "White",
+          "code": "TPU-85A-04",
+          "hex": "#ecebe9"
         },
         {
           "name": "Black",
-          "code": "TPU-85A-02",
-          "hex": "#1d1e1d"
+          "code": "TPU-85A-05",
+          "hex": "#1b1b1b"
+        },
+        {
+          "name": "Orange Red",
+          "code": "TPU-85A-06",
+          "hex": "#f17841"
+        },
+        {
+          "name": "Green",
+          "code": "TPU-85A-07",
+          "hex": "#1fe31b"
         },
         {
           "name": "Red",
-          "code": "TPU-85A-03",
-          "hex": "#f23f46"
+          "code": "TPU-85A-08",
+          "hex": "#f03c44"
         },
         {
           "name": "Blue",
-          "code": "TPU-85A-04",
-          "hex": "#b0baea"
+          "code": "TPU-85A-09",
+          "hex": "#a5afe1"
         },
         {
           "name": "Gray",
-          "code": "TPU-85A-05",
-          "hex": "#999b9d"
-        },
-        {
-          "name": "Translucent Pink",
-          "code": "TPU-85A-06",
-          "hex": "#ee75b8"
-        },
-        {
-          "name": "Translucent Yellow",
-          "code": "TPU-85A-07",
-          "hex": "#ebf53b"
-        },
-        {
-          "name": "Translucent Orange",
-          "code": "TPU-85A-08",
-          "hex": "#e06932"
-        },
-        {
-          "name": "Translucent Blue",
-          "code": "TPU-85A-09",
-          "hex": "#2ba9d2"
-        },
-        {
-          "name": "Yellow",
           "code": "TPU-85A-10",
-          "hex": "#f4de41"
-        },
-        {
-          "name": "Orange",
-          "code": "TPU-85A-11",
-          "hex": "#ea4e31"
-        },
-        {
-          "name": "Skin Tone",
-          "code": "TPU-85A-12",
-          "hex": "#d0ad7d"
+          "hex": "#969698"
         }
       ],
       "tds": {
@@ -3555,57 +3545,57 @@
         {
           "name": "Black",
           "code": "TPU-90A-01",
-          "hex": "#353535"
+          "hex": "#343434"
         },
         {
           "name": "Gray",
           "code": "TPU-90A-02",
-          "hex": "#919395"
+          "hex": "#909295"
         },
         {
           "name": "White",
           "code": "TPU-90A-03",
-          "hex": "#f2f1ef"
+          "hex": "#f0efeb"
         },
         {
           "name": "Orange Red",
           "code": "TPU-90A-04",
-          "hex": "#f48848"
+          "hex": "#f28446"
         },
         {
           "name": "Translucent Red",
           "code": "TPU-90A-05",
-          "hex": "#df142e"
+          "hex": "#e1132f"
         },
         {
           "name": "Translucent Blue",
           "code": "TPU-90A-06",
-          "hex": "#2375d9"
+          "hex": "#2574d4"
         },
         {
           "name": "Clear",
           "code": "TPU-90A-07",
-          "hex": "#e8e7e5"
+          "hex": "#e8e8e6"
         },
         {
           "name": "Matte Navy Blue",
           "code": "TPU-90A-08",
-          "hex": "#2c3c66"
+          "hex": "#2d3b66"
         },
         {
           "name": "Matte Skin Tone",
           "code": "TPU-90A-09",
-          "hex": "#edcfb6"
+          "hex": "#efcfb7"
         },
         {
           "name": "Matte Black",
           "code": "TPU-90A-10",
-          "hex": "#3c3c3b"
+          "hex": "#3a3a39"
         },
         {
           "name": "Matte White",
           "code": "TPU-90A-11",
-          "hex": "#f6f4ef"
+          "hex": "#f6f5f0"
         }
       ],
       "tds": {
@@ -3631,67 +3621,37 @@
         "drying": "70 °C for 8 h",
         "printSpeed": "Up to 100 mm/s"
       },
-      "colorCount": 12,
+      "colorCount": 6,
       "colors": [
         {
-          "name": "Gray",
+          "name": "White",
           "code": "TPU-95HF-01",
-          "hex": "#9c9d9f"
+          "hex": "#f1f1f1"
         },
         {
-          "name": "Yellow",
+          "name": "Gray",
           "code": "TPU-95HF-02",
-          "hex": "#f2f31f"
-        },
-        {
-          "name": "Red",
-          "code": "TPU-95HF-03",
-          "hex": "#f57277"
+          "hex": "#9c9d9e"
         },
         {
           "name": "Black",
-          "code": "TPU-95HF-04",
-          "hex": "#444544"
-        },
-        {
-          "name": "Skin Tone",
-          "code": "TPU-95HF-05",
-          "hex": "#f8ceae"
+          "code": "TPU-95HF-03",
+          "hex": "#444443"
         },
         {
           "name": "Clear",
-          "code": "TPU-95HF-06",
-          "hex": "#ecece6"
-        },
-        {
-          "name": "Translucent Pink",
-          "code": "TPU-95HF-07",
-          "hex": "#f456a9"
+          "code": "TPU-95HF-04",
+          "hex": "#ecece7"
         },
         {
           "name": "Translucent Blue",
-          "code": "TPU-95HF-08",
-          "hex": "#0d69da"
+          "code": "TPU-95HF-05",
+          "hex": "#116bda"
         },
         {
-          "name": "Translucent Yellow",
-          "code": "TPU-95HF-09",
-          "hex": "#fcf91e"
-        },
-        {
-          "name": "Translucent Orange",
-          "code": "TPU-95HF-10",
-          "hex": "#f9a30a"
-        },
-        {
-          "name": "Blue",
-          "code": "TPU-95HF-11",
-          "hex": "#2e58a6"
-        },
-        {
-          "name": "Orange",
-          "code": "TPU-95HF-12",
-          "hex": "#fa653a"
+          "name": "Translucent Red",
+          "code": "TPU-95HF-06",
+          "hex": "#d41a2b"
         }
       ],
       "tds": {
@@ -3722,7 +3682,7 @@
         {
           "name": "Black",
           "code": "TPU-98A-01",
-          "hex": "#2a2a2a"
+          "hex": "#2a2a29"
         }
       ],
       "tds": {
@@ -3753,7 +3713,7 @@
         {
           "name": "Clear",
           "code": "TPU-AB-01",
-          "hex": "#edebe8"
+          "hex": "#f2f1ed"
         }
       ],
       "tds": {
@@ -3774,72 +3734,167 @@
         "toleranceMm": "0.02",
         "netWeight": "1 kg",
         "spool": "High-temperature reusable spool",
-        "nozzleTempC": "220–240 °C",
-        "bedTempC": "30–60 °C",
-        "drying": "70 °C for 8 h",
-        "printSpeed": "Up to 40 mm/s"
+        "nozzleTempC": "210 - 235 °C",
+        "bedTempC": "35 - 60 °C",
+        "drying": "55 - 65 °C, 4 - 6 h",
+        "printSpeed": "25 - 60 mm/s"
       },
-      "colorCount": 12,
+      "colorCount": 31,
       "colors": [
         {
-          "name": "Black",
-          "code": "TPU-FX-01",
-          "hex": "#454544"
+          "name": "White",
+          "code": "TPU-95A-01",
+          "hex": "#f1f1f1"
         },
         {
-          "name": "Quicksilver",
-          "code": "TPU-FX-02",
-          "hex": "#a7acb3"
-        },
-        {
-          "name": "Neon Orange",
-          "code": "TPU-FX-03",
-          "hex": "#ec4e32"
-        },
-        {
-          "name": "Flesh",
-          "code": "TPU-FX-04",
-          "hex": "#d1ad7e"
-        },
-        {
-          "name": "Translucent Pink",
-          "code": "TPU-FX-05",
-          "hex": "#ef74b7"
-        },
-        {
-          "name": "Translucent Yellow",
-          "code": "TPU-FX-06",
-          "hex": "#ebf53a"
-        },
-        {
-          "name": "Translucent Orange",
-          "code": "TPU-FX-07",
-          "hex": "#e16832"
-        },
-        {
-          "name": "Red",
-          "code": "TPU-FX-08",
-          "hex": "#ba444a"
-        },
-        {
-          "name": "Blue",
-          "code": "TPU-FX-09",
-          "hex": "#13459b"
+          "name": "Gray",
+          "code": "TPU-95A-02",
+          "hex": "#9c9d9e"
         },
         {
           "name": "Yellow",
-          "code": "TPU-FX-10",
-          "hex": "#f5dd40"
+          "code": "TPU-95A-03",
+          "hex": "#efe71d"
         },
         {
-          "name": "Translucent Blue",
-          "code": "TPU-FX-11",
-          "hex": "#2aaad2"
+          "name": "Red",
+          "code": "TPU-95A-04",
+          "hex": "#e5403c"
+        },
+        {
+          "name": "Black",
+          "code": "TPU-95A-05",
+          "hex": "#444443"
+        },
+        {
+          "name": "Pink Purple",
+          "code": "TPU-95A-06",
+          "hex": "#dd5ac7"
+        },
+        {
+          "name": "Green",
+          "code": "TPU-95A-07",
+          "hex": "#2ddd25"
+        },
+        {
+          "name": "Gold",
+          "code": "TPU-95A-08",
+          "hex": "#f5cf5a"
+        },
+        {
+          "name": "Mango Yellow",
+          "code": "TPU-95A-09",
+          "hex": "#f8c636"
+        },
+        {
+          "name": "Silver",
+          "code": "TPU-95A-10",
+          "hex": "#c1c1c3"
+        },
+        {
+          "name": "Cyan Blue",
+          "code": "TPU-95A-11",
+          "hex": "#27d1e3"
+        },
+        {
+          "name": "Starry Blue",
+          "code": "TPU-95A-12",
+          "hex": "#4e5bc1"
+        },
+        {
+          "name": "Skin Tone 7514C",
+          "code": "TPU-95A-13",
+          "hex": "#e7c2a3"
+        },
+        {
+          "name": "Light Pink",
+          "code": "TPU-95A-14",
+          "hex": "#f8b3d0"
+        },
+        {
+          "name": "Orange Red",
+          "code": "TPU-95A-15",
+          "hex": "#f14d44"
+        },
+        {
+          "name": "Skin Tone",
+          "code": "TPU-95A-16",
+          "hex": "#f5c6a2"
+        },
+        {
+          "name": "Light Brown",
+          "code": "TPU-95A-17",
+          "hex": "#d8951d"
         },
         {
           "name": "Clear",
-          "code": "TPU-FX-12",
-          "hex": "#c3c6c9"
+          "code": "TPU-95A-18",
+          "hex": "#ecece7"
+        },
+        {
+          "name": "Translucent Violet",
+          "code": "TPU-95A-19",
+          "hex": "#5f4fc9"
+        },
+        {
+          "name": "Caramel",
+          "code": "TPU-95A-20",
+          "hex": "#d59c63"
+        },
+        {
+          "name": "Translucent Purple",
+          "code": "TPU-95A-21",
+          "hex": "#cc44c2"
+        },
+        {
+          "name": "Translucent Gray",
+          "code": "TPU-95A-22",
+          "hex": "#959494"
+        },
+        {
+          "name": "Translucent Pink",
+          "code": "TPU-95A-23",
+          "hex": "#f453ae"
+        },
+        {
+          "name": "Translucent Blue",
+          "code": "TPU-95A-24",
+          "hex": "#116bda"
+        },
+        {
+          "name": "Translucent Emerald",
+          "code": "TPU-95A-25",
+          "hex": "#17a552"
+        },
+        {
+          "name": "Translucent Red",
+          "code": "TPU-95A-26",
+          "hex": "#d41a2b"
+        },
+        {
+          "name": "Translucent Green",
+          "code": "TPU-95A-27",
+          "hex": "#0dc809"
+        },
+        {
+          "name": "Translucent Yellow",
+          "code": "TPU-95A-28",
+          "hex": "#faf017"
+        },
+        {
+          "name": "Translucent Orange",
+          "code": "TPU-95A-29",
+          "hex": "#f8a20c"
+        },
+        {
+          "name": "Translucent Teal",
+          "code": "TPU-95A-30",
+          "hex": "#27b7cc"
+        },
+        {
+          "name": "Translucent Coral Orange",
+          "code": "TPU-95A-31",
+          "hex": "#f47063"
         }
       ],
       "tds": {
@@ -3870,37 +3925,37 @@
         {
           "name": "Glow Purple",
           "code": "TPU-GL-01",
-          "hex": "#d87aec"
+          "hex": "#db77ed"
         },
         {
           "name": "Glow Light Green",
           "code": "TPU-GL-02",
-          "hex": "#98f55f"
+          "hex": "#98f461"
         },
         {
           "name": "Glow Deep Blue",
           "code": "TPU-GL-03",
-          "hex": "#22b7f3"
+          "hex": "#21b5ef"
         },
         {
           "name": "Glow Pink",
           "code": "TPU-GL-04",
-          "hex": "#fae2d8"
+          "hex": "#f6d5cb"
         },
         {
           "name": "Glow Green",
           "code": "TPU-GL-05",
-          "hex": "#f6f2e4"
+          "hex": "#f7f3e3"
         },
         {
           "name": "Glow Yellow",
           "code": "TPU-GL-06",
-          "hex": "#efe9a7"
+          "hex": "#f0eaa7"
         },
         {
           "name": "Glow Blue",
           "code": "TPU-GL-07",
-          "hex": "#f5f5f1"
+          "hex": "#f5f6f1"
         }
       ],
       "tds": {
@@ -3931,27 +3986,27 @@
         {
           "name": "Aurora",
           "code": "TPU-MC-01",
-          "hex": "#e3f161"
+          "hex": "#e4f05c"
         },
         {
           "name": "Sea Glass",
           "code": "TPU-MC-02",
-          "hex": "#40ad7d"
+          "hex": "#3fac7c"
         },
         {
           "name": "Candy",
           "code": "TPU-MC-03",
-          "hex": "#f5b05c"
+          "hex": "#f3af5d"
         },
         {
           "name": "Rainbow Blue-Purple 85A",
           "code": "TPU-MC-04",
-          "hex": "#bfcdf5"
+          "hex": "#bfccf3"
         },
         {
           "name": "Rainbow Blue-Purple 90A",
           "code": "TPU-MC-05",
-          "hex": "#c2baf4"
+          "hex": "#c3b9f2"
         }
       ],
       "tds": {
@@ -3982,12 +4037,12 @@
         {
           "name": "Silk Light Silver",
           "code": "TPU-SK-01",
-          "hex": "#bebdc1"
+          "hex": "#b0afb3"
         },
         {
           "name": "Silk Cyan Blue",
           "code": "TPU-SK-02",
-          "hex": "#44dfe7"
+          "hex": "#42dee7"
         }
       ],
       "tds": {

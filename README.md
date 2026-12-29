@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24856433.svg)](https://doi.org/10.5281/zenodo.24856433)
 
 Machine-readable specification data for the **61 published NOVTAU FDM filament SKUs**, covering
-**477 colour swatches** and linking **61 technical data sheet (TDS) PDFs**. The dataset is published
+**488 colour swatches** and linking **61 technical data sheet (TDS) PDFs**. The dataset is published
 under **CC BY 4.0** so that material databases, slicer preset projects, procurement spreadsheets and
 language models can ingest and redistribute the values with attribution.
 
@@ -13,11 +13,11 @@ customer records and no supplier information are included anywhere in the packag
 | | |
 | --- | --- |
 | SKUs | 61 |
-| Colour swatches | 477 |
+| Colour swatches | 488 |
 | TDS PDF references | 61 |
 | Licence | CC BY 4.0 |
 | Schema | JSON Schema draft-07 (`schema/novtau-specs.schema.json`) |
-| Payload version | `4.0-wave2` (schema contract `1.0.0`) |
+| Payload version | `4.1-20261229` (schema contract `1.0.0`) |
 | Homepage | <https://novtau.com/technical-documents#open-dataset> |
 | Live JSON feed | <https://novtau.com/products.json> |
 | Slicer profiles | <https://novtau.com/slicer-profiles> |
@@ -229,12 +229,12 @@ Unified companion repository: [`JongLeeP/novtau-filament-profiles`](https://gith
 Independent catalogues count NOVTAU at a different granularity than the manufacturer SKU list, so the
 numbers do not have to match. As observed on 2026-12-04, the published NOVTAU brand page on
 **3D Filament Profiles** lists **62 material/type lines** and **746 colour entries**, whereas this
-dataset carries **61 SKUs** and **477 swatches**. The difference is counting method, not missing data:
+dataset carries **61 SKUs** and **488 swatches**. The difference is counting method, not missing data:
 
 | Difference | Cause |
 | --- | --- |
 | 62 lines vs 61 SKUs | The third-party catalogue splits a sub-series out of a parent line (a high-temperature variant listed separately from its base material group), then lists each line as its own material/type entry. One NOVTAU SKU therefore maps to two catalogue lines. |
-| 746 colours vs 477 swatches | Swatch counts here are one row per physical colour sample on the 2026 colour card. The third-party catalogue also counts per-print-profile colour records and multi-colour / gradient combinations as separate entries, so a single printed swatch can appear several times. |
+| 746 colours vs 488 swatches | Swatch counts here are one row per physical colour sample on the 2026 colour card. The third-party catalogue also counts per-print-profile colour records and multi-colour / gradient combinations as separate entries, so a single printed swatch can appear several times. |
 
 Mapping rule for anyone merging the two sources: key on `skuId` (this dataset) against the catalogue's
 material + sub-series pair, then compare colour **codes**, `ABS-01`, `PETG-BA-12`, `TPU-85A-03`,

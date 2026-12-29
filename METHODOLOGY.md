@@ -105,15 +105,15 @@ when a sheet is superseded.
 a price/cost/quotation key, a currency amount, a contact/credential key, or a private-directory path
 appears anywhere in the shipped files.
 
-## 5. Reconciliation note: 61 SKUs / 477 swatches vs 62 lines / 746 colours
+## 5. Reconciliation note: 61 SKUs / 488 swatches vs 62 lines / 746 colours
 
 Third-party catalogues count at a different granularity. The NOVTAU brand page on 3D Filament Profiles
-lists 62 material/type lines and 746 colour entries; this dataset has 61 SKUs and 477 swatches. Both are
+lists 62 material/type lines and 746 colour entries; this dataset has 61 SKUs and 488 swatches. Both are
 correct for what they measure:
 
 * **62 vs 61** — the catalogue promotes one sub-series of a parent material group to its own
   material/type line, so one manufacturer SKU appears as two catalogue lines.
-* **746 vs 477** — the catalogue also counts per-print-profile colour records and multi-colour/gradient
+* **746 vs 488** — the catalogue also counts per-print-profile colour records and multi-colour/gradient
   combinations, so one printed swatch can be counted several times.
 
 The stable join key is `skuId` here against the catalogue's material + sub-series pair, then colour
@@ -125,7 +125,7 @@ The stable join key is `skuId` here against the catalogue's material + sub-serie
 * `datasetVersion` changes whenever any value changes; `schemaVersion` changes only when the JSON contract
   changes.
 * `validate.py` is the release gate. It checks file presence, JSON/CFF/schema parsing, schema conformance,
-  `skuCount == len(skus) == 61`, CSV↔JSON field-by-field agreement, unique colour codes, 477 swatches,
+  `skuCount == len(skus) == 61`, CSV↔JSON field-by-field agreement, unique colour codes, 488 swatches,
   https-only `novtau.com` URLs, `.pdf` TDS targets, and the zero-price / zero-PII / zero-laboratory-claim
   assertions.
 
