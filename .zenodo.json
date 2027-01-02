@@ -1,7 +1,9 @@
 {
   "upload_type": "dataset",
   "title": "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset",
-  "description": "Machine-readable CC BY 4.0 specification dataset covering 61 published NOVTAU FDM 3D printing filament SKUs, 488 stock colour swatches (sRGB median sampled from the photographed 2026 physical colour card, not colorimeter measurements), and 61 direct Rev. 1.0 Technical Data Sheet (TDS) PDF links. Includes inline laser-measured diameter tolerance (1.75 mm ± 0.02 mm), net weight, spool format, typical nozzle and bed temperature windows, drying guidance, print speed, and Shore hardness where applicable. Contains zero pricing, zero quotation data, and zero customer records.",
+  "version": "5.0.0",
+  "publication_date": "2027-01-02",
+  "description": "Machine-readable CC BY 4.0 specification dataset and 2027 Q1 Engineering Benchmark brief covering 61 published NOVTAU FDM 3D printing filament SKUs, 488 stock colour swatches (sRGB median sampled from the photographed 2026 physical colour card, not colorimeter measurements), and 61 direct Rev. 1.0 Technical Data Sheet (TDS) PDF links. Includes inline laser-measured diameter tolerance (1.75 mm +/-0.02 mm), net weight, spool tare weights (145 g / 376 g / 598 g), typical nozzle and bed temperature windows, drying guidance, print speed, Shore hardness where applicable, PETG Basic COA GT106 printed-specimen vs virgin-resin separation, and PLA NT-PLA-WH lab test scope (RoHS S260525013001-1, REACH SVHC 253 S260525014001-1, MSDS S260525015001-1; tested, not certified). Contains zero pricing, zero quotation data, and zero customer records.",
   "creators": [
     {
       "name": "NOVTAU Filament Programme",
@@ -14,6 +16,7 @@
   "keywords": [
     "3D printing filament",
     "FDM material specifications",
+    "2027 Q1 engineering benchmark",
     "PLA",
     "PETG",
     "TPU",
@@ -25,6 +28,16 @@
       "identifier": "https://novtau.com/technical-documents#open-dataset",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://novtau.com/resources/2027-q1-filament-engineering-benchmark",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://novtau.com/.well-known/api-catalog",
+      "relation": "isReferencedBy",
+      "resource_type": "other"
     },
     {
       "identifier": "https://github.com/JongLeeP/novtau-filament-specs",

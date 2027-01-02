@@ -17,8 +17,11 @@ customer records and no supplier information are included anywhere in the packag
 | TDS PDF references | 61 |
 | Licence | CC BY 4.0 |
 | Schema | JSON Schema draft-07 (`schema/novtau-specs.schema.json`) |
-| Payload version | `4.1-20261229` (schema contract `1.0.0`) |
+| Payload version | `4.1-20261229` (release `v5.0-2027-q1`, schema contract `1.0.0`) |
 | Homepage | <https://novtau.com/technical-documents#open-dataset> |
+| 2027 Q1 Benchmark | <https://novtau.com/resources/2027-q1-filament-engineering-benchmark> ([DE](https://novtau.com/de/resources/2027-q1-filament-engineering-benchmark) · [ES](https://novtau.com/es/resources/2027-q1-filament-engineering-benchmark) · [PT-BR](https://novtau.com/pt-br/resources/2027-q1-filament-engineering-benchmark)) |
+| API Catalog (RFC 9727) | <https://novtau.com/.well-known/api-catalog> |
+| LLMs Index | <https://novtau.com/llms.txt> |
 | Live JSON feed | <https://novtau.com/products.json> |
 | Slicer profiles | <https://novtau.com/slicer-profiles> |
 | Slicer profile repo | <https://github.com/JongLeeP/novtau-filament-profiles> |
@@ -34,6 +37,7 @@ customer records and no supplier information are included anywhere in the packag
 ├── CITATION.cff                     Citation File Format stub (GitHub "Cite this repository")
 ├── README.md                        this file
 ├── METHODOLOGY.md                   how each value was obtained, and what it is not
+├── 2027-q1-engineering-benchmark.md 2027 Q1 61-grade / 488-color engineering benchmark brief
 ├── json/novtau-specs.json           full dataset, schema-validated
 ├── csv/novtau-specs.csv             19-column flat table of the same data
 ├── schema/novtau-specs.schema.json  draft-07 contract for json/novtau-specs.json
@@ -260,19 +264,37 @@ affiliated with, endorsed by, or sponsored by those owners; the benchmark is nam
 how the print windows were established. The same applies to every third-party product or catalogue
 named in this repository.
 
+## 2027 Q1 Engineering Benchmark & Machine-Readable Discovery
+
+See [`2027-q1-engineering-benchmark.md`](2027-q1-engineering-benchmark.md) for the offline Markdown summary of thermal envelopes, spool tare math (`145 g / 376 g / 598 g`), AMS routing limits, PETG Basic COA `GT106` printed-specimen vs virgin-resin separation, `NT-PLA-WH` lab test scope (`RoHS S260525013001-1`, `REACH SVHC 253 S260525014001-1`, `MSDS S260525015001-1`; tested, not certified), and MOQ thresholds.
+
+* **Live benchmark (4 locales, supports `Accept: text/markdown`):**
+  * EN: <https://novtau.com/resources/2027-q1-filament-engineering-benchmark>
+  * DE: <https://novtau.com/de/resources/2027-q1-filament-engineering-benchmark>
+  * ES: <https://novtau.com/es/resources/2027-q1-filament-engineering-benchmark>
+  * PT-BR: <https://novtau.com/pt-br/resources/2027-q1-filament-engineering-benchmark>
+* **RFC 9727 API Catalog (`application/linkset+json`):** <https://novtau.com/.well-known/api-catalog>
+* **LLMs Summary Index (`text/plain`):** <https://novtau.com/llms.txt>
+* **Permanent Concept DOI:** <https://doi.org/10.5281/zenodo.24856433> (`CC-BY-4.0`)
+
+## Release changelog
+
+* **`v5.0-2027-q1` (`2027-01-02`):** Added [`2027-q1-engineering-benchmark.md`](2027-q1-engineering-benchmark.md) with all 4 localized benchmark URLs, RFC 9727 `api-catalog`, `llms.txt`, and `Accept: text/markdown` discovery links; first Zenodo archival release covering the 61-SKU / **488-swatch** `4.1-20261229` payload and 2026 clear-spool swatch hexes; updated `CITATION.cff` and `.zenodo.json` to `5.0.0`.
+* **`v4.0-wave2.1` (`2026-12-05`):** Archived at Zenodo Version DOI `10.5281/zenodo.24856434` (61 SKUs, 477 swatches prior to the `4.1-20261229` swatch sync).
+
 ## Citation
 
 If you use this dataset, cite it using the permanent Zenodo Concept DOI (always resolves to the latest version):
 
-> NOVTAU filament programme (2026). *NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset*
-> (version 4.0-wave2.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856433, licensed CC BY 4.0.
+> NOVTAU filament programme (2027). *NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset*
+> (version 5.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856433, licensed CC BY 4.0.
 
 ```bibtex
-@dataset{novtau_filament_specs_2026,
+@dataset{novtau_filament_specs_2027,
   author    = {{NOVTAU filament programme}},
   title     = {NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset},
-  year      = {2026},
-  version   = {4.0-wave2.1},
+  year      = {2027},
+  version   = {5.0.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24856433},
   url       = {https://doi.org/10.5281/zenodo.24856433},
@@ -281,8 +303,9 @@ If you use this dataset, cite it using the permanent Zenodo Concept DOI (always 
 ```
 
 `CITATION.cff` in the repository root follows the Citation File Format so GitHub renders a
-"Cite this repository" button. The version-specific DOI for `v4.0-wave2.1` is
-`10.5281/zenodo.24856434` (<https://zenodo.org/records/24856434>).
+"Cite this repository" button. The permanent Concept DOI `10.5281/zenodo.24856433` always resolves to
+the newest archived release; `v4.0-wave2.1` remains archived at `10.5281/zenodo.24856434`
+(<https://zenodo.org/records/24856434>).
 
 ## Licence
 

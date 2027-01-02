@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this dataset, cite it as below (CC-BY-4.0)."
 title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
-version: "4.1-20261229"
-date-released: "2026-12-29"
+version: "5.0.0"
+date-released: "2027-01-02"
 doi: "10.5281/zenodo.24856433"
 license: CC-BY-4.0
 type: dataset
@@ -14,26 +14,28 @@ authors:
 keywords:
   - 3D printing filament
   - FDM material specifications
+  - 2027 Q1 engineering benchmark
   - PLA
   - PETG
   - TPU
   - engineering polymers
 abstract: >
-  Public specification dataset for 61 published NOVTAU filament SKUs:
-  nominal diameter and tolerance, net weight, spool type, typical print and bed
-  temperature windows, drying guidance, print speed, published colour sets sampled
-  from the physical 2026 colour card, and the technical data sheet reference for each
-  grade. Values are typical references transcribed from the released Rev. 1.0 TDS
-  set; batch test data is available on request. The dataset contains no pricing and
-  no customer data.
+  Public CC BY 4.0 specification dataset and 2027 Q1 Engineering Benchmark brief
+  for 61 published NOVTAU FDM filament SKUs and 488 stock colour swatches:
+  nominal diameter and tolerance (1.75 mm +/-0.02 mm), net weight, spool tare
+  weights (145 g / 376 g / 598 g), typical print and bed temperature windows,
+  drying guidance, print speed, published colour sets sampled from the physical
+  2026 colour card, 61 Rev. 1.0 TDS PDF links, PETG Basic COA GT106 mechanical
+  separation, and NT-PLA-WH lab test scope (RoHS, REACH SVHC 253, MSDS; tested,
+  not certified). Contains no pricing and no customer data.
 preferred-citation:
   type: dataset
   title: "NOVTAU 61-SKU 3D-Printing Filament Public Specification Dataset"
-  version: "4.1-20261229"
-  date-released: "2026-12-29"
+  version: "5.0.0"
+  date-released: "2027-01-02"
   doi: "10.5281/zenodo.24856433"
   license: CC-BY-4.0
   url: "https://novtau.com/technical-documents#open-dataset"
-  year: 2026
+  year: 2027
   authors:
     - name: "NOVTAU filament programme"
